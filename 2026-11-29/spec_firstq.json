@@ -1,0 +1,8 @@
+{"name": "reel_firstq", "chip": "FIRST TIME IN IBIZA", "label": "ASKED", "hook_big": ["5 QUESTIONS EVERY", "IBIZA FIRST-TIMER ASKS"], "hook_mid": "And what the comments said 💬", "hook_teaser": ["Amy", "no. 3 is literally me 😭"],
+ "items": [["Is Ibiza only clubs?", [["Jess", "calas, sunsets, Dalt Vila 🏝️"], ["Tom", "the clubs though 🪩"], ["Priya", "both. Always both 🙌"]]],
+           ["When does the season start?", [["Sam", "openings usually late April–May 🗓️"], ["Chloe", "closings Sept–Oct 🌅"], ["Dan", "2027 dates not out yet 👀"]]],
+           ["Do I need a car?", [["Lewis", "not for the main towns 🚌"], ["Ellie", "for the north, yes 🚗"], ["Amy", "pre-book rides at night 🚕"]]],
+           ["Is a week too long?", [["Tom", "3 nights isn't enough 😂"], ["Jess", "a week with beach days 🏖️"], ["Sam", "a week is never enough"]]],
+           ["Where should we stay?", [["Priya", "pick your base by vibe 📍"], ["Dan", "Sant Antoni for sunsets 🧡"], ["Chloe", "Ibiza Town for old streets 🏰"]]]],
+ "end_big": "WHAT'S YOUR QUESTION?", "end_mid": "Drop it below 👇 Follow for more first time in Ibiza", "end_chip": "IBIZA SPAIN · FIRST TIME", "note": "Comments dramatised for fun",
+ "bg": ["SCRATCH/qa/q0.mp4", "SCRATCH/qa/q1.mp4", "SCRATCH/qa/q2.mp4", "SCRATCH/qa/q3.mp4", "SCRATCH/qa/q4.mp4", "SCRATCH/qa/q5.mp4", "SCRATCH/qa/q6.mp4"]}

@@ -32,3 +32,6 @@ NOTA 24/11/2026 (tarea diaria): sin clips nuevos en el repo ni por email; los 3 
 NOTA 25/11/2026 (tarea diaria): sin clips nuevos en el repo ni por email; los 3 vídeos de hoy son 100 % gráficos propios (kinetic_bg: FORMENTERA, GRACIAS, HOT TAKE).
 
 NOTA 26/11/2026 (tarea diaria): sin clips nuevos ni imágenes de Leonardo en el repo ni por email; los 3 vídeos de hoy son 100 % gráficos propios (beach_scene_bg + kinetic_bg: TAKE HOME, HOT TAKE; chat POV).
+
+- booth_purple_2026-11-30.mp4 (Rubén, 30/11, 1280×720 horizontal, 7,8 s) — vista desde la cabina, luz morada. 0–1,3 s y 5,5–7,8 s: DJs de cerca, NO USAR. 2,3–3,7 s: chica en primer plano con vaso, NO USAR en TikTok. Usado 30/11 onemore (1.3–2.6, 3.8–5.4, recorte 9:16). AGOTADO.
+- daylight_hall_2026-11-30.mov (Rubén, 30/11, 720×1280, 12,5 s) — sala grande con ventanales y luz de día, multitud de espaldas. 0–1,2 s: botella en alto, NO USAR. 7,2–8,8 s: botella/vasos, evitar. Usado 30/11 ratecrowd (1.6–3.7, 5.2–7.0, 9.0–12.4). AGOTADO.

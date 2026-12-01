@@ -1,0 +1,12 @@
+{"name": "reel_dec1chat2", "chip": "GIRLS HOLIDAY · POV", "group": "IBIZA 2027 🏝️",
+ "hook": ["POV: 1ST DECEMBER", "<span class=\"l\">IN THE GIRLS</span>", "<span class=\"l\">HOLIDAY CHAT</span>"],
+ "lock_time": "00:01", "lock_date": "Tuesday 1 December", "hook_bg": "SCRATCH/c2/s0.mp4", "hook_dur": 2.2,
+ "notifs": [["Chloe", "Advent calendar's open. So is Ibiza 2027 🎄☀️"], ["Priya", "Ibiza opening dates 2027 out yet??"], ["Mia", "girls. it's PLANNING SEASON 🚨"]],
+ "scenes": [
+  {"bg": "SCRATCH/c2/s1.mp4", "dur": 1.8, "label": "THE <span class=\"c\">DATES?</span>", "msgs": [["Priya", "opening dates 2027 out yet??"], ["Chloe", "not yet. posting them the second they're official 🗓️"]], "stamp": ""},
+  {"bg": "SCRATCH/c2/s2.mp4", "dur": 1.8, "label": "ANNUAL <span class=\"l\">LEAVE</span>", "msgs": [["Jess", "boss, about next summer…"], ["you", "request drafted ✍️"]], "stamp": "SORTED"},
+  {"bg": "SCRATCH/c2/s3.mp4", "dur": 1.8, "label": "FLIGHT <span class=\"c\">ALERT</span>", "msgs": [["Mia", "price alert set ✈️"], ["Chloe", "just the alert. calm down 😭"]], "stamp": "SORTED"},
+  {"bg": "SCRATCH/c2/s4.mp4", "dur": 1.8, "label": "THE <span class=\"l\">POT</span>", "msgs": [["Priya", "pot started 🐷"], ["you", "a little bit every month"]], "stamp": "SORTED"},
+  {"bg": "SCRATCH/c2/s5.mp4", "dur": 1.8, "label": "RIDE <span class=\"c\">HOME</span>", "msgs": [["Jess", "and EVERY night…"], ["you", "ride home pre-booked 🚕"]], "stamp": "SORTED"}],
+ "recap": {"bg": "SCRATCH/c2/s6.mp4", "dur": 2.4, "title": "IBIZA 2027 <span class=\"l\">PREP</span>", "items": ["Annual leave", "Flight alert", "The pot", "Ride home", "Opening dates: soon 👀"], "sys": "Chloe renamed the group: SEASON COUNTDOWN ☀️"},
+ "end": {"bg": "SCRATCH/c2/s7.mp4", "dur": 2.4, "big": "TAG YOUR IBIZA 2027 GIRLS", "mid": "Which one is still not sorted? 👇", "chip": "GIRLS HOLIDAY · FOLLOW FOR MORE"}}

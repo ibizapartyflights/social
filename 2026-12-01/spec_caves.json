@@ -1,0 +1,7 @@
+{"name": "reel_caves", "layout": "top", "chip": "IBIZA SPAIN · CAVES", "hook_big": ["5 IBIZA CAVES", "BRITS NEVER VISIT"], "hook_mid": "One was a smugglers' hideout", "hook_photo": "SCRATCH/cv/b0.mp4",
+ "tips": [["CAN MARÇÀ", "Old smugglers' cave by Port de Sant Miquel. Lights and a waterfall inside", "NORTH", "SCRATCH/cv/b1.mp4"],
+          ["CULLERAM", "An ancient sanctuary to the goddess Tanit, near Sant Vicent de sa Cala", "NORTH-EAST", "SCRATCH/cv/b2.mp4"],
+          ["COVA SANTA", "A big cave near Sant Josep, close to the airport road", "SOUTH", "SCRATCH/cv/b3.mp4"],
+          ["SES FONTANELLES", "Prehistoric cave paintings near Cala Salada", "WEST", "SCRATCH/cv/b4.mp4"],
+          ["COVA D'EN XERONI", "On Formentera. Found while digging a well", "FORMENTERA", "SCRATCH/cv/b5.mp4"]],
+ "end_big": "WHICH ONE FIRST?", "end_mid": "Comment 1 to 5. Follow for more Ibiza Spain", "end_chip": "IBIZA SPAIN · SAVE IT", "end_photo": "SCRATCH/cv/k6.mp4"}

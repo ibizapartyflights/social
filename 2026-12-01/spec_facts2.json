@@ -1,0 +1,8 @@
+{"name": "reel_facts2", "chip": "IBIZA SPAIN · PART 2", "hook_big": [["5 MORE IBIZA FACTS", "lime"], ["THAT SOUND FAKE", "lime"]], "hook_mid": [["(BUT THEY'RE", "ink"], ["ACTUALLY TRUE)", "ink"]],
+ "tips": [["THEY'RE CALLED THE PINE ISLANDS", "Ibiza and Formentera are the Pitiusas, from the ancient Greek for pine"],
+          ["THE NAME MAY COME FROM A GOD", "Historians link it to Bes, an ancient god the Phoenicians knew"],
+          ["IBIZA TOWN IS OVER 2,500 YEARS OLD", "Founded by the Phoenicians, long before any club"],
+          ["THERE'S AN ANCIENT CEMETERY IN TOWN", "Puig des Molins, part of Ibiza's UNESCO World Heritage listing"],
+          ["NOBODY LIVES ON ES VEDRÀ", "The famous rock is a protected nature reserve"]],
+ "end_big": "WHICH ONE GOT YOU?", "end_mid": "Comment 1 to 5. Follow for part 3", "end_chip": "IBIZA SPAIN · FOLLOW FOR PART 3",
+ "seg": [["SCRATCH/fk/d0.mp4", 0, 2.3, false], ["SCRATCH/fk/d1.mp4", 0, 1.8, false], ["SCRATCH/fk/d2.mp4", 0, 1.8, false], ["SCRATCH/fk/d3.mp4", 0, 1.8, false], ["SCRATCH/fk/d4.mp4", 0, 1.8, false], ["SCRATCH/fk/d5.mp4", 0, 1.8, false], ["SCRATCH/fk/d6.mp4", 0, 2.4, false]]}

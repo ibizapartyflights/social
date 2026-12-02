@@ -97,6 +97,7 @@ window.render=function(T){
   } else { cnt.style.display='none'; const k=e(lt/.25); document.querySelector('#end .in').style.transform=`translateY(${Math.round((1-k)*80)}px)`; }
 };
 </script></body></html>'''
+page = page.replace('#lock .hk{position:absolute;left:64px;right:64px;top:250px}', '#lock .hk{position:absolute;left:64px;right:64px;top:%dpx}' % spec.get('hook_top', 250))  # optional spec hook_top for 3-line hooks
 page = page.replace('__SPEC__', json.dumps(spec, ensure_ascii=False)).replace('__SEAL__', seal)
 open(D + 'chat.html', 'w', encoding='utf-8').write(page)
 N = int(round(TOT * 30))

@@ -1,0 +1,12 @@
+{"name": "reel_2amchat", "chip": "IBIZA 2027 · POV", "group": "IBIZA 2027 🏝️",
+ "hook": ["POV: YOUR MATE", "<span class=\"l\">BOOKS IBIZA</span>", "<span class=\"l\">AT 2AM</span>"],
+ "lock_time": "02:07", "lock_date": "Wednesday 2 December", "hook_bg": "SCRATCH/ch/s0.mp4", "hook_dur": 2.2, "hook_top": 180,
+ "notifs": [["Jess", "girls I've done something 😭"], ["Priya", "Jess it's 2AM"], ["Mia", "what have you DONE"]],
+ "scenes": [
+  {"bg": "SCRATCH/ch/s1.mp4", "dur": 1.8, "label": "THE <span class=\"c\">CONFESSION</span>", "msgs": [["Jess", "flights to Ibiza from Manchester. booked 🫣"], ["Chloe", "for ALL of us??"]], "stamp": ""},
+  {"bg": "SCRATCH/ch/s2.mp4", "dur": 1.8, "label": "THE <span class=\"l\">DATES</span>", "msgs": [["Jess", "June. annual leave is your problem"], ["you", "request sent ✍️"]], "stamp": "SORTED"},
+  {"bg": "SCRATCH/ch/s3.mp4", "dur": 1.8, "label": "THE <span class=\"c\">BASE</span>", "msgs": [["Priya", "where are we staying?"], ["you", "Sant Antoni. sunset side 🌅"]], "stamp": "SORTED"},
+  {"bg": "SCRATCH/ch/s4.mp4", "dur": 1.8, "label": "THE <span class=\"l\">CLUBS</span>", "msgs": [["Mia", "Ibiza opening dates 2027??"], ["Chloe", "not out yet. we wait 👀"]], "stamp": ""},
+  {"bg": "SCRATCH/ch/s5.mp4", "dur": 1.8, "label": "RIDE <span class=\"c\">HOME</span>", "msgs": [["Jess", "taxi queue at 6AM?"], ["you", "ride home pre-booked 🚕"]], "stamp": "SORTED"}],
+ "recap": {"bg": "SCRATCH/ch/s6.mp4", "dur": 2.4, "title": "IBIZA 2027 <span class=\"l\">LOCKED</span>", "items": ["Flights from Manchester", "Annual leave", "Sant Antoni base", "Ride home", "Opening dates: soon 👀"], "sys": "Jess renamed the group: WE'RE GOING ☀️"},
+ "end": {"bg": "SCRATCH/ch/s7.mp4", "dur": 2.4, "big": "TAG YOUR 2AM BOOKER", "mid": "Which UK airport are you flying from? 👇", "chip": "IBIZA 2027 · FOLLOW FOR MORE"}}

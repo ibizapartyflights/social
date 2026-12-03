@@ -1,0 +1,12 @@
+{"name": "reel_xmaslist", "chip": "IBIZA 2027 · POV", "group": "FAMILY 🎄",
+ "hook": ["POV: MUM ASKS", "<span class=\"l\">WHAT YOU WANT</span>", "<span class=\"l\">FOR CHRISTMAS</span>"],
+ "lock_time": "19:42", "lock_date": "Thursday 3 December", "hook_bg": "SCRATCH/ch/s0.mp4", "hook_dur": 2.2, "hook_top": 180,
+ "notifs": [["Mum", "what do you want for Christmas love? 🎁"], ["Dad", "and don't say money"], ["Nan", "I've got you socks already x"]],
+ "scenes": [
+  {"bg": "SCRATCH/ch/s1.mp4", "dur": 1.8, "label": "THE <span class=\"c\">ASK</span>", "msgs": [["Mum", "a list please, not a riddle"], ["you", "one thing: Ibiza 2027 ☀️"]], "stamp": ""},
+  {"bg": "SCRATCH/ch/s2.mp4", "dur": 1.8, "label": "THE <span class=\"l\">FUND</span>", "msgs": [["Dad", "so... money"], ["you", "a contribution to the Ibiza fund 🙏"]], "stamp": "SORTED"},
+  {"bg": "SCRATCH/ch/s3.mp4", "dur": 1.8, "label": "THE <span class=\"c\">FLIGHTS</span>", "msgs": [["Nan", "flights to Ibiza from London??"], ["you", "Gatwick, Stansted, Luton. take your pick"]], "stamp": ""},
+  {"bg": "SCRATCH/ch/s4.mp4", "dur": 1.8, "label": "THE <span class=\"l\">DATES</span>", "msgs": [["Mum", "when are you going?"], ["you", "opening dates 2027 not out yet 👀"]], "stamp": ""},
+  {"bg": "SCRATCH/ch/s5.mp4", "dur": 1.8, "label": "RIDE <span class=\"c\">HOME</span>", "msgs": [["Dad", "how are you getting back at night?"], ["you", "ride home pre-booked. relax Dad 🚕"]], "stamp": "SORTED"}],
+ "recap": {"bg": "SCRATCH/ch/s6.mp4", "dur": 2.4, "title": "CHRISTMAS LIST <span class=\"l\">SORTED</span>", "items": ["Ibiza 2027 fund", "Power bank", "EU plug adaptor", "SPF 50", "Nan's socks 🧦"], "sys": "Mum renamed the group: IBIZA FUND 🎄"},
+ "end": {"bg": "SCRATCH/ch/s7.mp4", "dur": 2.4, "big": "TAG WHOEVER'S BUYING", "mid": "What's on YOUR Christmas list? 👇", "chip": "IBIZA 2027 · FOLLOW FOR MORE"}}

@@ -1,0 +1,8 @@
+{"name": "reel_wyr", "chip": "IBIZA 2027 · PART 1", "label": "WOULD YOU RATHER", "hook_big": ["WOULD YOU RATHER:", "IBIZA EDITION"], "hook_mid": "5 impossible choices. Pick A or B 💬", "hook_teaser": ["Jess", "number 3 is splitting the group chat 😭"],
+ "items": [["Boat party or beach club day?", [["Amy", "boat party, sea views all day 🛥️"], ["Tom", "beach club, I need a sunbed 😴"], ["Priya", "boat Monday, beach Tuesday 🙌"]]],
+           ["June or September?", [["Chloe", "June, the whole summer ahead ☀️"], ["Dan", "September, warm sea, closings 🌊"], ["Mia", "whenever the flights line up 😂"]]],
+           ["Stay in Ibiza Town or Sant Antoni?", [["Sam", "Ibiza Town, old town nights 🏰"], ["Jess", "Sant Antoni, sunset strip 🌅"], ["Lewis", "split the week, sorted ✅"]]],
+           ["Big club night or sunset and an early one?", [["Ellie", "club night, obviously 🪩"], ["Tom", "sunset then bed, no shame 🌙"], ["Amy", "both. sleep in October 💀"]]],
+           ["Ride home pre-booked or the 6AM taxi queue?", [["Priya", "pre-booked, I'm not mad 🚕"], ["Dan", "queue is a character builder 😂"], ["Chloe", "Dan walked home last year 💀"]]]],
+ "end_big": "A OR B?", "end_mid": "Comment your 5 answers 👇 Follow for part 2", "end_chip": "IBIZA 2027 · WOULD YOU RATHER", "note": "Comments dramatised for fun",
+ "bg": ["SCRATCH/wy/h0.mp4", "SCRATCH/wy/h1.mp4", "SCRATCH/wy/h2.mp4", "SCRATCH/wy/h3.mp4", "SCRATCH/wy/h4.mp4", "SCRATCH/wy/h5.mp4", "SCRATCH/wy/h6.mp4"]}

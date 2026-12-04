@@ -57,9 +57,12 @@ bg = f'{D}/endbg.mp4'
 subprocess.run(['python3', os.path.join(ROOT, 'tools/kinetic_bg.py'), 'sun', 'lime', str(END), bg], check=True, stdout=subprocess.DEVNULL)
 CL = 9.0
 fc = (f'[0:v]trim=duration={CL},setpts=PTS-STARTPTS,scale=1080:1920:flags=lanczos,fps=30,setsar=1,format=yuv420p[a0];'
-      '[3:v]format=rgba[c0];[4:v]format=rgba[c1];[5:v]format=rgba[c2];'
-      "[a0][c0]overlay=0:0:enable='lt(t,3.2)'[a1];[a1][c1]overlay=0:0:enable='between(t,3.2,6.2)'[a2];"
-      "[a2][c2]overlay=0:0:enable='gte(t,6.2)',format=yuv420p[a];"
+      # captions never overlap: old one fades out (0.2 s), short gap, new one fades in (0.2 s)
+      '[3:v]format=rgba,fade=out:st=3.0:d=0.2:alpha=1[c0];'
+      '[4:v]format=rgba,fade=in:st=3.25:d=0.2:alpha=1,fade=out:st=6.0:d=0.2:alpha=1[c1];'
+      '[5:v]format=rgba,fade=in:st=6.25:d=0.2:alpha=1[c2];'
+      '[a0][c0]overlay=0:0:shortest=1[a1];[a1][c1]overlay=0:0:shortest=1[a2];'
+      '[a2][c2]overlay=0:0:shortest=1,format=yuv420p[a];'
       f'[1:v]fps=30,setsar=1,trim=duration={END},setpts=PTS-STARTPTS[b0];[2:v]format=rgba[o];'
       '[b0][o]overlay=0:0,format=yuv420p[b];[a][b]concat=n=2:v=1:a=0[v]')
 enc = ['-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-r', '30', '-movflags', '+faststart']

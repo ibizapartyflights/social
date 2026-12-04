@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""Generic edit for Rubén's Leonardo/Hailuo clips: timed captions (fade out -> short gap -> fade in, never overlapping)
++ brand end card. No zoom, lanczos 768x1344 -> 1080x1920. No AI wording on screen (label it in the app).
+Usage: python3 tools/leonardo_captions.py spec.json out_dir
+spec: {"name", "src", "clip": seconds of source to use, "keep_audio": bool (keep the original AI audio, silence on the end card),
+       "music": optional wav for the Instagram version when keep_audio is false,
+       "y": caption top (px), "size": max font px, "caps": [[[[text, colour], ...], sub_or_null, start, end], ...]}
+colours: white | lime | cyan. Keep captions inside y<540 when faces are in the upper half."""
+import sys, os, json, subprocess
+from PIL import Image, ImageDraw, ImageFont
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+spec = json.load(open(sys.argv[1])); D = sys.argv[2]; os.makedirs(D, exist_ok=True)
+W, H, END, FD = 1080, 1920, 2.8, 0.2
+COL = {'white': (255, 255, 255), 'lime': (200, 255, 46), 'cyan': (56, 225, 255)}
+LIME, CYAN, INK, BLK = COL['lime'], COL['cyan'], COL['white'], (0, 0, 0)
+PB = '/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf'; MONO = '/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf'
+F = ImageFont.truetype
+CL = float(spec['clip'])
+
+# end card (same as leonardo_santa_letter / leonardo_friday)
+im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); S = 420
+seal = Image.open(os.path.join(ROOT, 'assets/brand/perfil_sello_oscuro.png')).convert('RGBA').resize((S, S), Image.LANCZOS)
+m = Image.new('L', (S, S), 0); ImageDraw.Draw(m).ellipse((0, 0, S - 1, S - 1), fill=255); seal.putalpha(m)
+im.alpha_composite(seal, ((W - S) // 2, 260)); y = 740
+for t, c in [('IBIZA', INK), ('PARTY FLIGHTS', LIME)]:
+    s = 120; f = F(PB, s)
+    while d.textlength(t, font=f) > 900: s -= 4; f = F(PB, s)
+    w = d.textlength(t, font=f)
+    d.text(((W - w) / 2, y), t, font=f, fill=c, stroke_width=8, stroke_fill=BLK); y += int(s * 1.05)
+pan = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(pan).rounded_rectangle((150, y + 10, W - 150, y + 270), 36, fill=(4, 7, 46, 235))
+im.alpha_composite(pan); d = ImageDraw.Draw(im)
+f3 = F(MONO, 36); t = 'YOUR IBIZA DEAL HUNTERS'; w = d.textlength(t, font=f3)
+d.rectangle(((W - w) / 2 - 18, y + 30, (W + w) / 2 + 18, y + 86), fill=LIME); d.text(((W - w) / 2, y + 37), t, font=f3, fill=BLK)
+for t, fs, c, dy in [('Follow for Ibiza 2027', 50, CYAN, 125), ('@ibizapartyflights', 44, INK, 200)]:
+    f2 = F(PB, fs); w = d.textlength(t, font=f2); d.text(((W - w) / 2, y + dy), t, font=f2, fill=c, stroke_width=6, stroke_fill=BLK)
+im.save(f'{D}/end.png')
+
+caps = spec['caps']
+for k, (lines, sub, a, b) in enumerate(caps):
+    c = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dd = ImageDraw.Draw(c); y = spec.get('y', 250)
+    for t, col in lines:
+        s = spec.get('size', 118); f = F(PB, s)
+        while dd.textlength(t, font=f) > 900: s -= 4; f = F(PB, s)
+        dd.text((74, y + 8), t, font=f, fill=BLK, stroke_width=9, stroke_fill=BLK)
+        dd.text((70, y), t, font=f, fill=COL[col], stroke_width=9, stroke_fill=BLK); y += int(s * 1.02)
+    if sub:
+        f3 = F(MONO, 40); w = dd.textlength(sub, font=f3)
+        dd.rectangle((54, y + 20, 86 + w, y + 82), fill=LIME); dd.text((70, y + 28), sub, font=f3, fill=BLK)
+    c.save(f'{D}/c{k}.png')
+
+bg = f'{D}/endbg.mp4'
+subprocess.run(['python3', os.path.join(ROOT, 'tools/kinetic_bg.py'), 'sun', 'lime', str(END), bg], check=True, stdout=subprocess.DEVNULL)
+args = ['ffmpeg', '-v', 'error', '-y', '-i', spec['src'], '-i', bg, '-loop', '1', '-t', str(END), '-i', f'{D}/end.png']
+for k in range(len(caps)): args += ['-loop', '1', '-t', str(CL), '-i', f'{D}/c{k}.png']
+fc = f'[0:v]trim=duration={CL},setpts=PTS-STARTPTS,scale=1080:1920:flags=lanczos,fps=30,setsar=1,format=yuv420p[v0];'
+for k, (_, _, a, b) in enumerate(caps):
+    fl = f'[{3 + k}:v]format=rgba'
+    if a > 0: fl += f',fade=in:st={a}:d={FD}:alpha=1'
+    if b < CL: fl += f',fade=out:st={b - FD}:d={FD}:alpha=1'
+    fc += fl + f'[c{k}];[v{k}][c{k}]overlay=0:0:shortest=1[v{k + 1}];'
+n = len(caps)
+fc += (f'[v{n}]format=yuv420p[a];[1:v]fps=30,setsar=1,trim=duration={END},setpts=PTS-STARTPTS[b0];[2:v]format=rgba[o];'
+       '[b0][o]overlay=0:0,format=yuv420p[b];[a][b]concat=n=2:v=1:a=0[v]')
+enc = ['-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-r', '30', '-movflags', '+faststart']
+name = spec['name']
+if spec.get('keep_audio'):
+    fc += f';[0:a]atrim=duration={CL},asetpts=PTS-STARTPTS,aresample=48000,afade=out:st={CL - 0.3}:d=0.3,apad=whole_dur={CL + END}[au]'
+    out = f'{D}/{name}_tiktok.mp4'
+    subprocess.run(args + ['-filter_complex', fc, '-map', '[v]', '-map', '[au]'] + enc + ['-c:a', 'aac', '-b:a', '192k', out], check=True)
+    subprocess.run(['cp', out, f'{D}/{name}.mp4'], check=True)   # same file: original voices on both platforms
+else:
+    out = f'{D}/{name}_tiktok.mp4'
+    subprocess.run(args + ['-filter_complex', fc, '-map', '[v]', '-an'] + enc + [out], check=True)
+    if spec.get('music'):
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', out, '-i', spec['music'], '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
+                        '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', f'{D}/{name}.mp4'], check=True)
+print('done', name)

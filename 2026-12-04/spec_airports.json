@@ -1,0 +1,12 @@
+{"name": "reel_airports", "chip": "IBIZA 2027 · POV", "group": "IBIZA 2027 ☀️",
+ "hook": ["POV: 6 MATES,", "<span class=\"l\">5 DIFFERENT</span>", "<span class=\"l\">UK AIRPORTS</span>"],
+ "lock_time": "20:14", "lock_date": "Friday 4 December", "hook_bg": "SCRATCH/ap/s0.mp4", "hook_dur": 2.2, "hook_top": 180,
+ "notifs": [["Jess", "flights to Ibiza from Manchester? 🙋‍♀️"], ["Dan", "Birmingham pls 🙏"], ["Priya", "I'm in Glasgow remember 😭"]],
+ "scenes": [
+  {"bg": "SCRATCH/ap/s1.mp4", "dur": 1.8, "label": "THE <span class=\"c\">ROW</span>", "msgs": [["Tom", "Bristol is literally down the road"], ["Sam", "London Stansted or I'm out"]], "stamp": ""},
+  {"bg": "SCRATCH/ap/s2.mp4", "dur": 1.8, "label": "THE <span class=\"l\">FIX</span>", "msgs": [["you", "everyone books from their nearest airport"], ["you", "we meet in Ibiza 🙌"]], "stamp": "SORTED"},
+  {"bg": "SCRATCH/ap/s3.mp4", "dur": 1.8, "label": "THE <span class=\"c\">TIMES</span>", "msgs": [["Priya", "mine lands at 9am"], ["Dan", "mine lands at 11pm 💀"]], "stamp": ""},
+  {"bg": "SCRATCH/ap/s4.mp4", "dur": 1.8, "label": "THE <span class=\"l\">TRANSFER</span>", "msgs": [["you", "pre-book a transfer for each landing"], ["Jess", "nobody stuck at arrivals 🚕"]], "stamp": "SORTED"},
+  {"bg": "SCRATCH/ap/s5.mp4", "dur": 1.8, "label": "THE <span class=\"c\">DATES</span>", "msgs": [["Sam", "so when are we going?"], ["you", "opening dates 2027 not out yet 👀"]], "stamp": ""}],
+ "recap": {"bg": "SCRATCH/ap/s6.mp4", "dur": 2.4, "title": "AIRPORT ROW <span class=\"l\">SORTED</span>", "items": ["Nearest UK airport each", "Landing times shared", "Transfers pre-booked", "Meet at the hotel", "Dates: once they drop"], "sys": "Jess renamed the group: 5 AIRPORTS 1 ISLAND ☀️"},
+ "end": {"bg": "SCRATCH/ap/s7.mp4", "dur": 2.4, "big": "WHICH UK AIRPORT?", "mid": "Comment where you're flying from 👇", "chip": "IBIZA 2027 · FOLLOW FOR MORE"}}

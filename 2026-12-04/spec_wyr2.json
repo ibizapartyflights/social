@@ -1,0 +1,8 @@
+{"name": "reel_wyr2", "chip": "IBIZA 2027 · PART 2", "label": "WOULD YOU RATHER", "hook_big": ["WOULD YOU RATHER:", "IBIZA PART 2"], "hook_mid": "5 more impossible choices. Pick A or B 💬", "hook_teaser": ["Mia", "number 4 is a proper argument 😭"],
+ "items": [["Villa in the hills or hotel by the beach?", [["Amy", "villa, a pool all to ourselves 🏡"], ["Tom", "hotel, I'm not driving 40 mins 😂"], ["Priya", "hotel first, villa for the last nights ✅"]]],
+           ["Quiet north coast or Sant Antoni sunsets?", [["Chloe", "north, quiet calas all day 🌿"], ["Dan", "sunset strip every single night 🌅"], ["Mia", "north by day, San An by night 🙌"]]],
+           ["Boat to Formentera or a day at Cala Comte?", [["Sam", "Formentera, that water though 😍"], ["Jess", "Cala Comte, no ferry needed ☀️"], ["Lewis", "both. it's a holiday 💀"]]],
+           ["Opening week or closing week?", [["Ellie", "openings, fresh season energy 🪩"], ["Tom", "closings in September, warm sea 🌊"], ["Amy", "whichever dates drop first 👀"]]],
+           ["Hand luggage only or a full suitcase?", [["Priya", "hand luggage, I'm a pro 🎒"], ["Dan", "suitcase, two outfits a day"], ["Chloe", "Dan's bringing 3 suitcases 😭"]]]],
+ "end_big": "A OR B?", "end_mid": "Comment your 5 answers 👇 Follow for part 3", "end_chip": "IBIZA 2027 · WOULD YOU RATHER", "note": "Comments dramatised for fun",
+ "bg": ["SCRATCH/w2/h0.mp4", "SCRATCH/w2/h1.mp4", "SCRATCH/w2/h2.mp4", "SCRATCH/w2/h3.mp4", "SCRATCH/w2/h4.mp4", "SCRATCH/w2/h5.mp4", "SCRATCH/w2/h6.mp4"]}

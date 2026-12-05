@@ -1,0 +1,12 @@
+{"name": "reel_xmasdo", "chip": "IBIZA 2027 · POV", "group": "WORK XMAS DO 🎄",
+ "hook": ["POV: THE WORK", "<span class=\"l\">CHRISTMAS DO</span>", "<span class=\"l\">BECOMES IBIZA</span>"],
+ "lock_time": "23:12", "lock_date": "Saturday 5 December", "hook_bg": "SCRATCH/xp/s0.mp4", "hook_dur": 2.2, "hook_top": 180,
+ "notifs": [["Becky (Accounts)", "who's still on the dance floor? 🪩"], ["Jordan", "DJ just played an Ibiza classic 😭"], ["Becky (Accounts)", "ok hear me out…"]],
+ "scenes": [
+  {"bg": "SCRATCH/xp/s1.mp4", "dur": 1.8, "label": "THE <span class=\"c\">IDEA</span>", "msgs": [["Becky (Accounts)", "Ibiza 2027. all of us. girls holiday + lads"], ["Jordan", "I'm SO in 🙋"]], "stamp": ""},
+  {"bg": "SCRATCH/xp/s2.mp4", "dur": 1.8, "label": "THE <span class=\"l\">SIGN-UPS</span>", "msgs": [["Nadia", "me ✋"], ["Kieran (IT)", "me, if I'm allowed out of the server room 😂"]], "stamp": ""},
+  {"bg": "SCRATCH/xp/s3.mp4", "dur": 1.8, "label": "THE <span class=\"c\">PLAN</span>", "msgs": [["you", "base in Ibiza Town, day trip to Formentera"], ["Nadia", "sunset at least once 🌅"]], "stamp": "SORTED"},
+  {"bg": "SCRATCH/xp/s4.mp4", "dur": 1.8, "label": "THE <span class=\"l\">HOLIDAY FORM</span>", "msgs": [["Jordan", "we all need the same week off 💀"], ["you", "book the leave Monday, first come first served"]], "stamp": "SORTED"},
+  {"bg": "SCRATCH/xp/s5.mp4", "dur": 1.8, "label": "THE <span class=\"c\">DATES</span>", "msgs": [["Kieran (IT)", "when are the openings?"], ["you", "opening dates 2027 not out yet 👀"]], "stamp": ""}],
+ "recap": {"bg": "SCRATCH/xp/s6.mp4", "dur": 2.4, "title": "XMAS DO PLAN <span class=\"l\">SORTED</span>", "items": ["Who's in: the whole team", "Base: Ibiza Town", "Leave booked Monday", "Ride home pre-booked", "Dates: once they drop"], "sys": "Becky renamed the group: OFFICE → IBIZA 2027 ☀️"},
+ "end": {"bg": "SCRATCH/xp/s7.mp4", "dur": 2.4, "big": "WOULD YOUR WORK CREW?", "mid": "Tag the colleague who'd come 👇", "chip": "IBIZA 2027 · FOLLOW FOR MORE"}}

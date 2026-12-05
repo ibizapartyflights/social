@@ -1,0 +1,8 @@
+{"name": "reel_wyr3", "chip": "IBIZA 2027 · PART 3", "label": "WOULD YOU RATHER", "hook_big": ["WOULD YOU RATHER:", "IBIZA PART 3"], "hook_mid": "The final 5 impossible choices 💬", "hook_teaser": ["Ellie", "number 5 decides the whole trip 😭"],
+ "items": [["Sunrise at a beach or sunset at a cliff?", [["Jess", "sunrise, nobody else there 🌅"], ["Tom", "sunset, I need my sleep 😂"], ["Priya", "sunset AND sunrise, sleep on the flight ✈️"]]],
+           ["Beach day with the crew or a boat day?", [["Chloe", "boat, obviously 🛥️"], ["Dan", "beach, no seasick risk 💀"], ["Mia", "beach day 1, boat day 3 ✅"]]],
+           ["6am flight or 10pm flight home?", [["Sam", "6am, more time back home 😴"], ["Amy", "10pm, one last beach day ☀️"], ["Lewis", "10pm. never again the 6am 😭"]]],
+           ["Day party or night out?", [["Ellie", "day party, sunshine and house 🪩"], ["Jess", "night out, lasers or nothing 🔦"], ["Tom", "both, holiday rules 🙌"]]],
+           ["Pre-booked ride home or the taxi queue?", [["Priya", "pre-booked, straight to bed 🚕"], ["Dan", "the queue builds character 😂"], ["Chloe", "Dan, we're pre-booking 🙄"]]]],
+ "end_big": "A OR B?", "end_mid": "Comment your 5 answers 👇 Follow for more Ibiza 2027", "end_chip": "IBIZA 2027 · WOULD YOU RATHER", "note": "Comments dramatised for fun",
+ "bg": ["SCRATCH/w3/h0.mp4", "SCRATCH/w3/h1.mp4", "SCRATCH/w3/h2.mp4", "SCRATCH/w3/h3.mp4", "SCRATCH/w3/h4.mp4", "SCRATCH/w3/h5.mp4", "SCRATCH/w3/h6.mp4"]}

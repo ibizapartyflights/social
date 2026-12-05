@@ -1,0 +1,7 @@
+{"name": "reel_boathouses", "layout": "top", "chip": "IBIZA SPAIN · HIDDEN COVES", "hook_big": ["5 IBIZA FISHING", "COVES BRITS", "NEVER FIND"], "hook_mid": "Look for the old boathouses on the rocks", "hook_photo": "SCRATCH/bh/h0.mp4",
+ "tips": [["ES PORTITXOL", "A tiny horseshoe cove up north. Around a 20-minute walk, fishing huts round the bay", "NORTH", "SCRATCH/bh/b1.mp4"],
+          ["SA CALETA", "Red cliffs and boathouses right next to an ancient Phoenician settlement", "SOUTH", "SCRATCH/bh/b2.mp4"],
+          ["CALA DE PORROIG", "A bay sheltered nearly all year round. Old boathouses line the edge", "SOUTH-WEST", "SCRATCH/bh/b3.mp4"],
+          ["ES CAVALLET", "A long beach in the salt flats park, with boathouses at the end", "SOUTH", "SCRATCH/bh/b4.mp4"],
+          ["CALA COMTE", "Everyone's here for sunset. Few notice the protected boathouses", "WEST", "SCRATCH/bh/b5.mp4"]],
+ "end_big": "WHICH ONE FIRST?", "end_mid": "Comment 1 to 5. Quiet cove or beach club?", "end_chip": "IBIZA SPAIN · FOLLOW FOR MORE", "end_photo": "SCRATCH/bh/k6.mp4"}

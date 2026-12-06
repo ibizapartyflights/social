@@ -1,0 +1,12 @@
+{"name": "reel_toopricey", "chip": "IBIZA 2027 · POV", "group": "GIRLS HOLIDAY 2027 ☀️",
+ "hook": ["POV: YOUR MATE", "<span class=\"l\">SAYS IBIZA'S</span>", "<span class=\"l\">TOO PRICEY</span>"],
+ "lock_time": "20:47", "lock_date": "Sunday 6 December", "hook_bg": "SCRATCH/ex/s0.mp4", "hook_dur": 2.2, "hook_top": 180,
+ "notifs": [["Mia", "Ibiza's too expensive for me this year 😩"], ["Jess", "wait, don't drop out yet"], ["Priya", "we can make this work 👀"]],
+ "scenes": [
+  {"bg": "SCRATCH/ex/s1.mp4", "dur": 1.8, "label": "THE <span class=\"c\">FLIGHTS</span>", "msgs": [["Jess", "set a price alert, midweek can be cheaper ✈️"], ["you", "Manchester or Stansted, whichever drops first"]], "stamp": "SORTED"},
+  {"bg": "SCRATCH/ex/s2.mp4", "dur": 1.8, "label": "THE <span class=\"l\">ROOM</span>", "msgs": [["Priya", "one apartment, split 4 ways 🏠"], ["Mia", "ok that actually helps"]], "stamp": "SORTED"},
+  {"bg": "SCRATCH/ex/s3.mp4", "dur": 1.8, "label": "THE <span class=\"c\">RIDES</span>", "msgs": [["you", "airport transfer booked ahead, split 4 ways 🚕"], ["Jess", "same for the ride home every night"]], "stamp": "SORTED"},
+  {"bg": "SCRATCH/ex/s4.mp4", "dur": 1.8, "label": "THE <span class=\"l\">DAYS</span>", "msgs": [["Priya", "beach days and sunsets cost nothing 🌅"], ["Mia", "Cala Comte sunset is free?? 😍"]], "stamp": ""},
+  {"bg": "SCRATCH/ex/s5.mp4", "dur": 1.8, "label": "THE <span class=\"c\">POT</span>", "msgs": [["you", "a little into the Ibiza pot every payday 🐷"], ["Mia", "ok… I'm back in 🙋"]], "stamp": "SORTED"}],
+ "recap": {"bg": "SCRATCH/ex/s6.mp4", "dur": 2.4, "title": "GIRLS HOLIDAY PLAN <span class=\"l\">SORTED</span>", "items": ["Flights: price alert on", "Room: split 4 ways", "Transfer: pre-booked, split", "Days: beaches + sunsets", "Pot: every payday"], "sys": "Mia renamed the group: SKINT → IBIZA 2027 ☀️"},
+ "end": {"bg": "SCRATCH/ex/s7.mp4", "dur": 2.4, "big": "HOW ARE YOU SAVING?", "mid": "Tag the mate who said 'too expensive' 👇", "chip": "IBIZA 2027 · FOLLOW FOR MORE"}}

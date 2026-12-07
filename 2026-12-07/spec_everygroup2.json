@@ -1,0 +1,114 @@
+{
+ "name": "reel_everygroup2",
+ "chip": "IBIZA 2027 · PART 2",
+ "label": "EVERY IBIZA GROUP HAS ONE",
+ "hook_big": [
+  "EVERY IBIZA GROUP",
+  "HAS ONE: PART 2"
+ ],
+ "hook_mid": "Which one are you? Be honest 💬",
+ "hook_teaser": [
+  "Jess",
+  "number 4 saved our whole holiday 😭"
+ ],
+ "items": [
+  [
+   "The one still asleep at 2pm",
+   [
+    [
+     "Jess",
+     "she missed the boat. literally 🛥️"
+    ],
+    [
+     "Tom",
+     "set 4 alarms, heard none 😴"
+    ],
+    [
+     "Priya",
+     "we left her a croissant ☕"
+    ]
+   ]
+  ],
+  [
+   "The 'I know a guy' one",
+   [
+    [
+     "Sam",
+     "he knows a guy for everything 🤝"
+    ],
+    [
+     "Mia",
+     "the guy is always his cousin 😂"
+    ],
+    [
+     "Lewis",
+     "never worked once 💀"
+    ]
+   ]
+  ],
+  [
+   "The photographer: 'one more, the light's perfect'",
+   [
+    [
+     "Ellie",
+     "300 photos of one sunset 📸"
+    ],
+    [
+     "Dan",
+     "my arms ache from holding the phone"
+    ],
+    [
+     "Chloe",
+     "the photos ARE unreal though 😍"
+    ]
+   ]
+  ],
+  [
+   "The one with factor 50 for everyone",
+   [
+    [
+     "Priya",
+     "suncream mum of the group 🧴"
+    ],
+    [
+     "Amy",
+     "saved us all on day 1 🙏"
+    ],
+    [
+     "Tom",
+     "lobster gang reporting in 🦞"
+    ]
+   ]
+  ],
+  [
+   "The one booking next year on the flight home",
+   [
+    [
+     "Mia",
+     "'same time 2027?' before take-off ✈️"
+    ],
+    [
+     "Jess",
+     "group chat renamed before we land 😭"
+    ],
+    [
+     "Sam",
+     "honestly… yes 🙋"
+    ]
+   ]
+  ]
+ ],
+ "end_big": "WHICH ONE ARE YOU?",
+ "end_mid": "Tag your group 👇 Follow for part 3",
+ "end_chip": "IBIZA 2027 · EVERY GROUP HAS ONE",
+ "note": "Comments dramatised for fun",
+ "bg": [
+  "/tmp/claude-0/-home-claude-social/f3694e62-dadd-5840-bb8b-6c7d0baa6cb3/scratchpad/eg/h0.mp4",
+  "/tmp/claude-0/-home-claude-social/f3694e62-dadd-5840-bb8b-6c7d0baa6cb3/scratchpad/eg/h1.mp4",
+  "/tmp/claude-0/-home-claude-social/f3694e62-dadd-5840-bb8b-6c7d0baa6cb3/scratchpad/eg/h2.mp4",
+  "/tmp/claude-0/-home-claude-social/f3694e62-dadd-5840-bb8b-6c7d0baa6cb3/scratchpad/eg/h3.mp4",
+  "/tmp/claude-0/-home-claude-social/f3694e62-dadd-5840-bb8b-6c7d0baa6cb3/scratchpad/eg/h4.mp4",
+  "/tmp/claude-0/-home-claude-social/f3694e62-dadd-5840-bb8b-6c7d0baa6cb3/scratchpad/eg/h5.mp4",
+  "/tmp/claude-0/-home-claude-social/f3694e62-dadd-5840-bb8b-6c7d0baa6cb3/scratchpad/eg/h6.mp4"
+ ]
+}

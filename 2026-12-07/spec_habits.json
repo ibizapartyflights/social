@@ -1,0 +1,48 @@
+{
+ "name": "reel_habits",
+ "layout": "top",
+ "chip": "IBIZA SPAIN · DO AS LOCALS",
+ "hook_big": [
+  "5 SPANISH HABITS",
+  "BRITS NEVER",
+  "COPY IN IBIZA"
+ ],
+ "hook_mid": "Number 1 changes your whole night",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/f3694e62-dadd-5840-bb8b-6c7d0baa6cb3/scratchpad/sh/h0.mp4",
+ "tips": [
+  [
+   "DINNER AT 9",
+   "Locals usually eat dinner at 9pm or later. Book a late table",
+   "EVENING",
+   "/tmp/claude-0/-home-claude-social/f3694e62-dadd-5840-bb8b-6c7d0baa6cb3/scratchpad/sh/b1.mp4"
+  ],
+  [
+   "MENÚ DEL DÍA",
+   "A set lunch many places offer on weekdays. Starter, main, dessert",
+   "LUNCH",
+   "/tmp/claude-0/-home-claude-social/f3694e62-dadd-5840-bb8b-6c7d0baa6cb3/scratchpad/sh/b2.mp4"
+  ],
+  [
+   "SAY 'HOLA'",
+   "Say hello when you walk into a shop or café. It goes a long way",
+   "MANNERS",
+   "/tmp/claude-0/-home-claude-social/f3694e62-dadd-5840-bb8b-6c7d0baa6cb3/scratchpad/sh/b3.mp4"
+  ],
+  [
+   "THE SLOW AFTERNOON",
+   "Long lunch, then take it easy in the heat. Save energy for later",
+   "AFTERNOON",
+   "/tmp/claude-0/-home-claude-social/f3694e62-dadd-5840-bb8b-6c7d0baa6cb3/scratchpad/sh/b4.mp4"
+  ],
+  [
+   "THE EVENING PASEO",
+   "A slow walk along the seafront before dinner. Free and lovely",
+   "SUNSET",
+   "/tmp/claude-0/-home-claude-social/f3694e62-dadd-5840-bb8b-6c7d0baa6cb3/scratchpad/sh/b5.mp4"
+  ]
+ ],
+ "end_big": "WHICH ONE WILL YOU COPY?",
+ "end_mid": "Comment 1 to 5. Follow for more Ibiza Spain",
+ "end_chip": "IBIZA SPAIN · FOLLOW FOR MORE",
+ "end_photo": "/tmp/claude-0/-home-claude-social/f3694e62-dadd-5840-bb8b-6c7d0baa6cb3/scratchpad/sh/k6.mp4"
+}

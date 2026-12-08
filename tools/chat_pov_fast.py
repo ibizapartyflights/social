@@ -26,26 +26,26 @@ body{font-family:P,'Noto Color Emoji';color:#fff}
 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,7,46,.55),rgba(4,7,46,.25) 45%,rgba(4,7,46,.6))}
 #lock .clock{position:absolute;left:0;right:0;top:610px;text-align:center;font:700 210px/1 P;letter-spacing:-.03em;text-shadow:0 6px 0 #000}
 #lock .date{position:absolute;left:0;right:0;top:830px;text-align:center;font:500 44px P;color:#38E1FF}
-#lock .hk{position:absolute;left:64px;right:64px;top:250px}
-.nt{position:absolute;left:70px;right:70px;height:150px;border-radius:36px;background:rgba(255,255,255,.94);color:#04072E;display:flex;gap:22px;align-items:center;padding:0 28px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+#lock .hk{position:absolute;left:64px;right:220px;top:290px}
+.nt{position:absolute;left:70px;right:220px;height:150px;border-radius:36px;background:rgba(255,255,255,.94);color:#04072E;display:flex;gap:22px;align-items:center;padding:0 28px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .nt .av{flex:none;width:84px;height:84px;border-radius:22px;background:#0A1A8F;color:#C8FF2E;font:700 44px P;display:flex;align-items:center;justify-content:center}
 .nt b{font:700 32px P;display:block}.nt span{font:500 34px/1.2 P,'Noto Color Emoji'}
-.lab{position:absolute;left:64px;top:250px}
+.lab{position:absolute;left:64px;top:290px}
 .lab .big{margin-top:20px;font-size:110px}
-.bub{position:absolute;left:60px;max-width:900px;padding:24px 36px 28px;border-radius:44px;background:#fff;color:#04072E;font:500 60px/1.2 P,'Noto Color Emoji';box-shadow:0 14px 0 rgba(0,0,0,.35);transform-origin:left bottom}
-.bub.me{left:auto;right:60px;background:#C8FF2E;transform-origin:right bottom}
+.bub{position:absolute;left:60px;max-width:800px;padding:24px 36px 28px;border-radius:44px;background:#fff;color:#04072E;font:500 60px/1.2 P,'Noto Color Emoji';box-shadow:0 14px 0 rgba(0,0,0,.35);transform-origin:left bottom}
+.bub.me{left:auto;right:220px;background:#C8FF2E;transform-origin:right bottom}
 .bub .w{display:block;font:700 34px P;color:#3150FF}
 .typ{position:absolute;left:60px;width:200px;height:100px;border-radius:50px;background:#fff;display:flex;gap:16px;align-items:center;justify-content:center}
 .typ i{width:22px;height:22px;border-radius:50%;background:#3150FF;display:block}
-.stamp{position:absolute;right:70px;top:620px;border:10px solid #C8FF2E;color:#C8FF2E;font:700 92px/1 P;padding:12px 30px;border-radius:20px;background:rgba(4,7,46,.7);transform:rotate(-9deg)}
-#cnt{position:absolute;right:60px;top:170px;background:#04072E;border:4px solid #38E1FF;color:#38E1FF;font:700 40px 'DejaVu Sans Mono',monospace;padding:6px 18px;border-radius:14px;display:none}
+.stamp{position:absolute;right:220px;top:620px;border:10px solid #C8FF2E;color:#C8FF2E;font:700 92px/1 P;padding:12px 30px;border-radius:20px;background:rgba(4,7,46,.7);transform:rotate(-9deg)}
+#cnt{position:absolute;right:220px;top:290px;background:#04072E;border:4px solid #38E1FF;color:#38E1FF;font:700 40px 'DejaVu Sans Mono',monospace;padding:6px 18px;border-radius:14px;display:none}
 #bar{position:absolute;left:0;top:0;height:14px;background:#C8FF2E}
-#recap .box{position:absolute;left:60px;right:60px;top:560px;border-radius:44px;background:rgba(4,7,46,.86);border:4px solid #38E1FF;padding:40px 46px}
+#recap .box{position:absolute;left:60px;right:220px;top:560px;border-radius:44px;background:rgba(4,7,46,.86);border:4px solid #38E1FF;padding:40px 46px}
 #recap .it{font:700 58px/1.25 P,'Noto Color Emoji';display:flex;gap:24px;align-items:center;margin:14px 0}
 #recap .it u{text-decoration:none;flex:none;width:72px;height:72px;border-radius:18px;border:5px solid #C8FF2E;display:flex;align-items:center;justify-content:center;color:#04072E;font:700 50px P}
 #recap .sys{margin-top:30px;font:500 40px P,'Noto Color Emoji';color:#C8FF2E}
 #end{background:rgba(4,7,46,.82)}
-#end .in{position:absolute;left:64px;right:64px;top:420px}
+#end .in{position:absolute;left:64px;right:220px;top:420px}
 #end img{width:200px;border-radius:50%}#end h2{font:700 124px/1 P;color:#C8FF2E;margin-top:40px;text-transform:uppercase}
 #end p{font:700 62px/1.15 P;margin-top:28px}#end .chip{margin-top:40px;background:#fff}#end .h{font:500 44px P;color:#38E1FF;margin-top:30px}
 </style></head><body><div id="root"></div><div id="cnt"></div><div id="bar"></div>
@@ -97,7 +97,7 @@ window.render=function(T){
   } else { cnt.style.display='none'; const k=e(lt/.25); document.querySelector('#end .in').style.transform=`translateY(${Math.round((1-k)*80)}px)`; }
 };
 </script></body></html>'''
-page = page.replace('#lock .hk{position:absolute;left:64px;right:64px;top:250px}', '#lock .hk{position:absolute;left:64px;right:64px;top:%dpx}' % spec.get('hook_top', 250))  # optional spec hook_top for 3-line hooks
+page = page.replace('#lock .hk{position:absolute;left:64px;right:220px;top:290px}', '#lock .hk{position:absolute;left:64px;right:220px;top:%dpx}' % max(290, spec.get('hook_top', 290)))  # optional spec hook_top for 3-line hooks
 page = page.replace('__SPEC__', json.dumps(spec, ensure_ascii=False)).replace('__SEAL__', seal)
 open(D + 'chat.html', 'w', encoding='utf-8').write(page)
 N = int(round(TOT * 30))

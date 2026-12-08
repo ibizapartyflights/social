@@ -10,6 +10,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 spec = json.load(open(sys.argv[1])); D = sys.argv[2]; os.makedirs(D, exist_ok=True)
 W, H = 1080, 1920
+WR = 900  # layout width: everything ends by x=860 (TikTok buttons on the right, Rubén 08/12/2026)
 NIGHT, DEEP, ROYAL, LIME, CYAN, INK, BLK = (4, 7, 46), (10, 26, 143), (49, 80, 255), (200, 255, 46), (56, 225, 255), (255, 255, 255), (0, 0, 0)
 PB = '/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf'
 PM = '/usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf'
@@ -59,7 +60,7 @@ def seal(size):
 def panel(im, box, a=200, col=NIGHT):
     ov = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(ov).rounded_rectangle(box, 36, fill=col + (a,)); im.alpha_composite(ov)
 def progress(d, i):
-    seg = (W - 140 - (N - 1) * 10) / N
+    seg = (WR - 140 - (N - 1) * 10) / N
     for k in range(N):
         x = 70 + k * (seg + 10); d.rounded_rectangle((x, 120, x + seg, 130), 5, fill=LIME if k < i else (255, 255, 255, 120))
 def blank(): return Image.new('RGBA', (W, H), (0, 0, 0, 0))
@@ -68,13 +69,13 @@ AV = [LIME, CYAN, (255, 138, 92), (255, 61, 139), ROYAL]
 def bubble(k, name, text, y, side):
     im = blank(); d = ImageDraw.Draw(im); tf = F(PM, 44); nf = F(PB, 34)
     maxw = 640; lines = wrap(d, text, tf, maxw); bw = max(tlen(d, l, tf) for l in lines + [name]) + 70; bh = 70 + 58 * len(lines)
-    x = 150 if side == 0 else W - 70 - bw
+    x = 150 if side == 0 else WR - 70 - bw
     ax = 70 if side == 0 else None
     col = AV[sum(map(ord, name)) % len(AV)]
     if side == 0:
         d.ellipse((60, y + 6, 130, y + 76), fill=col); d.text((95, y + 41), name[0], font=F(PB, 38), fill=BLK, anchor='mm')
     else:
-        x = W - 150 - bw; d.ellipse((W - 130, y + 6, W - 60, y + 76), fill=col); d.text((W - 95, y + 41), name[0], font=F(PB, 38), fill=BLK, anchor='mm')
+        x = WR - 150 - bw; d.ellipse((WR - 130, y + 6, WR - 60, y + 76), fill=col); d.text((WR - 95, y + 41), name[0], font=F(PB, 38), fill=BLK, anchor='mm')
     d.rounded_rectangle((x, y, x + bw, y + bh), 34, fill=(255, 255, 255, 245))
     tail = [(x + 10, y + 30), (x - 18, y + 52), (x + 26, y + 50)] if side == 0 else [(x + bw - 10, y + 30), (x + bw + 18, y + 52), (x + bw - 26, y + 50)]
     d.polygon(tail, fill=(255, 255, 255, 245))
@@ -83,13 +84,13 @@ def bubble(k, name, text, y, side):
     return im, bh
 
 def hook():
-    im = blank(); d = ImageDraw.Draw(im); panel(im, (40, 330, W - 40, 1240), 175); d = ImageDraw.Draw(im)
+    im = blank(); d = ImageDraw.Draw(im); panel(im, (40, 330, WR - 40, 1240), 175); d = ImageDraw.Draw(im)
     y = chip(d, 80, 380, spec['chip'], F(MONO, 38), LIME) + 30
     sz = 150
-    while sz > 60 and any(d.textlength(s, font=F(PB, sz)) > W - 170 for s in spec['hook_big']): sz -= 4
+    while sz > 60 and any(d.textlength(s, font=F(PB, sz)) > WR - 170 for s in spec['hook_big']): sz -= 4
     for s in spec['hook_big']: d.text((74, y), s, font=F(PB, sz), fill=INK, stroke_width=6, stroke_fill=BLK); y += int(sz * 1.02)
     y += 16
-    for s in wrap(d, spec['hook_mid'], F(PB, 64), W - 170): draw_rich(im, d, (78, y), s, F(PB, 64), LIME, 4); y += 78
+    for s in wrap(d, spec['hook_mid'], F(PB, 64), WR - 170): draw_rich(im, d, (78, y), s, F(PB, 64), LIME, 4); y += 78
     # teaser bubble already visible on frame 0
     b, _ = bubble(0, spec.get('hook_teaser', ['Jess', 'nah you did NOT just say that 😭'])[0], spec.get('hook_teaser', ['Jess', 'nah you did NOT just say that 😭'])[1], y + 40, 1)
     im.alpha_composite(b); im.save(os.path.join(D, 's0_base.png'))
@@ -97,14 +98,14 @@ def hook():
 
 def item(i, label, statement, comments):
     im = blank(); d = ImageDraw.Draw(im); progress(d, i)
-    tf = F(PB, 100); lines = wrap(d, statement, tf, W - 170)
-    if len(lines) > 2: tf = F(PB, 84); lines = wrap(d, statement, tf, W - 170)
-    top = 200; ph = 150 + int(tf.size * 1.05) * len(lines)
-    panel(im, (40, top, W - 40, top + ph), 205); d = ImageDraw.Draw(im)
+    tf = F(PB, 100); lines = wrap(d, statement, tf, WR - 170)
+    if len(lines) > 2: tf = F(PB, 84); lines = wrap(d, statement, tf, WR - 170)
+    top = 290; ph = 150 + int(tf.size * 1.05) * len(lines)
+    panel(im, (40, top, WR - 40, top + ph), 205); d = ImageDraw.Draw(im)
     chip(d, 80, top + 36, f'{label} {i:02d}/{N:02d}', F(MONO, 40), LIME)
     y = top + 112
     for l in lines: d.text((76, y), l, font=tf, fill=INK); y += int(tf.size * 1.05)
-    ei = emoji_img('🗣️', 90); im.alpha_composite(ei, (W - 80 - ei.width, top + 24))
+    ei = emoji_img('🗣️', 90); im.alpha_composite(ei, (WR - 80 - ei.width, top + 24))
     im.save(os.path.join(D, f's{i}_base.png'))
     y = top + ph + 70; layers = []
     for k, (name, text) in enumerate(comments):
@@ -112,12 +113,12 @@ def item(i, label, statement, comments):
     return layers
 
 def end():
-    k = N + 1; im = blank(); d = ImageDraw.Draw(im); panel(im, (40, 330, W - 40, 1300), 190); d = ImageDraw.Draw(im)
+    k = N + 1; im = blank(); d = ImageDraw.Draw(im); panel(im, (40, 330, WR - 40, 1300), 190); d = ImageDraw.Draw(im)
     sl = seal(200); im.alpha_composite(sl, (80, 380))
     y = 620; sz = 140
-    while sz > 60 and d.textlength(spec['end_big'], font=F(PB, sz)) > W - 170: sz -= 4
+    while sz > 60 and d.textlength(spec['end_big'], font=F(PB, sz)) > WR - 170: sz -= 4
     d.text((74, y), spec['end_big'], font=F(PB, sz), fill=LIME, stroke_width=6, stroke_fill=BLK); y += int(sz * 1.15)
-    for s in wrap(d, spec['end_mid'], F(PB, 62), W - 170): draw_rich(im, d, (78, y), s, F(PB, 62), INK, 4); y += 76
+    for s in wrap(d, spec['end_mid'], F(PB, 62), WR - 170): draw_rich(im, d, (78, y), s, F(PB, 62), INK, 4); y += 76
     y = chip(d, 80, y + 30, spec['end_chip'], F(MONO, 42), INK) + 26
     d.text((80, y), '@ibizapartyflights', font=F(PM, 46), fill=CYAN, stroke_width=3, stroke_fill=BLK)
     if spec.get('note'): d.text((80, 1240), spec['note'], font=F(PM, 28), fill=(255, 255, 255, 190))

@@ -20,7 +20,7 @@ F = ImageFont.truetype
 N = len(spec['tips'])
 SAFE = spec.get('layout') == 'safe'  # 'safe': text block raised and narrowed to clear TikTok's caption + right-hand buttons
 DY = -640 if spec.get('layout') == 'top' else (-430 if SAFE else 0)  # 'top': text over the sky, for scene videos from beach_scene_bg.py
-MW = W - 250 if SAFE else W - 140  # max text width
+MW = 790  # max text width: text ends by x=860 (TikTok buttons, Rubén 08/12/2026)
 DUR = [2.3] + [1.9] * N + [2.6]
 
 def wrap(d, text, font, maxw):
@@ -92,7 +92,7 @@ def tip(i, title, sub, tag):
 
 def end():
     k = N + 1; a = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(a)
-    sl = seal(210); a.paste(sl, (70, 880 + DY), sl)
+    sl = seal(180 if DY == -640 else 210); a.paste(sl, (70, 285 if DY == -640 else 880 + DY), sl)  # top layout: seal below TikTok search bar (y>=280)
     bf, ls = fit_lines(d, spec['end_big'], PB, 140, MW, 2); y = 1120 + DY
     for s in ls: st(d, (64, y), s, bf, LIME, 7); y += int(bf.size * 1.04)
     mf = F(PB, 62)

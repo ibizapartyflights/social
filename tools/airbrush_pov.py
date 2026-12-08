@@ -20,7 +20,7 @@ body{font-family:P,'Noto Color Emoji';color:#fff}
  background:linear-gradient(180deg,#fff 0%,#fdf2ff 38%,#9d7bff 50%,#ff86c8 72%,#fff1fa 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
  -webkit-text-stroke:3px #2b0b63;filter:drop-shadow(0 7px 0 #2b0b63) drop-shadow(0 0 18px rgba(255,120,220,.55))}
 .chip{display:inline-block;background:linear-gradient(90deg,#ff6ec7,#7b5cff);color:#fff;font:700 36px 'DejaVu Sans Mono',monospace;padding:8px 20px;border-radius:10px;box-shadow:0 5px 0 #2b0b63}
-.nt{position:absolute;left:60px;width:840px;height:104px;border-radius:30px;background:rgba(255,255,255,.93);color:#1d0745;display:flex;gap:18px;align-items:center;padding:0 22px;box-shadow:0 8px 24px rgba(43,11,99,.45)}
+.nt{position:absolute;left:60px;width:800px;height:104px;border-radius:30px;background:rgba(255,255,255,.93);color:#1d0745;display:flex;gap:18px;align-items:center;padding:0 22px;box-shadow:0 8px 24px rgba(43,11,99,.45)}
 .nt .av{flex:none;width:66px;height:66px;border-radius:18px;background:linear-gradient(135deg,#ff6ec7,#7b5cff);color:#fff;font:700 36px P;display:flex;align-items:center;justify-content:center}
 .nt b{font:700 25px P;display:block;color:#7b5cff}.nt span{font:500 31px/1.15 P,'Noto Color Emoji'}
 .bub{position:absolute;padding:20px 30px 24px;border-radius:40px;background:#fff;color:#1d0745;font:500 46px/1.18 P,'Noto Color Emoji';box-shadow:0 10px 0 #2b0b63}

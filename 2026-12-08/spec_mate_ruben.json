@@ -1,0 +1,51 @@
+{
+ "panels": [
+  [
+   "assets/photos_ruben/2026-12-08/stage_open_air.jpg",
+   100,
+   700
+  ],
+  [
+   "assets/photos_ruben/2026-12-08/disco_ball.jpg",
+   0,
+   420
+  ],
+  [
+   "assets/photos_ruben/2026-12-08/booth.jpg",
+   453,
+   800
+  ]
+ ],
+ "blur": [
+  [
+   184,
+   177,
+   277,
+   491
+  ],
+  [
+   868,
+   177,
+   979,
+   491
+  ],
+  [
+   0,
+   380,
+   198,
+   491
+  ]
+ ],
+ "words": [
+  "IBIZA",
+  "IS WAITING",
+  "FOR",
+  "US",
+  "MATE"
+ ],
+ "colour": [
+  255,
+  196,
+  46
+ ]
+}

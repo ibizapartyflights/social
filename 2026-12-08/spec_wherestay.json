@@ -1,0 +1,131 @@
+{
+ "name": "reel_wherestay",
+ "chip": "IBIZA 2027 · POV",
+ "group": "GIRLS HOLIDAY 2027 ☀️",
+ "hook": [
+  "POV: 4 GIRLS,",
+  "<span class=\"l\">4 DIFFERENT</span>",
+  "<span class=\"l\">IBIZA AREAS</span>"
+ ],
+ "lock_time": "20:14",
+ "lock_date": "Tuesday 8 December",
+ "hook_bg": "/tmp/claude-0/-home-claude-social/4527dcd8-9e9a-5c3d-8959-a9abab20bf23/scratchpad/c/s0.mp4",
+ "hook_dur": 2.2,
+ "hook_top": 180,
+ "notifs": [
+  [
+   "Mia",
+   "ok where are we actually staying in Ibiza"
+  ],
+  [
+   "Jess",
+   "San Antonio. obviously 🌅"
+  ],
+  [
+   "Chloe",
+   "no way, Ibiza Town 🏰"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/4527dcd8-9e9a-5c3d-8959-a9abab20bf23/scratchpad/c/s1.mp4",
+   "dur": 1.8,
+   "label": "SAN <span class=\"c\">ANTONIO</span>",
+   "msgs": [
+    [
+     "Jess",
+     "sunsets on the west coast every night 🌅"
+    ],
+    [
+     "Priya",
+     "fair point tbh"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/4527dcd8-9e9a-5c3d-8959-a9abab20bf23/scratchpad/c/s2.mp4",
+   "dur": 1.8,
+   "label": "PLATJA <span class=\"l\">D'EN BOSSA</span>",
+   "msgs": [
+    [
+     "Priya",
+     "the long beach, close to the airport 🏖️"
+    ],
+    [
+     "Mia",
+     "and the south coast clubs 🪩"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/4527dcd8-9e9a-5c3d-8959-a9abab20bf23/scratchpad/c/s3.mp4",
+   "dur": 1.8,
+   "label": "IBIZA <span class=\"c\">TOWN</span>",
+   "msgs": [
+    [
+     "Chloe",
+     "old town, harbour, the best dinners 🍽️"
+    ],
+    [
+     "Jess",
+     "ok that sounds nice"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/4527dcd8-9e9a-5c3d-8959-a9abab20bf23/scratchpad/c/s4.mp4",
+   "dur": 1.8,
+   "label": "SANTA <span class=\"l\">EULÀRIA</span>",
+   "msgs": [
+    [
+     "Mia",
+     "quieter, east coast, actual sleep 😴"
+    ],
+    [
+     "Chloe",
+     "sleep?? on a girls holiday??"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/4527dcd8-9e9a-5c3d-8959-a9abab20bf23/scratchpad/c/s5.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">PLAN</span>",
+   "msgs": [
+    [
+     "you",
+     "one base, day trips to the rest 🗺️"
+    ],
+    [
+     "you",
+     "and every ride home booked ahead 🚐"
+    ]
+   ],
+   "stamp": "SORTED"
+  }
+ ],
+ "recap": {
+  "bg": "/tmp/claude-0/-home-claude-social/4527dcd8-9e9a-5c3d-8959-a9abab20bf23/scratchpad/c/s6.mp4",
+  "dur": 2.4,
+  "title": "WHERE TO <span class=\"l\">STAY</span>",
+  "items": [
+   "San Antonio: sunsets",
+   "Platja d'en Bossa: beach",
+   "Ibiza Town: old town",
+   "Santa Eulària: quiet",
+   "Rides home: pre-booked"
+  ],
+  "sys": "Mia renamed the group: ONE BASE, FOUR VIBES 🏝️"
+ },
+ "end": {
+  "bg": "/tmp/claude-0/-home-claude-social/4527dcd8-9e9a-5c3d-8959-a9abab20bf23/scratchpad/c/s7.mp4",
+  "dur": 2.4,
+  "big": "WHERE ARE YOU STAYING?",
+  "mid": "San An, Bossa, Town or Santa Eulària? 👇",
+  "chip": "IBIZA 2027 · FOLLOW FOR MORE"
+ }
+}

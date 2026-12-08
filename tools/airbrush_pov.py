@@ -3,7 +3,7 @@
 pastel chrome gradient), chat notifications/bubbles popping in, twinkling sparkles. Stills are NOT zoomed (no Ken Burns):
 fixed crop, motion only in the overlay. Text kept in TikTok safe zone (y 170-880, x < 900) and off the faces.
 Usage: python3 tools/airbrush_pov.py spec.json out_dir  -> <name>_tiktok.mp4 (no audio)
-spec: {name, scenes:[{img, dur, dark (0-1), html}]}  html = overlay markup for that scene (classes below), times via data-t."""
+spec: {name, scenes:[{img (jpg/png still or mp4 clip), ss (clip start), dur, dark (0-1), html}]}  html = overlay markup for that scene (classes below), times via data-t."""
 import sys, os, json, subprocess, base64
 spec = json.load(open(sys.argv[1])); D = os.path.abspath(sys.argv[2]) + '/'; os.makedirs(D + 'f', exist_ok=True)
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -58,7 +58,8 @@ subprocess.run(['node', D + 'shoot.js'], check=True)
 args = ['ffmpeg', '-v', 'error', '-y']
 for s in spec['scenes']:
     img = s['img'] if s['img'].startswith('/') else os.path.join(ROOT, s['img'])
-    args += ['-loop', '1', '-framerate', '30', '-t', str(s['dur']), '-i', img]
+    if img.endswith('.mp4'): args += ['-ss', str(s.get('ss', 0)), '-t', str(s['dur']), '-i', img]  # Leonardo/Hailuo clip (audio dropped)
+    else: args += ['-loop', '1', '-framerate', '30', '-t', str(s['dur']), '-i', img]
 args += ['-framerate', '30', '-i', D + 'f/%04d.png']
 n = len(spec['scenes']); fc = ''
 for i, s in enumerate(spec['scenes']):

@@ -3,18 +3,19 @@
  "scenes": [
   {
    "img": "assets/leonardo/2026-12-08/a0_hook.jpg",
-   "dur": 4.6,
-   "html": "<div data-t=\"0\" style=\"position:absolute;left:60px;top:185px\"><div class=\"chrome\">POV: 4 GIRLS,<br>4 DIFFERENT<br>IBIZA AREAS</div></div><div class=\"nt\" data-t=\"0.5\" style=\"top:535px\"><div class=\"av\">M</div><div><b>Mia · GIRLS HOLIDAY 2027</b><span>ok where are we actually staying?? 🏝️</span></div></div><div class=\"nt\" data-t=\"1.4\" style=\"top:650px\"><div class=\"av\">J</div><div><b>Jess · GIRLS HOLIDAY 2027</b><span>San Antonio. obviously 🌅</span></div></div><div class=\"nt\" data-t=\"2.3\" style=\"top:765px\"><div class=\"av\">C</div><div><b>Chloe · GIRLS HOLIDAY 2027</b><span>no way, Ibiza Town 🏰</span></div></div><div class=\"sp\" style=\"left:985px;top:560px\"></div><div class=\"sp\" style=\"left:30px;top:520px\"></div><div class=\"sp\" style=\"left:940px;top:140px\"></div><div class=\"sp\" style=\"left:990px;top:900px\"></div>"
+   "dur": 3.4,
+   "html": "<div data-t=\"0\" style=\"position:absolute;left:60px;top:185px\"><div class=\"chrome\">POV: 4 GIRLS,<br>4 DIFFERENT<br>IBIZA AREAS</div></div><div class=\"nt\" data-t=\"0.4\" style=\"top:535px\"><div class=\"av\">M</div><div><b>Mia · GIRLS HOLIDAY 2027</b><span>ok where are we actually staying?? 🏝️</span></div></div><div class=\"nt\" data-t=\"1.2\" style=\"top:650px\"><div class=\"av\">J</div><div><b>Jess · GIRLS HOLIDAY 2027</b><span>San Antonio. obviously 🌅</span></div></div><div class=\"nt\" data-t=\"2.0\" style=\"top:765px\"><div class=\"av\">C</div><div><b>Chloe · GIRLS HOLIDAY 2027</b><span>no way, Ibiza Town 🏰</span></div></div><div class=\"sp\" style=\"left:985px;top:560px\"></div><div class=\"sp\" style=\"left:30px;top:520px\"></div><div class=\"sp\" style=\"left:940px;top:140px\"></div><div class=\"sp\" style=\"left:990px;top:900px\"></div>"
   },
   {
-   "img": "assets/leonardo/2026-12-08/a1_sanantonio.png",
-   "dur": 3.0,
-   "html": "<div data-t=\"0\" style=\"position:absolute;left:60px;top:180px\"><span class=\"chip\">SAN ANTONIO 🌅</span></div><div class=\"bub\" data-t=\"0.45\" style=\"left:455px;top:715px;width:445px\"><span class=\"w\">Jess</span>sunsets every single night 🌅</div><div class=\"sp\" style=\"left:80px;top:300px\"></div><div class=\"sp\" style=\"left:160px;top:1250px\"></div><div class=\"sp\" style=\"left:60px;top:980px\"></div>"
+   "img": "assets/leonardo/2026-12-08/hailuo_sanantonio.mp4",
+   "ss": 0,
+   "dur": 4.2,
+   "html": "<div data-t=\"0\" style=\"position:absolute;left:60px;top:180px\"><span class=\"chip\">SAN ANTONIO 🌅</span></div><div class=\"bub\" data-t=\"0.4\" style=\"left:455px;top:1120px;width:445px\"><span class=\"w\">Jess</span>sunsets every single night 🌅</div><div class=\"sp\" style=\"left:80px;top:330px\"></div><div class=\"sp\" style=\"left:60px;top:1000px\"></div>"
   },
   {
    "img": "assets/leonardo/2026-12-08/a0_hook.jpg",
    "dur": 2.4,
-   "dark": 0.6,
+   "dark": 0.65,
    "html": "<div style=\"position:absolute;left:60px;right:180px;top:220px\" data-t=\"0\"><img src=\"data:image/png;base64,{SEAL}\" style=\"width:190px;border-radius:50%\"><div class=\"chrome\" style=\"margin-top:34px;font-size:110px\">WHERE ARE<br>YOU STAYING?</div><div class=\"sub\" style=\"margin-top:34px\">San An, Bossa, Town<br>or Santa Eulària? 👇</div><div style=\"margin-top:34px\"><span class=\"chip\">FOLLOW FOR IBIZA 2027</span></div><div style=\"margin-top:22px;font:500 40px P;color:#9ff1ff;text-shadow:0 3px 0 #2b0b63\">@ibizapartyflights</div></div><div class=\"sp\" style=\"left:960px;top:300px\"></div><div class=\"sp\" style=\"left:900px;top:760px\"></div><div class=\"sp\" style=\"left:70px;top:1300px\"></div>"
   }
  ]

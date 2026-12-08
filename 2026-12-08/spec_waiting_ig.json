@@ -1,3 +1,88 @@
-{"panels": [["assets/photos/piscina_gente.jpg", 440], ["assets/photos/mar_nadando.jpg", 40], ["assets/stills/lasers_cyan_4.0.png", 260]],
- "blur": [[660, 1530, 1060, 1660]],
- "lines": [["IBIZA 2027", [255,240,80], [200,255,46]], ["IS WAITING", [255,255,255], [56,225,255]], ["FOR US,", [255,240,80], [200,255,46]], ["TWIN", [255,140,200], [255,61,139]]]}
+{
+ "panels": [
+  [
+   "assets/photos/piscina_gente.jpg",
+   440
+  ],
+  [
+   "assets/photos/mar_nadando.jpg",
+   40
+  ],
+  [
+   "assets/stills/lasers_cyan_4.0.png",
+   260
+  ]
+ ],
+ "blur": [
+  [
+   660,
+   1530,
+   1060,
+   1660
+  ]
+ ],
+ "lines": [
+  [
+   "IBIZA 2027",
+   [
+    255,
+    175,
+    120
+   ],
+   [
+    255,
+    99,
+    71
+   ]
+  ],
+  [
+   "IS WAITING",
+   [
+    255,
+    255,
+    255
+   ],
+   [
+    64,
+    224,
+    208
+   ]
+  ],
+  [
+   "FOR US,",
+   [
+    255,
+    236,
+    110
+   ],
+   [
+    255,
+    159,
+    28
+   ]
+  ],
+  [
+   "TWIN",
+   [
+    255,
+    150,
+    190
+   ],
+   [
+    255,
+    79,
+    109
+   ]
+  ]
+ ],
+ "extrude": [
+  0,
+  110,
+  130
+ ],
+ "outline": [
+  8,
+  40,
+  64
+ ]
+}

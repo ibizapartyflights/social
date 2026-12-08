@@ -1,0 +1,32 @@
+{
+ "panels": [
+  [
+   "assets/stills/crowd_pink_20.5.png",
+   640,
+   640
+  ],
+  [
+   "assets/stills/stage_lasers_2.5.png",
+   390,
+   640
+  ],
+  [
+   "assets/photos/piscina_gente.jpg",
+   620,
+   640
+  ]
+ ],
+ "words": [
+  "IBIZA",
+  "IS WAITING",
+  "FOR",
+  "US",
+  "MATE"
+ ],
+ "colour": [
+  255,
+  196,
+  46
+ ],
+ "blur": []
+}

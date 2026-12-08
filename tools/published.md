@@ -209,3 +209,4 @@ NOTA 08/12/2026 (tarea diaria): sin clips nuevos ni imágenes de Leonardo en el 
 - 2026-12-08 · ibiza_waiting(_ig).jpg v3: "TWIN" → "BABES" (Rubén: algo más británico).
 - 2026-12-08 · ibiza_waiting(_ig).jpg v4: todas las letras en degradado atardecer amarillo→naranja, sombra 3D magenta oscuro (Rubén).
 - 2026-12-08 · ibiza_waiting(_ig).jpg v5: franja de abajo = multitud de fiesta de su clip crowd_pink_0841 20.5 s (haces rosas, público lejano, sin caras identificables); en TikTok ya no hace falta tapar la 'M' (ese panel se quitó).
+- 2026-12-08 · ibiza_waiting_ig2.jpg (Rubén): escenario (stage_lasers 2.5 s) arriba, cala mar_nadando (Unsplash) en medio, multitud crowd_pink abajo. Lleva foto de Unsplash → SOLO INSTAGRAM. ibiza_waiting.jpg (100 % propio) se mantiene como versión de TikTok.

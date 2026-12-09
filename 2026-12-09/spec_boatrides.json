@@ -1,0 +1,19 @@
+{
+ "name": "reel_boatrides",
+ "layout": "top",
+ "chip": "IBIZA SPAIN · NOT A BOAT PARTY",
+ "hook_big": ["5 IBIZA BOAT", "RIDES BRITS", "NEVER TAKE"],
+ "hook_mid": "No boat party needed",
+ "tips": [
+  ["FORMENTERA FERRY", "Ibiza Town to Formentera, the fast ones take around 30 minutes", "30 MIN", "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/b/b1.mp4"],
+  ["WEST COAST WATER TAXI", "San Antonio port to Cala Bassa and Cala Conta, morning sailings in season", "SAN AN", "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/b/b2.mp4"],
+  ["THE CITY BOAT", "Ibiza Town to Talamanca or Platja d'en Bossa, by sea", "IBIZA TOWN", "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/b/b3.mp4"],
+  ["EAST COAST FERRY", "Hop between Santa Eulària, Es Canar, Cala Pada and Cala Llonga", "EAST COAST", "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/b/b4.mp4"],
+  ["FORMENTERA FROM THE EAST", "Santa Eulària to Formentera, daily May to October, around an hour", "MAY–OCT", "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/b/b5.mp4"]
+ ],
+ "end_big": "BOAT PARTY OR BEACH HOP?",
+ "end_mid": "Comment 1 to 5. Follow for more Ibiza Spain",
+ "end_chip": "IBIZA SPAIN · FOLLOW FOR MORE",
+ "end_photo": "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/b/k6.mp4",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/b/h0.mp4"
+}

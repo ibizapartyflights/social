@@ -1,0 +1,20 @@
+{
+ "name": "reel_bucket1",
+ "chip": "IBIZA 2027 · PART 1/3",
+ "label": "IBIZA BUCKET LIST",
+ "hook_big": ["IBIZA 2027", "BUCKET LIST: PART 1"],
+ "hook_mid": "How many have you done? 💬",
+ "hook_teaser": ["Ellie", "number 5 is the whole reason I'm going 😭"],
+ "items": [
+  ["A sunrise swim after a night out (ride home pre-booked)", [["Mia", "best swim of my entire life 🌄"], ["Dan", "the sea at 7am hits different"], ["Priya", "the taxi was waiting. legend 🚐"]]],
+  ["A whole day at a hidden cala with zero plans", [["Jess", "no phone signal, no regrets 🏝️"], ["Tom", "forgot what day it was"], ["Amy", "pack snacks. trust me 🍉"]]],
+  ["Watching the sun go down behind Es Vedrà", [["Chloe", "everyone went quiet. EVERYONE 🌅"], ["Lewis", "my camera roll is 400 photos of one rock"], ["Sam", "worth the drive"]]],
+  ["Dinner up in Ibiza Town's old town", [["Priya", "walked up Dalt Vila, stayed for hours 🏰"], ["Mia", "the view over the port tho"], ["Dan", "wear trainers, it's all hills"]]],
+  ["One Ibiza opening party (2027 dates not out yet)", [["Ellie", "dates drop and I'm booking same day 🪩"], ["Jess", "following so I don't miss them"], ["Tom", "already asked for the time off"]]]
+ ],
+ "end_big": "HOW MANY HAVE YOU DONE?",
+ "end_mid": "Comment your score out of 5 👇 Follow for part 2",
+ "end_chip": "IBIZA 2027 · FOLLOW FOR PART 2",
+ "note": "Comments dramatised for fun",
+ "bg": ["/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/q/h0.mp4", "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/q/h1.mp4", "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/q/h2.mp4", "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/q/h3.mp4", "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/q/h4.mp4", "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/q/h5.mp4", "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/q/h6.mp4"]
+}

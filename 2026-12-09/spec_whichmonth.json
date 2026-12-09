@@ -1,0 +1,129 @@
+{
+ "name": "reel_whichmonth",
+ "chip": "IBIZA 2027 · GIRLS HOLIDAY",
+ "group": "GIRLS HOLIDAY 2027 ☀️",
+ "hook": [
+  "POV: THE GIRLS",
+  "<span class=\"l\">PICK THE MONTH</span>"
+ ],
+ "lock_time": "19:42",
+ "lock_date": "Wednesday 9 December",
+ "hook_bg": "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/m/s0.mp4",
+ "hook_dur": 2.2,
+ "notifs": [
+  [
+   "Chloe",
+   "ok we HAVE to pick a month tonight"
+  ],
+  [
+   "Jess",
+   "August. obviously 🔥"
+  ],
+  [
+   "Priya",
+   "absolutely not 😭"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/m/s1.mp4",
+   "dur": 1.8,
+   "label": "<span class=\"l\">MAY</span>",
+   "msgs": [
+    [
+     "Mia",
+     "openings usually start late April to May 🪩"
+    ],
+    [
+     "Priya",
+     "sea's still a bit fresh tho 🥶"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/m/s2.mp4",
+   "dur": 1.8,
+   "label": "<span class=\"c\">JUNE</span>",
+   "msgs": [
+    [
+     "Priya",
+     "long days, warm sea, not peak yet ☀️"
+    ],
+    [
+     "Chloe",
+     "ooh ok"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/m/s3.mp4",
+   "dur": 1.8,
+   "label": "<span class=\"l\">AUGUST</span>",
+   "msgs": [
+    [
+     "Jess",
+     "peak everything 🔥 hottest + busiest"
+    ],
+    [
+     "Mia",
+     "my bank account just left the chat"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/m/s4.mp4",
+   "dur": 1.8,
+   "label": "<span class=\"c\">SEPTEMBER</span>",
+   "msgs": [
+    [
+     "Chloe",
+     "the sea's at its warmest 🌊"
+    ],
+    [
+     "Mia",
+     "and closings are usually late Sept to Oct"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/m/s5.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">PLAN</span>",
+   "msgs": [
+    [
+     "you",
+     "vote by Friday, then a flight alert ✈️"
+    ],
+    [
+     "you",
+     "and every ride home booked ahead 🚐"
+    ]
+   ],
+   "stamp": "SORTED"
+  }
+ ],
+ "recap": {
+  "bg": "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/m/s6.mp4",
+  "dur": 2.4,
+  "title": "WHICH <span class=\"l\">MONTH?</span>",
+  "items": [
+   "May: openings",
+   "June: warm, not peak",
+   "August: peak everything",
+   "September: warmest sea",
+   "Rides home: pre-booked"
+  ],
+  "sys": "Chloe created a poll: MAY, JUNE, AUG or SEPT? 🗳️"
+ },
+ "end": {
+  "bg": "/tmp/claude-0/-home-claude-social/f19d921c-7093-57f3-89db-e84fc4993bca/scratchpad/m/s7.mp4",
+  "dur": 2.4,
+  "big": "WHICH MONTH ARE YOU GOING?",
+  "mid": "May, June, August or September? 👇",
+  "chip": "IBIZA 2027 · FOLLOW FOR MORE"
+ }
+}

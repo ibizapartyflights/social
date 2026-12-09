@@ -1,0 +1,6 @@
+{"name": "reel_ibi1", "src": "assets/leonardo/ibi/ibi_2d_clip1.mp4", "clip": 10.1, "keep_audio": true, "y": 300, "size": 104,
+ "end_line": "Follow for Ibiza tips",
+ "caps": [[[["ALRIGHT, MATE?", "white"]], "MEET IBI", 0, 1.25],
+          [[["I'M IBI,", "white"], ["THE IBIZA PARTY", "lime"], ["FLIGHTS JET!", "lime"]], null, 1.3, 4.3],
+          [[["REAL IBIZA TIPS", "white"], ["FOR BRITS,", "cyan"]], null, 4.4, 6.4],
+          [[["FROM LOCALS WHO", "white"], ["KNOW THE ISLAND", "lime"]], null, 6.5, 10.1]]}

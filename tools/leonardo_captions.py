@@ -4,7 +4,7 @@
 Usage: python3 tools/leonardo_captions.py spec.json out_dir
 spec: {"name", "src", "clip": seconds of source to use, "end_line" (end card text), "end_on_clip": bool, "keep_audio": bool (keep the original AI audio, silence on the end card),
        "music": optional wav for the Instagram version when keep_audio is false,
-       "y": caption top (px), "size": max font px, "caps": [[[[text, colour], ...], sub_or_null, start, end], ...]}
+       "y": caption top (px; a caption may add its own y as 5th item), "size": max font px, "caps": [[[[text, colour], ...], sub_or_null, start, end], ...]}
 colours: white | lime | cyan. Keep captions inside y<540 when faces are in the upper half."""
 import sys, os, json, subprocess
 from PIL import Image, ImageDraw, ImageFont
@@ -36,8 +36,9 @@ for t, fs, c, dy in [(spec.get('end_line', 'Follow for Ibiza 2027'), 50, CYAN, 1
 im.save(f'{D}/end.png')
 
 caps = spec['caps']
-for k, (lines, sub, a, b) in enumerate(caps):
-    c = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dd = ImageDraw.Draw(c); y = spec.get('y', 250)
+for k, cap in enumerate(caps):  # optional 5th item: caption top y for that caption (e.g. lower when a face is at the top)
+    lines, sub, a, b = cap[:4]
+    c = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dd = ImageDraw.Draw(c); y = cap[4] if len(cap) > 4 else spec.get('y', 250)
     for t, col in lines:
         s = spec.get('size', 118); f = F(PB, s)
         while dd.textlength(t, font=f) > 790: s -= 4; f = F(PB, s)  # text ends by x=860 (TikTok buttons)
@@ -54,7 +55,8 @@ args = ['ffmpeg', '-v', 'error', '-y', '-i', spec['src'], '-i', bg, '-loop', '1'
 for k in range(len(caps)): args += ['-loop', '1', '-t', str(CL), '-i', f'{D}/c{k}.png']
 SC = 'scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920'
 fc = f'[0:v]trim=duration={CL},setpts=PTS-STARTPTS,{SC},fps=30,setsar=1,format=yuv420p[v0];'
-for k, (_, _, a, b) in enumerate(caps):
+for k, cap in enumerate(caps):
+    a, b = cap[2], cap[3]
     fl = f'[{3 + k}:v]format=rgba'
     if a > 0: fl += f',fade=in:st={a}:d={FD}:alpha=1'
     if b < CL: fl += f',fade=out:st={b - FD}:d={FD}:alpha=1'

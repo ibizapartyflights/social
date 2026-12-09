@@ -1,0 +1,68 @@
+{
+ "name": "reel_elfboss",
+ "src": "assets/leonardo/2026-12-09/hailuo_elf_boss.mp4",
+ "clip": 10.1,
+ "keep_audio": true,
+ "y": 300,
+ "size": 100,
+ "end_line": "Follow for Ibiza 2027",
+ "caps": [
+  [
+   [
+    [
+     "BOSS, I DON'T KNOW",
+     "white"
+    ],
+    [
+     "WHAT'S GOING ON...",
+     "lime"
+    ]
+   ],
+   "DECEMBER AT THE NORTH POLE",
+   0,
+   2.25
+  ],
+  [
+   [
+    [
+     "EVERYONE'S ASKING",
+     "white"
+    ],
+    [
+     "FOR TICKETS",
+     "lime"
+    ],
+    [
+     "TO IBIZA!",
+     "lime"
+    ]
+   ],
+   null,
+   2.35,
+   6.95,
+   1120
+  ],
+  [
+   [
+    [
+     "SANTA...",
+     "white"
+    ]
+   ],
+   null,
+   7.05,
+   8.9
+  ],
+  [
+   [
+    [
+     "ME TOO.",
+     "lime"
+    ]
+   ],
+   "IBIZA 2027 LOADING",
+   9.0,
+   10.1
+  ]
+ ]
+}

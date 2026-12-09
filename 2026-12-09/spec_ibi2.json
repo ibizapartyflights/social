@@ -1,0 +1,16 @@
+{
+ "name": "reel_ibi2",
+ "src": "assets/leonardo/ibi/ibi_2d_clip2.mp4",
+ "clip": 10.1,
+ "keep_audio": true,
+ "y": 300,
+ "size": 104,
+ "end_line": "Follow for part 3",
+ "caps": [
+  [[["IBI HERE!", "white"], ["QUICK TIP:", "lime"]], "MEET IBI · 2/3", 0, 1.95],
+  [[["AMNESIA IS IN", "white"], ["SAN RAFAEL", "lime"]], null, 2.05, 3.9],
+  [[["RIGHT IN THE", "white"], ["MIDDLE OF", "cyan"], ["THE ISLAND", "cyan"]], null, 4.0, 5.75],
+  [[["PRE-BOOK YOUR", "white"], ["RIDE HOME", "lime"]], null, 5.85, 8.25],
+  [[["GET HOME", "white"], ["SAFE, MATE!", "lime"]], null, 8.35, 10.1]
+ ]
+}

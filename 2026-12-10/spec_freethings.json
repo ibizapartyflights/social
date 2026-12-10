@@ -1,0 +1,19 @@
+{
+ "name": "reel_freethings",
+ "layout": "top",
+ "chip": "IBIZA SPAIN · COSTS NOTHING",
+ "hook_big": ["5 FREE THINGS", "BRITS NEVER", "DO IN IBIZA"],
+ "hook_mid": "Zero euros. Zero bookings.",
+ "tips": [
+  ["THE RIVER WALK", "Santa Eulària has the only river in the Balearics, with a flat path to the old bridge", "SANTA EULÀRIA", "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/f/b1.mp4"],
+  ["THE LIGHTHOUSE WALK", "Around 40 minutes along the cliffs near Portinatx to the striped lighthouse", "PORTINATX", "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/f/b2.mp4"],
+  ["DALT VILA", "Walk up through the old walled town in Ibiza Town, the views are free", "IBIZA TOWN", "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/f/b3.mp4"],
+  ["SES SALINES", "A natural park in the south, salt flats on one side and the beach on the other", "THE SOUTH", "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/f/b4.mp4"],
+  ["SAN AN SUNSET", "Grab a rock on the bay at Sant Antoni and watch the sun go down", "SAN AN", "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/f/b5.mp4"]
+ ],
+ "end_big": "WHICH ONE FIRST?",
+ "end_mid": "Comment 1 to 5. Follow for more Ibiza Spain",
+ "end_chip": "IBIZA SPAIN · FOLLOW FOR MORE",
+ "end_photo": "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/f/k6.mp4",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/f/h0.mp4"
+}

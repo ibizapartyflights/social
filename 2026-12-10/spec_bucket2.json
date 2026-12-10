@@ -1,0 +1,114 @@
+{
+ "name": "reel_bucket2",
+ "chip": "IBIZA 2027 · PART 2/3",
+ "label": "IBIZA BUCKET LIST",
+ "hook_big": [
+  "IBIZA 2027",
+  "BUCKET LIST: PART 2"
+ ],
+ "hook_mid": "How many have you done? 💬",
+ "hook_teaser": [
+  "Jess",
+  "number 4 is so underrated 😭"
+ ],
+ "items": [
+  [
+   "A day trip to Formentera on the fast ferry",
+   [
+    [
+     "Priya",
+     "the water is actually that colour 🏝️"
+    ],
+    [
+     "Tom",
+     "30 mins from Ibiza Town, no excuse"
+    ],
+    [
+     "Mia",
+     "hire bikes, trust me 🚲"
+    ]
+   ]
+  ],
+  [
+   "A boat day round the coves (no party, just swims)",
+   [
+    [
+     "Chloe",
+     "jumped off the back 40 times 🌊"
+    ],
+    [
+     "Dan",
+     "best sleep of the whole trip"
+    ],
+    [
+     "Amy",
+     "suncream. reapply. always ☀️"
+    ]
+   ]
+  ],
+  [
+   "Saturday at the hippy market in Sant Carles",
+   [
+    [
+     "Ellie",
+     "came home with 6 bracelets 🌸"
+    ],
+    [
+     "Sam",
+     "went for 20 mins, stayed 3 hours"
+    ],
+    [
+     "Jess",
+     "go early, it gets busy"
+    ]
+   ]
+  ],
+  [
+   "The cliff walk to the striped lighthouse near Portinatx",
+   [
+    [
+     "Lewis",
+     "about 40 mins, wear trainers 👟"
+    ],
+    [
+     "Priya",
+     "nobody else there. magic"
+    ],
+    [
+     "Mia",
+     "my legs filed a complaint"
+    ]
+   ]
+  ],
+  [
+   "One Ibiza closing party (2027 dates not out yet)",
+   [
+    [
+     "Tom",
+     "closing week is a different energy 🪩"
+    ],
+    [
+     "Chloe",
+     "following so I don't miss the dates"
+    ],
+    [
+     "Dan",
+     "ride home pre-booked, always 🚐"
+    ]
+   ]
+  ]
+ ],
+ "end_big": "HOW MANY HAVE YOU DONE?",
+ "end_mid": "Comment your score out of 5 👇 Follow for part 3",
+ "end_chip": "IBIZA 2027 · FOLLOW FOR PART 3",
+ "note": "Comments dramatised for fun",
+ "bg": [
+  "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/b/h0.mp4",
+  "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/b/h1.mp4",
+  "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/b/h2.mp4",
+  "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/b/h3.mp4",
+  "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/b/h4.mp4",
+  "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/b/h5.mp4",
+  "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/b/h6.mp4"
+ ]
+}

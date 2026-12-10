@@ -1,0 +1,129 @@
+{
+ "name": "reel_dayafter",
+ "chip": "AMNESIA IBIZA · GIRLS HOLIDAY",
+ "group": "IBIZA GIRLS 2027 🪩",
+ "hook": [
+  "POV: THE DAY",
+  "<span class=\"l\">AFTER AMNESIA</span>"
+ ],
+ "lock_time": "06:12",
+ "lock_date": "Sunday 8 August",
+ "hook_bg": "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/c/s0.mp4",
+ "hook_dur": 2.2,
+ "notifs": [
+  [
+   "Chloe",
+   "did everyone get home ok?? 🥹"
+  ],
+  [
+   "Jess",
+   "I can still hear the last song"
+  ],
+  [
+   "Priya",
+   "best night of my LIFE"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/c/s1.mp4",
+   "dur": 1.8,
+   "label": "<span class=\"l\">6AM</span>",
+   "msgs": [
+    [
+     "Mia",
+     "transfer was waiting outside 🚐"
+    ],
+    [
+     "Chloe",
+     "pre-booking it was the best decision"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/c/s2.mp4",
+   "dur": 1.8,
+   "label": "<span class=\"c\">11AM</span>",
+   "msgs": [
+    [
+     "Jess",
+     "pool day. no plans. no phones ☀️"
+    ],
+    [
+     "Priya",
+     "I'm horizontal till 3"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/c/s3.mp4",
+   "dur": 1.8,
+   "label": "<span class=\"l\">1PM</span>",
+   "msgs": [
+    [
+     "Mia",
+     "who filmed the last song?? 📸"
+    ],
+    [
+     "Chloe",
+     "check the shared album 😭"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/c/s4.mp4",
+   "dur": 1.8,
+   "label": "<span class=\"c\">3PM</span>",
+   "msgs": [
+    [
+     "Priya",
+     "my feet have officially resigned"
+    ],
+    [
+     "Jess",
+     "flip flops only today 🩴"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/c/s5.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">PLAN</span>",
+   "msgs": [
+    [
+     "you",
+     "beach, sunset, early night 🌅"
+    ],
+    [
+     "you",
+     "and tonight's ride home booked too 🚐"
+    ]
+   ],
+   "stamp": "SORTED"
+  }
+ ],
+ "recap": {
+  "bg": "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/c/s6.mp4",
+  "dur": 2.4,
+  "title": "THE DAY <span class=\"l\">AFTER</span>",
+  "items": [
+   "6am: ride home waiting",
+   "11am: pool, no plans",
+   "1pm: shared album",
+   "3pm: flip flops only",
+   "Sunset: early night"
+  ],
+  "sys": "Jess renamed the group: NEVER GOING HOME 🏝️"
+ },
+ "end": {
+  "bg": "/tmp/claude-0/-home-claude-social/987263c8-2773-5902-b59c-fee5508e0464/scratchpad/c/s7.mp4",
+  "dur": 2.4,
+  "big": "WHO'S FIRST IN THE CHAT?",
+  "mid": "Tag the mate who texts first 👇",
+  "chip": "IBIZA 2027 · FOLLOW FOR MORE"
+ }
+}

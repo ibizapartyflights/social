@@ -1,0 +1,16 @@
+{
+ "name": "reel_ibi3",
+ "src": "assets/leonardo/ibi/ibi_2d_clip3.mp4",
+ "clip": 10.1,
+ "keep_audio": true,
+ "y": 300,
+ "size": 104,
+ "end_line": "Follow for Ibiza tips",
+ "caps": [
+  [[["ALRIGHT, MATE?", "white"], ["IBI HERE!", "lime"]], "MEET IBI · 3/3", 0, 1.95],
+  [[["LANDING IN", "white"], ["SUMMER?", "cyan"]], null, 2.05, 3.4],
+  [[["BOOK YOUR", "white"], ["AIRPORT TRANSFER", "lime"], ["BEFORE YOU FLY", "white"]], null, 3.45, 6.05],
+  [[["THE TAXI QUEUE", "white"], ["TAKES AGES", "cyan"]], null, 6.15, 7.65],
+  [[["GET IBIZA SORTED", "lime"], ["ON OUR WEBSITE!", "white"]], null, 7.75, 10.1]
+ ]
+}

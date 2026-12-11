@@ -1,0 +1,129 @@
+{
+ "name": "reel_hendo",
+ "chip": "GIRLS HOLIDAY · HEN DO",
+ "group": "SOPHIE'S HEN 👰‍♀️🌴",
+ "hook": [
+  "POV: THE HEN DO",
+  "<span class=\"l\">IS IBIZA 2027</span>"
+ ],
+ "lock_time": "21:47",
+ "lock_date": "Friday 11 December",
+ "hook_bg": "/tmp/claude-0/-home-claude-social/aae42cd5-7972-5a2f-8955-73ffbc923500/scratchpad/c/s0.mp4",
+ "hook_dur": 2.2,
+ "notifs": [
+  [
+   "Sophie",
+   "so... where are we going? 👀"
+  ],
+  [
+   "Hannah",
+   "maid of honour has spoken"
+  ],
+  [
+   "Grace",
+   "PLEASE say Ibiza"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/aae42cd5-7972-5a2f-8955-73ffbc923500/scratchpad/c/s1.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">BRIDE</span>",
+   "msgs": [
+    [
+     "Sophie",
+     "IBIZA?? 😭😭"
+    ],
+    [
+     "Sophie",
+     "I'm crying in the office"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/aae42cd5-7972-5a2f-8955-73ffbc923500/scratchpad/c/s2.mp4",
+   "dur": 1.8,
+   "label": "<span class=\"c\">DAY 1</span>",
+   "msgs": [
+    [
+     "Hannah",
+     "beach day, matching hats 👒"
+    ],
+    [
+     "Grace",
+     "bride gets the best sunbed"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/aae42cd5-7972-5a2f-8955-73ffbc923500/scratchpad/c/s3.mp4",
+   "dur": 1.8,
+   "label": "<span class=\"l\">DAY 2</span>",
+   "msgs": [
+    [
+     "Ava",
+     "boat day round the coves 🛥️"
+    ],
+    [
+     "Sophie",
+     "no inflatables of me. NONE"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/aae42cd5-7972-5a2f-8955-73ffbc923500/scratchpad/c/s4.mp4",
+   "dur": 1.8,
+   "label": "<span class=\"c\">NIGHT</span>",
+   "msgs": [
+    [
+     "Grace",
+     "sunset, dinner, then dancing 🪩"
+    ],
+    [
+     "Hannah",
+     "opening dates 2027 not out yet"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/aae42cd5-7972-5a2f-8955-73ffbc923500/scratchpad/c/s5.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">RIDE</span>",
+   "msgs": [
+    [
+     "you",
+     "airport minibus for 8 pre-booked 🚐"
+    ],
+    [
+     "you",
+     "and every ride home too"
+    ]
+   ],
+   "stamp": "SORTED"
+  }
+ ],
+ "recap": {
+  "bg": "/tmp/claude-0/-home-claude-social/aae42cd5-7972-5a2f-8955-73ffbc923500/scratchpad/c/s6.mp4",
+  "dur": 2.4,
+  "title": "HEN <span class=\"l\">SORTED</span>",
+  "items": [
+   "Day 1: beach + hats",
+   "Day 2: boat round the coves",
+   "Night: sunset, dinner, dancing",
+   "Minibus pre-booked",
+   "Dates: when they drop"
+  ],
+  "sys": "Sophie renamed the group: BRIDE TRIBE IBIZA 🏝️"
+ },
+ "end": {
+  "bg": "/tmp/claude-0/-home-claude-social/aae42cd5-7972-5a2f-8955-73ffbc923500/scratchpad/c/s7.mp4",
+  "dur": 2.4,
+  "big": "WHO'S THE MAID OF HONOUR?",
+  "mid": "Tag the one who'd plan it 👇",
+  "chip": "GIRLS HOLIDAY · FOLLOW FOR MORE"
+ }
+}

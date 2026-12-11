@@ -1,0 +1,16 @@
+{
+ "name": "reel_ibi4",
+ "src": "assets/leonardo/ibi/ibi_2d_clip4.mp4",
+ "clip": 10.1,
+ "keep_audio": true,
+ "y": 300,
+ "size": 104,
+ "end_line": "Follow for more Ibiza tips",
+ "caps": [
+  [[["ALRIGHT, MATE?", "white"], ["IBI HERE!", "lime"]], "IBI'S CLUB TIP", 0, 2.45],
+  [[["WANT THE BIG", "white"], ["CLUB NIGHTS?", "cyan"]], null, 2.55, 4.4],
+  [[["BUY YOUR TICKETS", "white"], ["ONLINE", "lime"], ["BEFORE YOU GO", "white"]], null, 4.5, 6.85],
+  [[["ON THE DOOR", "white"], ["IT COSTS MORE,", "cyan"]], null, 6.95, 8.5],
+  [[["AND THEY", "white"], ["SELL OUT!", "lime"]], null, 8.6, 10.1]
+ ]
+}

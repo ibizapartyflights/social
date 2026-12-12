@@ -1,0 +1,114 @@
+{
+ "name": "reel_hottakes2",
+ "chip": "IBIZA 2027 · PART 2",
+ "label": "IBIZA HOT TAKES",
+ "hook_big": [
+  "5 MORE IBIZA",
+  "HOT TAKES"
+ ],
+ "hook_mid": "Part 2. The comments got loud 💬",
+ "hook_teaser": [
+  "Jess",
+  "number 3 is starting a war 😭"
+ ],
+ "items": [
+  [
+   "Sunrise beats sunset. Every time",
+   [
+    [
+     "Tom",
+     "nobody's there at sunrise 🌅"
+    ],
+    [
+     "Chloe",
+     "sunset crowd in shambles"
+    ],
+    [
+     "Priya",
+     "both. I want both"
+    ]
+   ]
+  ],
+  [
+   "A quiet north-coast cove beats any beach club",
+   [
+    [
+     "Mia",
+     "no music, just the sea 🌊"
+    ],
+    [
+     "Dan",
+     "the drive there is half the fun"
+    ],
+    [
+     "Lewis",
+     "beach club for the photos though"
+    ]
+   ]
+  ],
+  [
+   "Ibiza Town is better than San Antonio",
+   [
+    [
+     "Jess",
+     "Old Town at night 🏰"
+    ],
+    [
+     "Kai",
+     "San An sunsets say hello 👋"
+    ],
+    [
+     "Sam",
+     "split the week, sorted"
+    ]
+   ]
+  ],
+  [
+   "One boat day beats three pool days",
+   [
+    [
+     "Grace",
+     "coves you can't walk to 🛥️"
+    ],
+    [
+     "Ollie",
+     "pool day is a recovery day"
+    ],
+    [
+     "Ava",
+     "book the boat first"
+    ]
+   ]
+  ],
+  [
+   "Pre-book the ride home before the club night",
+   [
+    [
+     "Reece",
+     "6am taxi queue? never again"
+    ],
+    [
+     "Chloe",
+     "get home safe, always 🚐"
+    ],
+    [
+     "Tom",
+     "the real hot take is common sense"
+    ]
+   ]
+  ]
+ ],
+ "end_big": "WHICH ONE IS WRONG?",
+ "end_mid": "Comment 1–5 👇 Follow for part 3",
+ "end_chip": "HOT TAKES · FOLLOW",
+ "note": "Comments dramatised for fun",
+ "bg": [
+  "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/b/h0.mp4",
+  "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/b/h1.mp4",
+  "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/b/h2.mp4",
+  "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/b/h3.mp4",
+  "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/b/h4.mp4",
+  "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/b/h5.mp4",
+  "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/b/h6.mp4"
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "name": "reel_ladsbase",
+ "chip": "LADS HOLIDAY · IBIZA 2027",
+ "group": "LADS IBIZA 2027 🌴",
+ "hook": [
+  "POV: THE LADS",
+  "<span class=\"l\">PICK A BASE</span>"
+ ],
+ "lock_time": "10:12",
+ "lock_date": "Saturday 12 December",
+ "hook_bg": "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/c/s0.mp4",
+ "hook_dur": 2.2,
+ "notifs": [
+  [
+   "Jamie",
+   "San Antonio. End of."
+  ],
+  [
+   "Ollie",
+   "Playa d'en Bossa or I'm out"
+  ],
+  [
+   "Reece",
+   "here we go again 😭"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/c/s1.mp4",
+   "dur": 1.8,
+   "label": "SAN <span class=\"l\">ANTONIO</span>",
+   "msgs": [
+    [
+     "Jamie",
+     "sunsets over the bay 🌅"
+    ],
+    [
+     "Jamie",
+     "boat trips right from the port"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/c/s2.mp4",
+   "dur": 1.8,
+   "label": "D'EN <span class=\"c\">BOSSA</span>",
+   "msgs": [
+    [
+     "Ollie",
+     "one long sandy beach 🏖️"
+    ],
+    [
+     "Ollie",
+     "and Ibiza Town next door"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/c/s3.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">CLUBS</span>",
+   "msgs": [
+    [
+     "Reece",
+     "Amnesia's in San Rafael"
+    ],
+    [
+     "Reece",
+     "middle of the island anyway 🤷"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/c/s4.mp4",
+   "dur": 1.8,
+   "label": "<span class=\"c\">DATES</span>",
+   "msgs": [
+    [
+     "Kai",
+     "opening dates 2027 not out yet"
+    ],
+    [
+     "Kai",
+     "follow so we don't miss them 👀"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/c/s5.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">PLAN</span>",
+   "msgs": [
+    [
+     "you",
+     "4 nights each. Done ✅"
+    ],
+    [
+     "you",
+     "airport transfers? booked"
+    ]
+   ],
+   "stamp": "SORTED"
+  }
+ ],
+ "recap": {
+  "bg": "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/c/s6.mp4",
+  "dur": 2.4,
+  "title": "LADS <span class=\"l\">SORTED</span>",
+  "items": [
+   "Nights 1–4: San Antonio",
+   "Nights 5–8: Playa d'en Bossa",
+   "Flights: from Manchester",
+   "Transfers booked",
+   "Openings: when they drop"
+  ],
+  "sys": "Jamie renamed the group: SPLIT DECISION 🏝️"
+ },
+ "end": {
+  "bg": "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/c/s7.mp4",
+  "dur": 2.4,
+  "big": "SAN ANTONIO OR PLAYA D'EN BOSSA?",
+  "mid": "Pick a side in the comments 👇",
+  "chip": "LADS HOLIDAY · FOLLOW FOR MORE"
+ }
+}

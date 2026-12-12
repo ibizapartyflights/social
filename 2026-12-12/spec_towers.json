@@ -1,0 +1,48 @@
+{
+ "name": "reel_towers",
+ "layout": "top",
+ "chip": "IBIZA SPAIN · HIDDEN HISTORY",
+ "hook_big": [
+  "5 PIRATE TOWERS",
+  "BRITS WALK PAST",
+  "IN IBIZA"
+ ],
+ "hook_mid": "Built to spot pirates. Now? The views.",
+ "tips": [
+  [
+   "TORRE DES SAVINAR",
+   "On the cliffs above Cala d'Hort, facing Es Vedrà. About 20 min on foot",
+   "ES VEDRÀ VIEW",
+   "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/a/t1.mp4"
+  ],
+  [
+   "TORRE D'EN ROVIRA",
+   "An almost flat 25 min walk from Platges de Comte",
+   "SUNSET SIDE",
+   "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/a/t2.mp4"
+  ],
+  [
+   "TORRE DE BALANSAT",
+   "High above Port de Sant Miquel. The only one never given cannons",
+   "NORTH COAST",
+   "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/a/t3.mp4"
+  ],
+  [
+   "TORRE DES CARREGADOR",
+   "South end of Platja d'en Bossa. The oldest, from the 1500s",
+   "BEACH END",
+   "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/a/t4.mp4"
+  ],
+  [
+   "TORRE DE CAMPANITX",
+   "A flat coastal path from Pou des Lleó, facing Tagomago",
+   "EAST COAST",
+   "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/a/t5.mp4"
+  ]
+ ],
+ "end_big": "WHICH ONE FIRST?",
+ "end_mid": "Comment 1–5. They're private, so admire from outside",
+ "end_chip": "IBIZA SPAIN · FOLLOW FOR MORE",
+ "end_photo": "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/a/k6.mp4",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/a21155f2-4f30-5af5-8db1-3d9b20f711a8/scratchpad/a/h0.mp4"
+}

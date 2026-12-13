@@ -1,0 +1,129 @@
+{
+ "name": "reel_bfdebate",
+ "chip": "GIRLS HOLIDAY · IBIZA 2027",
+ "group": "GIRLS IBIZA 2027 🌴",
+ "hook": [
+  "POV: CAN HER BF",
+  "<span class=\"l\">COME TOO?</span>"
+ ],
+ "lock_time": "10:41",
+ "lock_date": "Sunday 13 December",
+ "hook_bg": "/tmp/claude-0/-home-claude-social/d6c223c1-8d22-5c45-bbf4-83a8b4892e7c/scratchpad/c/s0.mp4",
+ "hook_dur": 2.2,
+ "notifs": [
+  [
+   "Ella",
+   "can Tom come to Ibiza? 👀"
+  ],
+  [
+   "Zara",
+   "it's a GIRLS holiday 😭"
+  ],
+  [
+   "Lucy",
+   "oh here we go"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/d6c223c1-8d22-5c45-bbf4-83a8b4892e7c/scratchpad/c/s1.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">ASK</span>",
+   "msgs": [
+    [
+     "Ella",
+     "he'd carry the bags tho"
+    ],
+    [
+     "Amira",
+     "and take the group photos 📸"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/d6c223c1-8d22-5c45-bbf4-83a8b4892e7c/scratchpad/c/s2.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">RULES</span>",
+   "msgs": [
+    [
+     "Zara",
+     "beach days: girls only 🏖️"
+    ],
+    [
+     "Lucy",
+     "sunset in San Antonio too"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/d6c223c1-8d22-5c45-bbf4-83a8b4892e7c/scratchpad/c/s3.mp4",
+   "dur": 1.8,
+   "label": "BOAT <span class=\"l\">DAY</span>",
+   "msgs": [
+    [
+     "Amira",
+     "boat day is non-negotiable 🛥️"
+    ],
+    [
+     "Ella",
+     "girls only. fine 🙄"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/d6c223c1-8d22-5c45-bbf4-83a8b4892e7c/scratchpad/c/s4.mp4",
+   "dur": 1.8,
+   "label": "CLUB <span class=\"c\">NIGHT</span>",
+   "msgs": [
+    [
+     "Lucy",
+     "Amnesia night = all of us"
+    ],
+    [
+     "Zara",
+     "2027 dates not out yet 👀"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/d6c223c1-8d22-5c45-bbf4-83a8b4892e7c/scratchpad/c/s5.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">VERDICT</span>",
+   "msgs": [
+    [
+     "you",
+     "he flies in for the last 3 nights"
+    ],
+    [
+     "you",
+     "transfers booked for 5 ✅"
+    ]
+   ],
+   "stamp": "SORTED"
+  }
+ ],
+ "recap": {
+  "bg": "/tmp/claude-0/-home-claude-social/d6c223c1-8d22-5c45-bbf4-83a8b4892e7c/scratchpad/c/s6.mp4",
+  "dur": 2.4,
+  "title": "GIRLS HOLIDAY <span class=\"l\">SORTED</span>",
+  "items": [
+   "Nights 1–4: girls only",
+   "Nights 5–7: Tom joins",
+   "Boat day: girls only",
+   "Transfers booked",
+   "Openings: when they drop"
+  ],
+  "sys": "Zara renamed the group: GIRLS (+TOM) 🏝️"
+ },
+ "end": {
+  "bg": "/tmp/claude-0/-home-claude-social/d6c223c1-8d22-5c45-bbf4-83a8b4892e7c/scratchpad/c/s7.mp4",
+  "dur": 2.4,
+  "big": "BOYFRIENDS ON THE GIRLS HOLIDAY?",
+  "mid": "Yes or no? Comment 👇",
+  "chip": "GIRLS HOLIDAY · FOLLOW FOR MORE"
+ }
+}

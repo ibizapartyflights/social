@@ -1,0 +1,42 @@
+{
+ "name": "reel_churches",
+ "layout": "top",
+ "chip": "IBIZA SPAIN · HIDDEN HISTORY",
+ "hook_big": [
+  "4 PIRATE-PROOF",
+  "CHURCHES BRITS",
+  "DRIVE PAST"
+ ],
+ "hook_mid": "White walls built to keep pirates out.",
+ "tips": [
+  [
+   "SANT JORDI",
+   "28 battlements, about 10 min from the airport and Platja d'en Bossa",
+   "28 BATTLEMENTS",
+   "/tmp/claude-0/-home-claude-social/d6c223c1-8d22-5c45-bbf4-83a8b4892e7c/scratchpad/a/t1.mp4"
+  ],
+  [
+   "PUIG DE MISSA",
+   "On the hill above Santa Eulària. Consecrated in 1568",
+   "HILLTOP",
+   "/tmp/claude-0/-home-claude-social/d6c223c1-8d22-5c45-bbf4-83a8b4892e7c/scratchpad/a/t2.mp4"
+  ],
+  [
+   "SANT MIQUEL",
+   "Up on a hill in the north. The only T-shaped church on the island",
+   "NORTH",
+   "/tmp/claude-0/-home-claude-social/d6c223c1-8d22-5c45-bbf4-83a8b4892e7c/scratchpad/a/t3.mp4"
+  ],
+  [
+   "SANT ANTONI",
+   "Right in the town centre. Its building was authorised back in 1305",
+   "TOWN CENTRE",
+   "/tmp/claude-0/-home-claude-social/d6c223c1-8d22-5c45-bbf4-83a8b4892e7c/scratchpad/a/t4.mp4"
+  ]
+ ],
+ "end_big": "WHICH ONE FIRST?",
+ "end_mid": "Comment 1–4. Follow for more Ibiza Spain",
+ "end_chip": "IBIZA SPAIN · FOLLOW FOR MORE",
+ "end_photo": "/tmp/claude-0/-home-claude-social/d6c223c1-8d22-5c45-bbf4-83a8b4892e7c/scratchpad/a/k5.mp4",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/d6c223c1-8d22-5c45-bbf4-83a8b4892e7c/scratchpad/a/h0.mp4"
+}

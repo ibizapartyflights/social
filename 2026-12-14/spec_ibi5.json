@@ -1,0 +1,17 @@
+{
+ "name": "reel_ibi5",
+ "src": "assets/leonardo/ibi/ibi_2d_clip5.mp4",
+ "clip": 10.1,
+ "keep_audio": true,
+ "y": 300,
+ "size": 96,
+ "end_line": "Follow for more Ibiza tips",
+ "caps": [
+  [[["ALRIGHT, MATE?", "white"], ["IBI HERE!", "lime"]], "IBI'S eSIM TIP", 0, 1.85],
+  [[["LANDING IN", "white"], ["IBIZA?", "cyan"]], null, 1.95, 3.15],
+  [[["SORT YOUR eSIM", "lime"], ["BEFORE YOU FLY", "white"]], null, 3.25, 5.0],
+  [[["MAPS, TAXIS", "white"], ["AND THE", "white"], ["GROUP CHAT", "cyan"]], null, 5.1, 6.8],
+  [[["WORK THE SECOND", "white"], ["YOU LAND", "lime"]], null, 6.9, 8.5],
+  [[["GET IBIZA", "white"], ["SORTED!", "lime"]], null, 8.6, 10.1]
+ ]
+}

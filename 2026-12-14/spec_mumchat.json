@@ -1,0 +1,129 @@
+{
+ "name": "reel_mumchat",
+ "chip": "GIRLS HOLIDAY · IBIZA 2027",
+ "group": "GIRLS IBIZA 2027 🌴",
+ "hook": [
+  "POV: MUM'S IN",
+  "<span class=\"l\">THE GIRLS CHAT</span>"
+ ],
+ "lock_time": "08:47",
+ "lock_date": "Monday 14 December",
+ "hook_bg": "/tmp/claude-0/-home-claude-social/70764a2e-ee78-5ef0-8b59-b20f2c92b50f/scratchpad/c/s0.mp4",
+ "hook_dur": 2.2,
+ "notifs": [
+  [
+   "Hannah",
+   "added Mum to the group 😬"
+  ],
+  [
+   "Mum",
+   "Hello girls!! Ibiza?? 🌴"
+  ],
+  [
+   "Grace",
+   "HANNAH WHY"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/70764a2e-ee78-5ef0-8b59-b20f2c92b50f/scratchpad/c/s1.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">QUESTIONS</span>",
+   "msgs": [
+    [
+     "Mum",
+     "How are you getting to the hotel?"
+    ],
+    [
+     "Hannah",
+     "transfer booked before we fly ✅"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/70764a2e-ee78-5ef0-8b59-b20f2c92b50f/scratchpad/c/s2.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">BEACH</span>",
+   "msgs": [
+    [
+     "Mum",
+     "Have you packed sun cream??"
+    ],
+    [
+     "Ava",
+     "factor 50 for everyone 🧴"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/70764a2e-ee78-5ef0-8b59-b20f2c92b50f/scratchpad/c/s3.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">PHONES</span>",
+   "msgs": [
+    [
+     "Mum",
+     "Will your phones work out there?"
+    ],
+    [
+     "Grace",
+     "eSIM sorted, data all week 📱"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/70764a2e-ee78-5ef0-8b59-b20f2c92b50f/scratchpad/c/s4.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">NIGHTS</span>",
+   "msgs": [
+    [
+     "Mum",
+     "And getting back at night?"
+    ],
+    [
+     "Sophie",
+     "ride home pre-booked, every night 🚐"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/70764a2e-ee78-5ef0-8b59-b20f2c92b50f/scratchpad/c/s5.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">DEAL</span>",
+   "msgs": [
+    [
+     "Mum",
+     "Text the family chat when you're home x"
+    ],
+    [
+     "you",
+     "deal 🫶"
+    ]
+   ],
+   "stamp": "SORTED"
+  }
+ ],
+ "recap": {
+  "bg": "/tmp/claude-0/-home-claude-social/70764a2e-ee78-5ef0-8b59-b20f2c92b50f/scratchpad/c/s6.mp4",
+  "dur": 2.4,
+  "title": "MUM <span class=\"l\">APPROVED</span>",
+  "items": [
+   "Transfer booked",
+   "Factor 50 packed",
+   "eSIM sorted",
+   "Rides home pre-booked",
+   "Text when home"
+  ],
+  "sys": "Mum changed the group photo 🌴😂"
+ },
+ "end": {
+  "bg": "/tmp/claude-0/-home-claude-social/70764a2e-ee78-5ef0-8b59-b20f2c92b50f/scratchpad/c/s7.mp4",
+  "dur": 2.4,
+  "big": "WOULD YOUR MUM APPROVE?",
+  "mid": "Tag the mate whose mum would ask 👇",
+  "chip": "GIRLS HOLIDAY · FOLLOW FOR MORE"
+ }
+}

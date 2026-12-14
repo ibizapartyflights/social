@@ -1,0 +1,19 @@
+{
+ "name": "reel_wildlife",
+ "layout": "top",
+ "chip": "IBIZA SPAIN · WILD SIDE",
+ "hook_big": ["5 IBIZA ANIMALS", "BRITS NEVER", "SPOT"],
+ "hook_mid": "The island's wild side, beyond the clubs.",
+ "tips": [
+  ["FLAMINGOS", "Yes, really. Look for them in the salt pans of Ses Salines natural park", "SES SALINES", "/tmp/claude-0/-home-claude-social/70764a2e-ee78-5ef0-8b59-b20f2c92b50f/scratchpad/a/t1.mp4"],
+  ["SARGANTANA", "The Ibiza wall lizard. Locals call it sargantana, and it's endemic here", "ENDEMIC", "/tmp/claude-0/-home-claude-social/70764a2e-ee78-5ef0-8b59-b20f2c92b50f/scratchpad/a/t2.mp4"],
+  ["ELEONORA'S FALCON", "Rare, but it breeds on the cliffs near Es Vedrà in late summer", "ES VEDRÀ", "/tmp/claude-0/-home-claude-social/70764a2e-ee78-5ef0-8b59-b20f2c92b50f/scratchpad/a/t3.mp4"],
+  ["HOOPOE", "Orange crest, stripy wings. It lives on the island all year round", "ALL YEAR", "/tmp/claude-0/-home-claude-social/70764a2e-ee78-5ef0-8b59-b20f2c92b50f/scratchpad/a/t4.mp4"],
+  ["BEE-EATER", "One of the most colourful birds in Europe. Look up on a country walk", "LOOK UP", "/tmp/claude-0/-home-claude-social/70764a2e-ee78-5ef0-8b59-b20f2c92b50f/scratchpad/a/t5.mp4"]
+ ],
+ "end_big": "WHICH ONE HAVE YOU SEEN?",
+ "end_mid": "Comment 1–5. Follow for more Ibiza Spain",
+ "end_chip": "IBIZA SPAIN · FOLLOW FOR MORE",
+ "end_photo": "/tmp/claude-0/-home-claude-social/70764a2e-ee78-5ef0-8b59-b20f2c92b50f/scratchpad/a/k6.mp4",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/70764a2e-ee78-5ef0-8b59-b20f2c92b50f/scratchpad/a/h0.mp4"
+}

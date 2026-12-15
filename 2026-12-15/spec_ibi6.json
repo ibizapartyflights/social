@@ -1,0 +1,16 @@
+{
+ "name": "reel_ibi6",
+ "src": "assets/leonardo/ibi/ibi_2d_clip6.mp4",
+ "clip": 10.1,
+ "keep_audio": true,
+ "y": 300,
+ "size": 84,
+ "end_line": "Follow for more Ibiza tips",
+ "caps": [
+  [[["ALRIGHT, MATE?", "white"], ["IBI HERE!", "lime"]], "IBI'S DELAY TIP", 0, 2.1],
+  [[["FLIGHT TO IBIZA", "white"], ["DELAYED OVER", "white"], ["3 HOURS?", "cyan"]], null, 2.2, 4.55],
+  [[["YOU COULD BE", "white"], ["OWED", "white"], ["COMPENSATION", "lime"]], null, 4.65, 6.55],
+  [[["CHECK BEFORE", "white"], ["YOU GIVE UP ON IT", "cyan"]], null, 6.65, 8.45],
+  [[["GET IBIZA", "white"], ["SORTED!", "lime"]], null, 8.55, 10.1]
+ ]
+}

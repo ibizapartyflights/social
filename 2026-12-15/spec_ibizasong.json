@@ -1,0 +1,129 @@
+{
+ "name": "reel_ibizasong",
+ "chip": "GIRLS HOLIDAY · IBIZA 2027",
+ "group": "IBIZA GIRLS 2027 🌴",
+ "hook": [
+  "POV: THE SONG",
+  "<span class=\"l\">FROM IBIZA</span>"
+ ],
+ "lock_time": "22:14",
+ "lock_date": "Tuesday 15 December",
+ "hook_bg": "/tmp/claude-0/-home-claude-social/a28c2dff-7bde-5c71-a389-1c087f4775d5/scratchpad/c/s0.mp4",
+ "hook_dur": 2.2,
+ "notifs": [
+  [
+   "Megan",
+   "IT'S PLAYING. AT THE WORK DO 😭"
+  ],
+  [
+   "Holly",
+   "not THE song??"
+  ],
+  [
+   "Leah",
+   "I'm not okay"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/a28c2dff-7bde-5c71-a389-1c087f4775d5/scratchpad/c/s1.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">MOMENT</span>",
+   "msgs": [
+    [
+     "Megan",
+     "the DJ at the Christmas do just played it"
+    ],
+    [
+     "Aisha",
+     "not THE song 😭"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/a28c2dff-7bde-5c71-a389-1c087f4775d5/scratchpad/c/s2.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">FLASHBACK</span>",
+   "msgs": [
+    [
+     "Holly",
+     "sunrise, the whole crowd singing"
+    ],
+    [
+     "Leah",
+     "I can still feel the sand 🌅"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/a28c2dff-7bde-5c71-a389-1c087f4775d5/scratchpad/c/s3.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">DAMAGE</span>",
+   "msgs": [
+    [
+     "Megan",
+     "full body chills next to Gary from accounts"
+    ],
+    [
+     "Aisha",
+     "Gary will never understand"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/a28c2dff-7bde-5c71-a389-1c087f4775d5/scratchpad/c/s4.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">DECISION</span>",
+   "msgs": [
+    [
+     "Leah",
+     "that's it. Ibiza 2027."
+    ],
+    [
+     "Holly",
+     "flight alerts on 🔔"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/a28c2dff-7bde-5c71-a389-1c087f4775d5/scratchpad/c/s5.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">PLAN</span>",
+   "msgs": [
+    [
+     "Aisha",
+     "same crew, rides home pre-booked 🚐"
+    ],
+    [
+     "Megan",
+     "opening dates not out yet, we wait 👀"
+    ]
+   ],
+   "stamp": "SORTED"
+  }
+ ],
+ "recap": {
+  "bg": "/tmp/claude-0/-home-claude-social/a28c2dff-7bde-5c71-a389-1c087f4775d5/scratchpad/c/s6.mp4",
+  "dur": 2.4,
+  "title": "IBIZA 2027 <span class=\"l\">LOADING</span>",
+  "items": [
+   "Same crew",
+   "Flight alerts on",
+   "Opening dates 2027: not out yet",
+   "Rides home sorted",
+   "THE song on repeat"
+  ],
+  "sys": "Megan renamed the group ONE MORE SUMMER 🌴"
+ },
+ "end": {
+  "bg": "/tmp/claude-0/-home-claude-social/a28c2dff-7bde-5c71-a389-1c087f4775d5/scratchpad/c/s7.mp4",
+  "dur": 2.4,
+  "big": "WHAT'S YOUR IBIZA SONG?",
+  "mid": "Drop it below 👇 Follow for Ibiza 2027",
+  "chip": "IBIZA 2027 · FOLLOW FOR MORE"
+ }
+}

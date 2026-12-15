@@ -1,0 +1,48 @@
+{
+ "name": "reel_rainyday",
+ "layout": "top",
+ "chip": "IBIZA SPAIN · RAINY DAY",
+ "hook_big": [
+  "5 IBIZA RAINY DAY",
+  "PLANS BRITS",
+  "NEVER THINK OF"
+ ],
+ "hook_mid": "Yes, it does rain sometimes. Save this.",
+ "tips": [
+  [
+   "PUIG DES MOLINS",
+   "A Phoenician-Punic necropolis right in Ibiza Town, part of the UNESCO site",
+   "IBIZA TOWN",
+   "/tmp/claude-0/-home-claude-social/a28c2dff-7bde-5c71-a389-1c087f4775d5/scratchpad/a/t1.mp4"
+  ],
+  [
+   "MACE",
+   "The contemporary art museum, tucked inside the walls of Dalt Vila",
+   "DALT VILA",
+   "/tmp/claude-0/-home-claude-social/a28c2dff-7bde-5c71-a389-1c087f4775d5/scratchpad/a/t2.mp4"
+  ],
+  [
+   "MADINA YABISA",
+   "The story of Islamic Ibiza, opposite the cathedral, all indoors",
+   "OLD TOWN",
+   "/tmp/claude-0/-home-claude-social/a28c2dff-7bde-5c71-a389-1c087f4775d5/scratchpad/a/t3.mp4"
+  ],
+  [
+   "CAN ROS",
+   "Santa Eulària's farmhouse museum, island life before tourism",
+   "SANTA EULÀRIA",
+   "/tmp/claude-0/-home-claude-social/a28c2dff-7bde-5c71-a389-1c087f4775d5/scratchpad/a/t4.mp4"
+  ],
+  [
+   "MERCAT NOU",
+   "Ibiza Town's covered market. Local food, local life, no getting wet",
+   "LOCAL FOOD",
+   "/tmp/claude-0/-home-claude-social/a28c2dff-7bde-5c71-a389-1c087f4775d5/scratchpad/a/t5.mp4"
+  ]
+ ],
+ "end_big": "WHICH ONE FIRST?",
+ "end_mid": "Comment 1–5. Check opening hours before you go",
+ "end_chip": "IBIZA SPAIN · FOLLOW FOR MORE",
+ "end_photo": "/tmp/claude-0/-home-claude-social/a28c2dff-7bde-5c71-a389-1c087f4775d5/scratchpad/a/k6.mp4",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/a28c2dff-7bde-5c71-a389-1c087f4775d5/scratchpad/a/h0.mp4"
+}

@@ -1,0 +1,114 @@
+{
+ "name": "reel_nobodytells3",
+ "chip": "IBIZA 2027 · PART 3/3",
+ "label": "NOBODY TELLS YOU",
+ "hook_big": [
+  "THE LAST 5 THINGS NOBODY",
+  "TELLS YOU ABOUT IBIZA"
+ ],
+ "hook_mid": "Part 3, the finale. First timers, save this 📌",
+ "hook_teaser": [
+  "Ella",
+  "why did no one tell me number 5 😭"
+ ],
+ "items": [
+  [
+   "Dinner at 9 or 10pm is completely normal here",
+   [
+    [
+     "Sophie",
+     "so THAT'S why it was empty at 6 😭"
+    ],
+    [
+     "Jordan",
+     "tea time is cancelled"
+    ],
+    [
+     "Ava",
+     "late lunch, late dinner, sorted"
+    ]
+   ]
+  ],
+  [
+   "Ibiza Town to San Antonio is around half an hour by car",
+   [
+    [
+     "Kieran",
+     "I thought it was a 5 min walk 💀"
+    ],
+    [
+     "Grace",
+     "pick your base wisely"
+    ],
+    [
+     "Ella",
+     "pre-book the transfer then 🚐"
+    ]
+   ]
+  ],
+  [
+   "The sea can still feel fresh in May and early June",
+   [
+    [
+     "Ryan",
+     "Brighton prepared me for this"
+    ],
+    [
+     "Hannah",
+     "in I go anyway 🌊"
+    ],
+    [
+     "Zara",
+     "July swim gang"
+    ]
+   ]
+  ],
+  [
+   "Lots of beaches have little shade. Bring a parasol or get a sunbed",
+   [
+    [
+     "Lucy",
+     "factor 50 and a hat ✅"
+    ],
+    [
+     "Jordan",
+     "lobster mode avoided 🦞"
+    ],
+    [
+     "Ava",
+     "shade = gold"
+    ]
+   ]
+  ],
+  [
+   "The big clubs close for winter. The season is roughly May to October",
+   [
+    [
+     "Sophie",
+     "so December Ibiza = chill Ibiza"
+    ],
+    [
+     "Ella",
+     "counting down to 2027 then"
+    ],
+    [
+     "Kieran",
+     "opening dates when 👀"
+    ]
+   ]
+  ]
+ ],
+ "end_big": "WHICH ONE SHOCKED YOU?",
+ "end_mid": "Comment 1–5 👇 Follow for more Ibiza tips",
+ "end_chip": "NOBODY TELLS YOU · FOLLOW",
+ "note": "Comments dramatised for fun",
+ "bg": [
+  "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/b/h0.mp4",
+  "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/b/h1.mp4",
+  "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/b/h2.mp4",
+  "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/b/h3.mp4",
+  "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/b/h4.mp4",
+  "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/b/h5.mp4",
+  "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/b/h6.mp4"
+ ]
+}

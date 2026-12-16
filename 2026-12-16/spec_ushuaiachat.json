@@ -1,0 +1,129 @@
+{
+ "name": "reel_ushuaiachat",
+ "chip": "IBIZA 2027 · LADS HOLIDAY",
+ "group": "IBIZA LADS 2027 🌴",
+ "hook": [
+  "POV: THE 2027",
+  "<span class=\"l\">NEWS DROPS</span>"
+ ],
+ "lock_time": "19:42",
+ "lock_date": "Wednesday 16 December",
+ "hook_bg": "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/c/s0.mp4",
+ "hook_dur": 2.2,
+ "notifs": [
+  [
+   "Danny",
+   "LADS. 2027 IS HAPPENING 🚨"
+  ],
+  [
+   "Marcus",
+   "what's been announced??"
+  ],
+  [
+   "Josh",
+   "I'm already in"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/c/s1.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">NEWS</span>",
+   "msgs": [
+    [
+     "Danny",
+     "Calvin Harris back at Ushuaïa 2027"
+    ],
+    [
+     "Josh",
+     "twice a week, June to October"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/c/s2.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">MATHS</span>",
+   "msgs": [
+    [
+     "Marcus",
+     "36 shows. no excuses this year"
+    ],
+    [
+     "Theo",
+     "I've got leave to burn 🗓️"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/c/s3.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">BASE</span>",
+   "msgs": [
+    [
+     "Josh",
+     "Ushuaïa is in Platja d'en Bossa"
+    ],
+    [
+     "Danny",
+     "so we stay that side 🏖️"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/c/s4.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">QUESTION</span>",
+   "msgs": [
+    [
+     "Theo",
+     "which week though"
+    ],
+    [
+     "Marcus",
+     "flight alerts on for June AND September 🔔"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/c/s5.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">PLAN</span>",
+   "msgs": [
+    [
+     "Danny",
+     "rides home pre-booked, every night 🚐"
+    ],
+    [
+     "Josh",
+     "Amnesia & Pacha dates not out yet, we wait 👀"
+    ]
+   ],
+   "stamp": "SORTED"
+  }
+ ],
+ "recap": {
+  "bg": "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/c/s6.mp4",
+  "dur": 2.4,
+  "title": "IBIZA 2027 <span class=\"l\">LOADING</span>",
+  "items": [
+   "Same 4 lads",
+   "Flight alerts on",
+   "Base: Platja d'en Bossa",
+   "Rides home sorted",
+   "Opening dates 2027: not out yet"
+  ],
+  "sys": "Danny renamed the group 36 REASONS 🌴"
+ },
+ "end": {
+  "bg": "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/c/s7.mp4",
+  "dur": 2.4,
+  "big": "WHICH WEEK ARE YOU GOING?",
+  "mid": "June or September? 👇 Follow for Ibiza 2027",
+  "chip": "IBIZA 2027 · FOLLOW FOR MORE"
+ }
+}

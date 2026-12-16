@@ -1,0 +1,48 @@
+{
+ "name": "reel_ibiza2027news",
+ "layout": "top",
+ "chip": "IBIZA OPENING 2027 · NEWS",
+ "hook_big": [
+  "IBIZA 2027:",
+  "WHAT'S ACTUALLY",
+  "CONFIRMED SO FAR"
+ ],
+ "hook_mid": "No rumours. Save this",
+ "tips": [
+  [
+   "USHUAÏA",
+   "Calvin Harris twice a week, June to October 2027. 36 shows",
+   "CONFIRMED",
+   "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/a/t1.mp4"
+  ],
+  [
+   "IMS",
+   "The International Music Summit is back, 21–23 April 2027",
+   "APRIL",
+   "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/a/t2.mp4"
+  ],
+  [
+   "IBIZA ROCKS",
+   "The San Antonio hotel's 2027 season runs 1 April to 18 October",
+   "SAN ANTONIO",
+   "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/a/t3.mp4"
+  ],
+  [
+   "AMNESIA & PACHA",
+   "Opening dates 2027 not announced yet. Anyone saying otherwise is guessing",
+   "NOT YET",
+   "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/a/t4.mp4"
+  ],
+  [
+   "THE BIG OPENINGS",
+   "Club openings usually land from late April into May. Watch this space",
+   "FOLLOW",
+   "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/a/t5.mp4"
+  ]
+ ],
+ "end_big": "WHO DO YOU WANT NEXT?",
+ "end_mid": "Comment the 2027 announcement you're waiting for",
+ "end_chip": "IBIZA 2027 · FOLLOW FOR UPDATES",
+ "end_photo": "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/a/k6.mp4",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/7345a26c-f249-5a69-982f-7398d7b7ab89/scratchpad/a/h0.mp4"
+}

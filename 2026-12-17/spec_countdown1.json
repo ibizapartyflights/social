@@ -1,0 +1,114 @@
+{
+ "name": "reel_countdown1",
+ "chip": "IBIZA 2027 · PART 1/3",
+ "label": "IBIZA 2027 COUNTDOWN",
+ "hook_big": [
+  "IBIZA 2027: SORT THESE",
+  "IN JANUARY"
+ ],
+ "hook_mid": "Part 1/3. The boring bits that save your holiday",
+ "hook_teaser": [
+  "Priya",
+  "number 1 nearly ruined my trip 😭"
+ ],
+ "items": [
+  [
+   "Check your passport dates on GOV.UK",
+   [
+    [
+     "Chloe",
+     "mine runs out in March 💀"
+    ],
+    [
+     "Jordan",
+     "checking right now"
+    ],
+    [
+     "Mia",
+     "renew it early, mate"
+    ]
+   ]
+  ],
+  [
+   "Get your free GHIC. Only on the NHS site",
+   [
+    [
+     "Ella",
+     "wait, it's FREE?"
+    ],
+    [
+     "Kieran",
+     "done in 5 minutes"
+    ],
+    [
+     "Grace",
+     "sent to the group chat ✅"
+    ]
+   ]
+  ],
+  [
+   "Book your leave before Dave from IT does",
+   [
+    [
+     "Sophie",
+     "Dave always gets August 😤"
+    ],
+    [
+     "Theo",
+     "request sent 🗓️"
+    ],
+    [
+     "Ava",
+     "boss, it's for my wellbeing"
+    ]
+   ]
+  ],
+  [
+   "Agree dates and a budget. Set flight alerts",
+   [
+    [
+     "Jess",
+     "no more 'whenever works' 😂"
+    ],
+    [
+     "Marcus",
+     "alerts on for Manchester"
+    ],
+    [
+     "Hannah",
+     "and London, just in case"
+    ]
+   ]
+  ],
+  [
+   "Opening dates 2027 aren't out yet",
+   [
+    [
+     "Leah",
+     "Amnesia 2027 when 👀"
+    ],
+    [
+     "Danny",
+     "following so I see them ✅"
+    ],
+    [
+     "Aisha",
+     "the group chat is ready"
+    ]
+   ]
+  ]
+ ],
+ "end_big": "WHAT'S ON YOUR LIST?",
+ "end_mid": "Comment below 👇 Follow for part 2",
+ "end_chip": "IBIZA 2027 · FOLLOW FOR PART 2",
+ "note": "Comments dramatised for fun",
+ "bg": [
+  "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/b/h0.mp4",
+  "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/b/h1.mp4",
+  "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/b/h2.mp4",
+  "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/b/h3.mp4",
+  "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/b/h4.mp4",
+  "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/b/h5.mp4",
+  "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/b/h6.mp4"
+ ]
+}

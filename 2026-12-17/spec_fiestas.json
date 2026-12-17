@@ -1,0 +1,47 @@
+{
+ "name": "reel_fiestas",
+ "layout": "top",
+ "chip": "IBIZA SPAIN · FIESTAS",
+ "hook_big": [
+  "5 IBIZA FIESTAS",
+  "BRITS NEVER SEE"
+ ],
+ "hook_mid": "The island's own parties. Save this",
+ "tips": [
+  [
+   "SANT JOAN",
+   "23 June: the village of Sant Joan lights up the night with fires",
+   "23 JUNE",
+   "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/a/t1.mp4"
+  ],
+  [
+   "MEDIEVAL FAIR",
+   "Second weekend of May, Ibiza Town goes back in time",
+   "MAY",
+   "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/a/t2.mp4"
+  ],
+  [
+   "VIRGEN DEL CARMEN",
+   "A procession out on the water in Ibiza Town harbour",
+   "16 JULY",
+   "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/a/t3.mp4"
+  ],
+  [
+   "FESTES DE LA TERRA",
+   "Ibiza Town's big fiesta. Fireworks over the harbour on 8 August",
+   "AUGUST",
+   "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/a/t4.mp4"
+  ],
+  [
+   "SANT BARTOMEU",
+   "San Antonio's fiesta, with big fireworks at midnight",
+   "24 AUGUST",
+   "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/a/t5.mp4"
+  ]
+ ],
+ "end_big": "WHICH ONE FIRST?",
+ "end_mid": "Comment 1–5. Dates can shift, check before you go",
+ "end_chip": "IBIZA SPAIN · FOLLOW FOR MORE",
+ "end_photo": "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/a/k6.mp4",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/a/h0.mp4"
+}

@@ -1,0 +1,129 @@
+{
+ "name": "reel_lastdaychat",
+ "chip": "IBIZA 2027 · CHRISTMAS BREAK",
+ "group": "IBIZA GIRLS 2027 🌴",
+ "hook": [
+  "POV: LAST DAY",
+  "<span class=\"l\">OF WORK</span>"
+ ],
+ "lock_time": "16:58",
+ "lock_date": "Friday 18 December",
+ "hook_bg": "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/c/s0.mp4",
+ "hook_dur": 2.2,
+ "notifs": [
+  [
+   "Lauren",
+   "OUT OF OFFICE ON 🎄"
+  ],
+  [
+   "Zara",
+   "ok but Ibiza 2027…"
+  ],
+  [
+   "Bethany",
+   "I've made a spreadsheet"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/c/s1.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">BREAK</span>",
+   "msgs": [
+    [
+     "Lauren",
+     "two weeks off. we're planning Ibiza"
+    ],
+    [
+     "Zara",
+     "over mince pies, obviously"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/c/s2.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">SPREADSHEET</span>",
+   "msgs": [
+    [
+     "Bethany",
+     "tab 1: dates. tab 2: budget"
+    ],
+    [
+     "Naomi",
+     "tab 3: outfits 💃"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/c/s3.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">AUNTIE</span>",
+   "msgs": [
+    [
+     "Zara",
+     "my aunt: 'Ibiza AGAIN?'"
+    ],
+    [
+     "Lauren",
+     "yes Carol. again 😌"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/c/s4.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">DATES</span>",
+   "msgs": [
+    [
+     "Naomi",
+     "vote on dates 2 January"
+    ],
+    [
+     "Bethany",
+     "flight alerts on till then 🔔"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/c/s5.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">PLAN</span>",
+   "msgs": [
+    [
+     "Lauren",
+     "rides home pre-booked, every night 🚐"
+    ],
+    [
+     "Zara",
+     "opening dates 2027 not out yet, we wait 👀"
+    ]
+   ],
+   "stamp": "SORTED"
+  }
+ ],
+ "recap": {
+  "bg": "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/c/s6.mp4",
+  "dur": 2.4,
+  "title": "IBIZA 2027 <span class=\"l\">LOADING</span>",
+  "items": [
+   "Same 4 girls",
+   "Spreadsheet made",
+   "Date vote: 2 January",
+   "Flight alerts on",
+   "Rides home sorted"
+  ],
+  "sys": "Bethany renamed the group SPREADSHEET QUEENS 🌴"
+ },
+ "end": {
+  "bg": "/tmp/claude-0/-home-claude-social/1a326b3f-6b36-5a83-9b14-1a041c01b896/scratchpad/c/s7.mp4",
+  "dur": 2.4,
+  "big": "WHO MAKES THE SPREADSHEET?",
+  "mid": "Tag her 👇 Follow for Ibiza 2027",
+  "chip": "IBIZA 2027 · FOLLOW FOR MORE"
+ }
+}

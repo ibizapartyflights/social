@@ -1,0 +1,129 @@
+{
+ "name": "reel_noreply",
+ "chip": "IBIZA 2027 · GROUP CHAT",
+ "group": "IBIZA 2027 LADS 🌴",
+ "hook": [
+  "POV: NOBODY",
+  "<span class=\"l\">REPLIES</span>"
+ ],
+ "lock_time": "21:47",
+ "lock_date": "Friday 18 December",
+ "hook_bg": "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/c/s0.mp4",
+ "hook_dur": 2.2,
+ "notifs": [
+  [
+   "You",
+   "dates poll is up, vote by Sunday 🗳️"
+  ],
+  [
+   "You",
+   "lads?"
+  ],
+  [
+   "You",
+   "hello??"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/c/s1.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">POLL</span>",
+   "msgs": [
+    [
+     "You",
+     "May, June or September? vote 👇"
+    ],
+    [
+     "You",
+     "0 votes. seen by 7 👀"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/c/s2.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">SILENCE</span>",
+   "msgs": [
+    [
+     "You",
+     "it's been 3 days"
+    ],
+    [
+     "You",
+     "I can see you online, Danny"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/c/s3.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">BAIT</span>",
+   "msgs": [
+    [
+     "You",
+     "fine. I'll just go to Ibiza on my own"
+    ],
+    [
+     "You",
+     "sunsets for one 🌅"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/c/s4.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">STAMPEDE</span>",
+   "msgs": [
+    [
+     "Danny",
+     "WAIT I'M IN"
+    ],
+    [
+     "Marcus",
+     "June. final answer 🙋"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/c/s5.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">PLAN</span>",
+   "msgs": [
+    [
+     "Theo",
+     "flight alerts on for June 🔔"
+    ],
+    [
+     "You",
+     "rides home pre-booked, every night 🚐"
+    ]
+   ],
+   "stamp": "SORTED"
+  }
+ ],
+ "recap": {
+  "bg": "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/c/s6.mp4",
+  "dur": 2.4,
+  "title": "IBIZA 2027 <span class=\"l\">LOADING</span>",
+  "items": [
+   "7 lads, 7 votes",
+   "June it is",
+   "Flight alerts on",
+   "Base: San An",
+   "Rides home sorted"
+  ],
+  "sys": "Danny renamed the group SORRY WE'RE IN 🌴"
+ },
+ "end": {
+  "bg": "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/c/s7.mp4",
+  "dur": 2.4,
+  "big": "TAG THE ONE WHO NEVER REPLIES",
+  "mid": "👇 Follow for Ibiza 2027",
+  "chip": "IBIZA 2027 · FOLLOW FOR MORE"
+ }
+}

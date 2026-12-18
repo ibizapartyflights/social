@@ -1,0 +1,47 @@
+{
+ "name": "reel_adventures",
+ "layout": "top",
+ "chip": "IBIZA SPAIN · ADVENTURES",
+ "hook_big": [
+  "5 IBIZA ADVENTURES",
+  "BRITS NEVER TRY"
+ ],
+ "hook_mid": "Ibiza beyond the clubs. Save this",
+ "tips": [
+  [
+   "SA PEDRERA",
+   "The old sea quarry near Cala d'Hort, nicknamed Atlantis. Steep path, proper shoes",
+   "WEST COAST",
+   "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/a/t1.mp4"
+  ],
+  [
+   "KAYAK THE COAST",
+   "Paddle along the cliffs into tiny coves. Go with a local guide",
+   "SEA",
+   "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/a/t2.mp4"
+  ],
+  [
+   "SUNRISE PADDLEBOARD",
+   "Flat water first thing, before the boats wake up",
+   "EARLY",
+   "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/a/t3.mp4"
+  ],
+  [
+   "POSIDONIA",
+   "The UNESCO-protected seagrass behind that clear water. Snorkel over it",
+   "UNESCO",
+   "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/a/t4.mp4"
+  ],
+  [
+   "STARGAZING",
+   "Head north, away from the towns, and look up",
+   "NORTH",
+   "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/a/t5.mp4"
+  ]
+ ],
+ "end_big": "WHICH ONE FIRST?",
+ "end_mid": "Comment 1–5. Follow for more Ibiza Spain",
+ "end_chip": "IBIZA SPAIN · FOLLOW FOR MORE",
+ "end_photo": "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/a/k6.mp4",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/a/h0.mp4"
+}

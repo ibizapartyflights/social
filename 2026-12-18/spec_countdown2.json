@@ -1,0 +1,114 @@
+{
+ "name": "reel_countdown2",
+ "chip": "IBIZA 2027 · PART 2/3",
+ "label": "IBIZA 2027 COUNTDOWN",
+ "hook_big": [
+  "IBIZA 2027: SORT THESE",
+  "IN FEB–MARCH"
+ ],
+ "hook_mid": "Part 2/3. Dates agreed? Now the real stuff",
+ "hook_teaser": [
+  "Ellie",
+  "number 3 saved our first night 🙏"
+ ],
+ "items": [
+  [
+   "Pick your base before you book anything",
+   [
+    [
+     "Kieran",
+     "San An for sunsets 🌅"
+    ],
+    [
+     "Priya",
+     "Ibiza Town for the old town"
+    ],
+    [
+     "Jess",
+     "Bossa, near the airport ✅"
+    ]
+   ]
+  ],
+  [
+   "Book flights once everyone's confirmed",
+   [
+    [
+     "Tom",
+     "London or Manchester? 🤔"
+    ],
+    [
+     "Amira",
+     "screenshot or it didn't happen"
+    ],
+    [
+     "Callum",
+     "booked. no backing out 😅"
+    ]
+   ]
+  ],
+  [
+   "Pre-book your airport transfer",
+   [
+    [
+     "Megan",
+     "no taxi queue at midnight 🙌"
+    ],
+    [
+     "Ryan",
+     "driver with our name on a sign"
+    ],
+    [
+     "Hannah",
+     "first night sorted"
+    ]
+   ]
+  ],
+  [
+   "Sort your phone data before you fly",
+   [
+    [
+     "Zoe",
+     "maps on the second we land 📍"
+    ],
+    [
+     "Leon",
+     "group chat never dies"
+    ],
+    [
+     "Grace",
+     "eSIM done ✅"
+    ]
+   ]
+  ],
+  [
+   "Plan your rides home from the clubs",
+   [
+    [
+     "Sophie",
+     "get home safe, every night 🚐"
+    ],
+    [
+     "Josh",
+     "no 5am faff"
+    ],
+    [
+     "Aisha",
+     "adding it to the spreadsheet"
+    ]
+   ]
+  ]
+ ],
+ "end_big": "WHAT DID WE MISS?",
+ "end_mid": "Comment below 👇 Follow for part 3",
+ "end_chip": "IBIZA 2027 · FOLLOW FOR PART 3",
+ "note": "Comments dramatised for fun",
+ "bg": [
+  "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/b/h0.mp4",
+  "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/b/h1.mp4",
+  "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/b/h2.mp4",
+  "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/b/h3.mp4",
+  "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/b/h4.mp4",
+  "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/b/h5.mp4",
+  "/tmp/claude-0/-home-claude-social/ea8a4e32-fa4e-5475-a649-87d7192d459a/scratchpad/b/h6.mp4"
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "name": "reel_pickweek",
+ "chip": "IBIZA 2027 · GIRLS HOLIDAY",
+ "group": "IBIZA GIRLS 2027 🌴",
+ "hook": [
+  "POV: THE GIRLS",
+  "<span class=\"l\">PICK THE WEEK</span>"
+ ],
+ "lock_time": "20:41",
+ "lock_date": "Sunday 20 December",
+ "hook_bg": "/tmp/claude-0/-home-claude-social/42c6c247-591c-5c5e-ad4d-12ee8714e3c8/scratchpad/c/s0.mp4",
+ "hook_dur": 2.2,
+ "notifs": [
+  [
+   "Jade",
+   "EMERGENCY MEETING 🚨"
+  ],
+  [
+   "Ruby",
+   "Ibiza 2027 news just dropped"
+  ],
+  [
+   "Sasha",
+   "we're picking a week. tonight."
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/42c6c247-591c-5c5e-ad4d-12ee8714e3c8/scratchpad/c/s1.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">POLL</span>",
+   "msgs": [
+    [
+     "Jade",
+     "📊 POLL: May, June, July, Sept?"
+    ],
+    [
+     "Ruby",
+     "voted. everyone else has 1 hour"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/42c6c247-591c-5c5e-ad4d-12ee8714e3c8/scratchpad/c/s2.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">NEWS</span>",
+   "msgs": [
+    [
+     "Sasha",
+     "Garrix every Thursday, July to Sept"
+    ],
+    [
+     "Ella",
+     "Calvin twice a week, June to Oct 😱"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/42c6c247-591c-5c5e-ad4d-12ee8714e3c8/scratchpad/c/s3.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">DEBATE</span>",
+   "msgs": [
+    [
+     "Mia",
+     "Defected on Saturdays from May?"
+    ],
+    [
+     "Jade",
+     "so... a Thursday AND a Saturday"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/42c6c247-591c-5c5e-ad4d-12ee8714e3c8/scratchpad/c/s4.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">CATCH</span>",
+   "msgs": [
+    [
+     "Ruby",
+     "Amnesia & Pacha dates?"
+    ],
+    [
+     "Sasha",
+     "not out yet. alerts on 🔔"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/42c6c247-591c-5c5e-ad4d-12ee8714e3c8/scratchpad/c/s5.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">PLAN</span>",
+   "msgs": [
+    [
+     "Ella",
+     "flight alerts for July, done"
+    ],
+    [
+     "Mia",
+     "rides home pre-booked, get home safe 🚐"
+    ]
+   ],
+   "stamp": "SORTED"
+  }
+ ],
+ "recap": {
+  "bg": "/tmp/claude-0/-home-claude-social/42c6c247-591c-5c5e-ad4d-12ee8714e3c8/scratchpad/c/s6.mp4",
+  "dur": 2.4,
+  "title": "WEEK <span class=\"l\">PICKED</span>",
+  "items": [
+   "July, 5 girls",
+   "Thursday + Saturday",
+   "Flight alerts on",
+   "Opening dates: waiting",
+   "Rides home sorted"
+  ],
+  "sys": "Jade renamed the group THE JULY GIRLS 🌴"
+ },
+ "end": {
+  "bg": "/tmp/claude-0/-home-claude-social/42c6c247-591c-5c5e-ad4d-12ee8714e3c8/scratchpad/c/s7.mp4",
+  "dur": 2.4,
+  "big": "WHICH WEEK WOULD YOU PICK?",
+  "mid": "👇 Tag your girls. Follow for Ibiza 2027",
+  "chip": "IBIZA 2027 · FOLLOW FOR MORE"
+ }
+}

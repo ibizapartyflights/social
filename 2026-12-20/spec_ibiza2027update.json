@@ -1,0 +1,47 @@
+{
+ "name": "reel_ibiza2027update",
+ "layout": "top",
+ "chip": "IBIZA 2027 · NEWS UPDATE",
+ "hook_big": [
+  "IBIZA 2027:",
+  "WHAT'S CONFIRMED SO FAR"
+ ],
+ "hook_mid": "Ibiza opening 2027 news. Save this",
+ "tips": [
+  [
+   "CALVIN HARRIS",
+   "Ushuaïa, twice a week, June to October. 36 shows",
+   "USHUAÏA",
+   "/tmp/claude-0/-home-claude-social/42c6c247-591c-5c5e-ad4d-12ee8714e3c8/scratchpad/a/t1.mp4"
+  ],
+  [
+   "MARTIN GARRIX",
+   "Ushuaïa, every Thursday, 1 July to 30 September",
+   "THURSDAYS",
+   "/tmp/claude-0/-home-claude-social/42c6c247-591c-5c5e-ad4d-12ee8714e3c8/scratchpad/a/t2.mp4"
+  ],
+  [
+   "DEFECTED",
+   "Chinois, Saturdays from 1 May to 2 October",
+   "SATURDAYS",
+   "/tmp/claude-0/-home-claude-social/42c6c247-591c-5c5e-ad4d-12ee8714e3c8/scratchpad/a/t3.mp4"
+  ],
+  [
+   "IMS IBIZA",
+   "International Music Summit, 21–23 April",
+   "APRIL",
+   "/tmp/claude-0/-home-claude-social/42c6c247-591c-5c5e-ad4d-12ee8714e3c8/scratchpad/a/t4.mp4"
+  ],
+  [
+   "AMNESIA & PACHA",
+   "2027 opening dates not announced yet",
+   "NOT YET",
+   "/tmp/claude-0/-home-claude-social/42c6c247-591c-5c5e-ad4d-12ee8714e3c8/scratchpad/a/t5.mp4"
+  ]
+ ],
+ "end_big": "WHICH NIGHT ARE YOU GOING?",
+ "end_mid": "Comment below. Follow for Ibiza 2027 updates",
+ "end_chip": "IBIZA 2027 · FOLLOW FOR UPDATES",
+ "end_photo": "/tmp/claude-0/-home-claude-social/42c6c247-591c-5c5e-ad4d-12ee8714e3c8/scratchpad/a/k6.mp4",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/42c6c247-591c-5c5e-ad4d-12ee8714e3c8/scratchpad/a/h0.mp4"
+}

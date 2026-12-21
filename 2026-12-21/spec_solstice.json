@@ -1,0 +1,11 @@
+{"name":"reel_solstice","cut":1.8,
+"cuts":[
+{"src":"assets/clips/lasers_cyan_0896.mp4","t":2.4,"chip":"21 DECEMBER · UK","big":[["SHORTEST DAY","w"],["OF THE YEAR","w"],["MY BRAIN: IBIZA","l"]],"mid":["UK sunset before 4pm. Again."],"size":124},
+{"src":"assets/clips/lasers_cyan_0896.mp4","t":6.2,"big":[["FROM TOMORROW","w"],["THE DAYS GET","l"],["LONGER","l"]]},
+{"src":"assets/clips/lasers_cyan_0896.mp4","t":9.2,"big":[["EVERY DAY","w"],["CLOSER TO","w"],["IBIZA 2027","l"]]},
+{"src":"assets/clips/lasers_cyan_0896.mp4","t":18.8,"chip":"IBIZA OPENING 2027","big":[["DATES?","w"],["NOT OUT YET","c"]]},
+{"src":"assets/clips/lasers_cyan_0896.mp4","t":31.9,"big":[["OPENINGS","w"],["USUALLY","w"],["LATE APRIL-MAY","l"]]},
+{"src":"assets/clips/lasers_cyan_0896.mp4","t":44.4,"big":[["TILL THEN","w"],["WE COUNT","c"],["THE DAYS","c"]]},
+{"src":"assets/clips/lasers_cyan_0896.mp4","t":23.6,"big":[["WHICH MONTH","w"],["ARE YOU","w"],["GOING?","l"]],"mid":["Comment below"]}],
+"end":{"src":"assets/clips/lasers_cyan_0896.mp4","t":38.6,"dur":2.4,"chip":"IBIZA 2027 · FOLLOW","big":[["FOLLOW SO YOU","w"],["DON'T MISS","l"],["THE DATES","l"]],"mid":["Real Ibiza tips for Brits"],"handle":true,"size":110}
+}

@@ -37,3 +37,5 @@ NOTA 26/11/2026 (tarea diaria): sin clips nuevos ni imágenes de Leonardo en el 
 - daylight_hall_2026-11-30.mov (Rubén, 30/11, 720×1280, 12,5 s) — sala grande con ventanales y luz de día, multitud de espaldas. 0–1,2 s: botella en alto, NO USAR. 7,2–8,8 s: botella/vasos, evitar. Usado 30/11 ratecrowd (1.6–3.7, 5.2–7.0, 9.0–12.4). AGOTADO.
 
 NOTA 12/12/2026 (tarea diaria): sin clips nuevos en el repo ni por email; los 3 vídeos de hoy son 100 % gráficos propios (kinetic_bg: TOWERS, HOT TAKE, LADS).
+
+NOTA 21/12/2026: reel_solstice usó fragmentos de lasers_cyan_0896 que no se habían usado nunca: 2.4–4.2, 6.2–8.0, 9.2–11.0, 18.8–20.6, 23.6–25.4, 31.9–33.7, 38.6–41.0, 44.4–46.2. Ya NO quedan tramos sin usar de ningún clip. crowd_pink 23–25 s descartado (perfil de un chico en primer plano). lasers_purple: la forma LED en "M" sale en casi todo el clip, evitar. Hacen falta grabaciones nuevas de Rubén.

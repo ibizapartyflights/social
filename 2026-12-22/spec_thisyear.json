@@ -1,0 +1,129 @@
+{
+ "name": "reel_thisyear",
+ "chip": "IBIZA 2027 · GIRLS HOLIDAY",
+ "group": "IBIZA GIRLS 2027 🌴",
+ "hook": [
+  "POV: IBIZA YEAR",
+  "<span class=\"l\">IN 10 DAYS</span>"
+ ],
+ "lock_time": "21:30",
+ "lock_date": "Tuesday 22 December",
+ "hook_bg": "/tmp/claude-0/-home-claude-social/414f2b18-e907-5b45-a88e-57ff36e5f046/scratchpad/c/s0.mp4",
+ "hook_dur": 2.2,
+ "notifs": [
+  [
+   "Grace",
+   "girls. it's 2027 in 10 days 😳"
+  ],
+  [
+   "Jade",
+   "so Ibiza is THIS year??"
+  ],
+  [
+   "Holly",
+   "oh my days"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/414f2b18-e907-5b45-a88e-57ff36e5f046/scratchpad/c/s1.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">PANIC</span>",
+   "msgs": [
+    [
+     "Nadia",
+     "we said 'next year' all year"
+    ],
+    [
+     "Grace",
+     "next year is basically now 😭"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/414f2b18-e907-5b45-a88e-57ff36e5f046/scratchpad/c/s2.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">PLAN</span>",
+   "msgs": [
+    [
+     "Jade",
+     "dates vote on the 2nd 🗓️"
+    ],
+    [
+     "Holly",
+     "June or September, fight me"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/414f2b18-e907-5b45-a88e-57ff36e5f046/scratchpad/c/s3.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">BASE</span>",
+   "msgs": [
+    [
+     "Nadia",
+     "Playa d'en Bossa, near Ibiza Town"
+    ],
+    [
+     "Grace",
+     "beach on the doorstep 🏖️"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/414f2b18-e907-5b45-a88e-57ff36e5f046/scratchpad/c/s4.mp4",
+   "dur": 1.8,
+   "label": "FLIGHT <span class=\"c\">ALERTS</span>",
+   "msgs": [
+    [
+     "Holly",
+     "alerts on, from Gatwick ✈️"
+    ],
+    [
+     "Jade",
+     "Manchester for me 🙋‍♀️"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/414f2b18-e907-5b45-a88e-57ff36e5f046/scratchpad/c/s5.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">RULE</span>",
+   "msgs": [
+    [
+     "Grace",
+     "rides home booked before we fly 🚐"
+    ],
+    [
+     "Nadia",
+     "get home safe, always"
+    ]
+   ],
+   "stamp": "SORTED"
+  }
+ ],
+ "recap": {
+  "bg": "/tmp/claude-0/-home-claude-social/414f2b18-e907-5b45-a88e-57ff36e5f046/scratchpad/c/s6.mp4",
+  "dur": 2.4,
+  "title": "2027 <span class=\"l\">SORTED</span>",
+  "items": [
+   "Dates vote: 2 Jan",
+   "Base: Playa d'en Bossa",
+   "Flight alerts on",
+   "Opening dates: not out yet",
+   "Rides home booked"
+  ],
+  "sys": "Grace renamed the group IBIZA THIS YEAR 🌴"
+ },
+ "end": {
+  "bg": "/tmp/claude-0/-home-claude-social/414f2b18-e907-5b45-a88e-57ff36e5f046/scratchpad/c/s7.mp4",
+  "dur": 2.4,
+  "big": "WHO'S IN?",
+  "mid": "👇 Tag the girls. Follow for Ibiza 2027",
+  "chip": "IBIZA 2027 · FOLLOW FOR MORE"
+ }
+}

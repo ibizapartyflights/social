@@ -1,0 +1,47 @@
+{
+ "name": "reel_xmasfood",
+ "layout": "top",
+ "chip": "IBIZA SPAIN · CHRISTMAS",
+ "hook_big": [
+  "5 IBIZA CHRISTMAS",
+  "FOODS BRITS NEVER TRY"
+ ],
+ "hook_mid": "No mince pies here. Save this",
+ "tips": [
+  [
+   "SALSA DE NADAL",
+   "Ibiza's Christmas sauce: sweet, almond-based, served warm",
+   "THE CLASSIC",
+   "/tmp/claude-0/-home-claude-social/bdb51404-8626-5362-956c-ff37916ff49a/scratchpad/b/t1.mp4"
+  ],
+  [
+   "BESCUIT",
+   "A light aniseed sponge you dip straight into the salsa",
+   "DIP IT",
+   "/tmp/claude-0/-home-claude-social/bdb51404-8626-5362-956c-ff37916ff49a/scratchpad/b/t2.mp4"
+  ],
+  [
+   "BULLIT DE NADAL",
+   "A Christmas stew of several meats. The broth goes into the salsa",
+   "SLOW COOKED",
+   "/tmp/claude-0/-home-claude-social/bdb51404-8626-5362-956c-ff37916ff49a/scratchpad/b/t3.mp4"
+  ],
+  [
+   "TURRÓN PAYÈS",
+   "Homemade almond nougat. Every family has its own recipe",
+   "HOMEMADE",
+   "/tmp/claude-0/-home-claude-social/bdb51404-8626-5362-956c-ff37916ff49a/scratchpad/b/t4.mp4"
+  ],
+  [
+   "MOSSONA",
+   "Formentera's own salsa de Nadal, darker, almond skins left on",
+   "FORMENTERA",
+   "/tmp/claude-0/-home-claude-social/bdb51404-8626-5362-956c-ff37916ff49a/scratchpad/b/t5.mp4"
+  ]
+ ],
+ "end_big": "WHICH ONE FIRST?",
+ "end_mid": "Comment 1–5. Follow for more Ibiza Spain",
+ "end_chip": "IBIZA SPAIN · FOLLOW FOR MORE",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/bdb51404-8626-5362-956c-ff37916ff49a/scratchpad/b/h0.mp4",
+ "end_photo": "/tmp/claude-0/-home-claude-social/bdb51404-8626-5362-956c-ff37916ff49a/scratchpad/b/k6.mp4"
+}

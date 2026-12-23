@@ -1,0 +1,133 @@
+{
+ "name": "reel_ladsxmas",
+ "chip": "IBIZA 2027 · LADS HOLIDAY",
+ "group": "LADS IBIZA 2027 🌴",
+ "hook": [
+  "POV: LADS PLAN",
+  "<span class=\"l\">IBIZA 2027</span>"
+ ],
+ "lock_time": "23:47",
+ "lock_date": "Christmas Eve · Thursday 24 Dec",
+ "hook_bg": "/tmp/claude-0/-home-claude-social/bdb51404-8626-5362-956c-ff37916ff49a/scratchpad/c/s0.mp4",
+ "hook_dur": 2.2,
+ "notifs": [
+  [
+   "Jordan",
+   "lads. Ibiza 2027. who's in 🎄"
+  ],
+  [
+   "Kieran",
+   "it's Christmas Eve mate"
+  ],
+  [
+   "Sam",
+   "…I'm in"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/bdb51404-8626-5362-956c-ff37916ff49a/scratchpad/c/s1.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">IDEA</span>",
+   "msgs": [
+    [
+     "Lewis",
+     "we say this every Christmas"
+    ],
+    [
+     "Jordan",
+     "this time we actually book it"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/bdb51404-8626-5362-956c-ff37916ff49a/scratchpad/c/s2.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">WEEK</span>",
+   "msgs": [
+    [
+     "Sam",
+     "Garrix Thursdays from July 👀"
+    ],
+    [
+     "Kieran",
+     "July then. done"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/bdb51404-8626-5362-956c-ff37916ff49a/scratchpad/c/s3.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">BASE</span>",
+   "msgs": [
+    [
+     "Lewis",
+     "San Antonio for the sunsets 🌅"
+    ],
+    [
+     "Jordan",
+     "west coast, sorted"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/bdb51404-8626-5362-956c-ff37916ff49a/scratchpad/c/s4.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">JOBS</span>",
+   "msgs": [
+    [
+     "Jordan",
+     "Kieran: flight alerts. Sam: airport ride"
+    ],
+    [
+     "Lewis",
+     "and me?"
+    ],
+    [
+     "Kieran",
+     "you're on suncream"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/bdb51404-8626-5362-956c-ff37916ff49a/scratchpad/c/s5.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">RULE</span>",
+   "msgs": [
+    [
+     "Sam",
+     "rides home booked before we fly 🚐"
+    ],
+    [
+     "Jordan",
+     "get home safe, every night"
+    ]
+   ],
+   "stamp": "SORTED"
+  }
+ ],
+ "recap": {
+  "bg": "/tmp/claude-0/-home-claude-social/bdb51404-8626-5362-956c-ff37916ff49a/scratchpad/c/s6.mp4",
+  "dur": 2.4,
+  "title": "LADS <span class=\"l\">SORTED</span>",
+  "items": [
+   "Week: July",
+   "Base: San Antonio",
+   "Flight alerts on",
+   "Opening dates: not out yet",
+   "Rides home booked"
+  ],
+  "sys": "Jordan renamed the group IT'S HAPPENING 🌴"
+ },
+ "end": {
+  "bg": "/tmp/claude-0/-home-claude-social/bdb51404-8626-5362-956c-ff37916ff49a/scratchpad/c/s7.mp4",
+  "dur": 2.4,
+  "big": "WHO'S IN?",
+  "mid": "👇 Tag the lads. Follow for Ibiza 2027",
+  "chip": "IBIZA 2027 · FOLLOW FOR MORE"
+ }
+}

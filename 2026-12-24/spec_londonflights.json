@@ -1,0 +1,48 @@
+{
+ "name": "reel_londonflights",
+ "layout": "top",
+ "chip": "UK AIRPORT → IBIZA · PART 1/3",
+ "hook_big": [
+  "HOW LONG IS THE",
+  "FLIGHT TO IBIZA",
+  "FROM LONDON?"
+ ],
+ "hook_mid": "Every London airport, timed",
+ "tips": [
+  [
+   "GATWICK",
+   "2h 25m to 2h 45m in the air",
+   "LGW → IBZ",
+   "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/b/h1.mp4"
+  ],
+  [
+   "STANSTED",
+   "2h 25m to 2h 40m in the air",
+   "STN → IBZ",
+   "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/b/h2.mp4"
+  ],
+  [
+   "LUTON",
+   "Around 2h 40m in the air",
+   "LTN → IBZ",
+   "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/b/h3.mp4"
+  ],
+  [
+   "HEATHROW",
+   "2h 30m to 2h 40m, listed from late March 2027",
+   "LHR → IBZ",
+   "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/b/h4.mp4"
+  ],
+  [
+   "LONDON CITY",
+   "Around 2h 30m in the air",
+   "LCY → IBZ",
+   "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/b/h5.mp4"
+  ]
+ ],
+ "end_big": "WHICH ONE ARE YOU?",
+ "end_mid": "Times vary by airline. Part 2: Manchester",
+ "end_chip": "FOLLOW FOR PART 2",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/b/h0.mp4",
+ "end_photo": "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/b/h6.mp4"
+}

@@ -1,0 +1,47 @@
+{
+ "name": "reel_xmaseve",
+ "layout": "top",
+ "chip": "IBIZA SPAIN · 24 + 25 DEC",
+ "hook_big": [
+  "IT'S CHRISTMAS EVE",
+  "IN IBIZA SPAIN"
+ ],
+ "hook_mid": "What's on today and tomorrow",
+ "tips": [
+  [
+   "NADAL DANCE",
+   "Street food market with DJs in Vara de Rey, Ibiza Town, 12–8pm",
+   "TODAY",
+   "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/a/t1.mp4"
+  ],
+  [
+   "TARDEO",
+   "Afternoon DJ sets in Plaça del Parc, Ibiza Town, 1–8pm",
+   "TODAY",
+   "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/a/t2.mp4"
+  ],
+  [
+   "UGLY JUMPER CONTEST",
+   "Passeig de ses Fonts, San Antonio, 1pm, then live music",
+   "SAN ANTONIO",
+   "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/a/t3.mp4"
+  ],
+  [
+   "MIDNIGHT IN SANT JORDI",
+   "Party in the Christmas marquee from 00:30, free entry",
+   "FREE ENTRY",
+   "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/a/t4.mp4"
+  ],
+  [
+   "CHRISTMAS DAY",
+   "An 80s day at a Platja d'en Bossa beach club from 1pm, free entry",
+   "25 DEC",
+   "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/a/t5.mp4"
+  ]
+ ],
+ "end_big": "WHERE ARE YOU TONIGHT?",
+ "end_mid": "Get home safe. Follow for Ibiza 2027",
+ "end_chip": "IBIZA SPAIN · FOLLOW FOR MORE",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/a/h0.mp4",
+ "end_photo": "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/a/k6.mp4"
+}

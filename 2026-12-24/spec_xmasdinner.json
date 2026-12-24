@@ -1,0 +1,97 @@
+{
+ "name": "reel_xmasdinner",
+ "chip": "CHRISTMAS DINNER · IBIZA 2027",
+ "label": "QUESTION",
+ "hook_big": [
+  "CHRISTMAS DINNER",
+  "BUT EVERY ANSWER",
+  "IS IBIZA"
+ ],
+ "hook_mid": "Me at the table tomorrow",
+ "hook_teaser": [
+  "Chloe",
+  "this is literally my family 😭"
+ ],
+ "items": [
+  [
+   "Nan: \"So, what are your plans for next year?\"",
+   [
+    [
+     "Me",
+     "Ibiza 2027. Dates not out yet 👀"
+    ],
+    [
+     "Auntie Sue",
+     "she's said that since October"
+    ],
+    [
+     "Dad",
+     "pass the sprouts"
+    ]
+   ]
+  ],
+  [
+   "Uncle Gary: \"Still saving for a house?\"",
+   [
+    [
+     "Me",
+     "saving for flights from Gatwick ✈️"
+    ],
+    [
+     "Mum",
+     "a villa for the girls, Gary"
+    ],
+    [
+     "Uncle Gary",
+     "fair enough tbh"
+    ]
+   ]
+  ],
+  [
+   "Mum: \"Who's doing the washing up?\"",
+   [
+    [
+     "Me",
+     "whoever isn't on the flight alert rota"
+    ],
+    [
+     "Sister",
+     "you set the alerts, so you 😂"
+    ],
+    [
+     "Nan",
+     "I'll dry"
+    ]
+   ]
+  ],
+  [
+   "Auntie Sue: \"Any big news this year?\"",
+   [
+    [
+     "Me",
+     "airport ride is already pre-booked 🚐"
+    ],
+    [
+     "Cousin",
+     "it's December"
+    ],
+    [
+     "Me",
+     "get home safe energy"
+    ]
+   ]
+  ]
+ ],
+ "end_big": "TAG THE COUSIN",
+ "end_mid": "Merry Christmas 🎄 Follow for Ibiza 2027",
+ "end_chip": "IBIZA 2027 · FOLLOW FOR MORE",
+ "note": "Comments dramatised for fun",
+ "bg": [
+  "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/c/h0.mp4",
+  "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/c/h1.mp4",
+  "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/c/h2.mp4",
+  "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/c/h3.mp4",
+  "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/c/h4.mp4",
+  "/tmp/claude-0/-home-claude-social/e13c28f4-7537-5e14-911d-6740cfdebca9/scratchpad/c/h5.mp4"
+ ]
+}

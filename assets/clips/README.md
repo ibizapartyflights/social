@@ -41,3 +41,5 @@ NOTA 12/12/2026 (tarea diaria): sin clips nuevos en el repo ni por email; los 3 
 NOTA 21/12/2026: reel_solstice usó fragmentos de lasers_cyan_0896 que no se habían usado nunca: 2.4–4.2, 6.2–8.0, 9.2–11.0, 18.8–20.6, 23.6–25.4, 31.9–33.7, 38.6–41.0, 44.4–46.2. Ya NO quedan tramos sin usar de ningún clip. crowd_pink 23–25 s descartado (perfil de un chico en primer plano). lasers_purple: la forma LED en "M" sale en casi todo el clip, evitar. Hacen falta grabaciones nuevas de Rubén.
 
 NOTA 23/12/2026 (tarea diaria): sin clips nuevos en el repo ni por email; los 3 vídeos de hoy son 100 % gráficos propios.
+
+NOTA 25/12/2026 (tarea diaria): sin clips nuevos en el repo ni por email; los 3 vídeos de hoy son 100 % gráficos propios.

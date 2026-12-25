@@ -1,0 +1,47 @@
+{
+ "name": "reel_segonafesta",
+ "layout": "top",
+ "chip": "IBIZA SPAIN · 26 DECEMBER",
+ "hook_big": [
+  "IBIZA DOESN'T",
+  "DO BOXING DAY"
+ ],
+ "hook_mid": "26 December is something else here",
+ "tips": [
+  [
+   "SEGONA FESTA",
+   "26 December is the second day of Christmas",
+   "26 DEC",
+   "/tmp/claude-0/-home-claude-social/fc762ea7-0992-57f0-af83-4d79bfb3a16e/scratchpad/b/t1.mp4"
+  ],
+  [
+   "DAY OFF",
+   "It's a public holiday across the Balearic Islands",
+   "BANK HOLIDAY",
+   "/tmp/claude-0/-home-claude-social/fc762ea7-0992-57f0-af83-4d79bfb3a16e/scratchpad/b/t2.mp4"
+  ],
+  [
+   "SANT ESTEVE",
+   "It's also St Stephen's Day",
+   "FEAST DAY",
+   "/tmp/claude-0/-home-claude-social/fc762ea7-0992-57f0-af83-4d79bfb3a16e/scratchpad/b/t3.mp4"
+  ],
+  [
+   "WHY TWO DAYS?",
+   "Long trips to the family home needed a second day to gather and get back",
+   "OLD ISLAND LIFE",
+   "/tmp/claude-0/-home-claude-social/fc762ea7-0992-57f0-af83-4d79bfb3a16e/scratchpad/b/t4.mp4"
+  ],
+  [
+   "THE SAYING",
+   "Christmas at the family home. Sant Esteve, back to your own",
+   "LOCAL WISDOM",
+   "/tmp/claude-0/-home-claude-social/fc762ea7-0992-57f0-af83-4d79bfb3a16e/scratchpad/b/t5.mp4"
+  ]
+ ],
+ "end_big": "BOXING DAY OR SEGONA FESTA?",
+ "end_mid": "Merry Christmas from Ibiza Spain. Follow for more",
+ "end_chip": "IBIZA SPAIN · FOLLOW FOR MORE",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/fc762ea7-0992-57f0-af83-4d79bfb3a16e/scratchpad/b/h0.mp4",
+ "end_photo": "/tmp/claude-0/-home-claude-social/fc762ea7-0992-57f0-af83-4d79bfb3a16e/scratchpad/b/t6.mp4"
+}

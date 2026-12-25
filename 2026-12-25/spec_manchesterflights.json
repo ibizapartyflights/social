@@ -1,0 +1,48 @@
+{
+ "name": "reel_manchesterflights",
+ "layout": "top",
+ "chip": "UK AIRPORT → IBIZA · PART 2/3",
+ "hook_big": [
+  "HOW LONG IS THE",
+  "FLIGHT TO IBIZA",
+  "FROM MANCHESTER?"
+ ],
+ "hook_mid": "Manchester, this one's for you",
+ "tips": [
+  [
+   "THE TIME",
+   "Around 2h 50m non-stop",
+   "MAN → IBZ",
+   "/tmp/claude-0/-home-claude-social/fc762ea7-0992-57f0-af83-4d79bfb3a16e/scratchpad/a/h1.mp4"
+  ],
+  [
+   "THE DISTANCE",
+   "About 1,000 miles, roughly 1,630 km",
+   "1,014 MILES",
+   "/tmp/claude-0/-home-claude-social/fc762ea7-0992-57f0-af83-4d79bfb3a16e/scratchpad/a/h2.mp4"
+  ],
+  [
+   "DIRECT",
+   "Several airlines fly it non-stop",
+   "NO CHANGES",
+   "/tmp/claude-0/-home-claude-social/fc762ea7-0992-57f0-af83-4d79bfb3a16e/scratchpad/a/h3.mp4"
+  ],
+  [
+   "THE SEASON",
+   "2027 schedules are listed from March",
+   "FROM MARCH",
+   "/tmp/claude-0/-home-claude-social/fc762ea7-0992-57f0-af83-4d79bfb3a16e/scratchpad/a/h4.mp4"
+  ],
+  [
+   "THE TIP",
+   "Pick your dates first, then set flight alerts",
+   "ALERTS ON",
+   "/tmp/claude-0/-home-claude-social/fc762ea7-0992-57f0-af83-4d79bfb3a16e/scratchpad/a/h5.mp4"
+  ]
+ ],
+ "end_big": "MANCS, WHO'S GOING?",
+ "end_mid": "Times vary by airline. Part 3: more UK airports",
+ "end_chip": "FOLLOW FOR PART 3",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/fc762ea7-0992-57f0-af83-4d79bfb3a16e/scratchpad/a/h0.mp4",
+ "end_photo": "/tmp/claude-0/-home-claude-social/fc762ea7-0992-57f0-af83-4d79bfb3a16e/scratchpad/a/h6.mp4"
+}

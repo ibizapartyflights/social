@@ -1,0 +1,47 @@
+{
+ "name": "reel_ancient",
+ "layout": "top",
+ "chip": "IBIZA SPAIN · BEYOND THE CLUBS",
+ "hook_big": [
+  "IBIZA IS OLDER",
+  "THAN YOU THINK"
+ ],
+ "hook_mid": "5 ancient sites Brits never see",
+ "tips": [
+  [
+   "SA CALETA",
+   "Phoenicians settled here in the 8th century BC",
+   "PHOENICIAN",
+   "/tmp/claude-0/-home-claude-social/c5751330-1652-59c4-bc78-7ea09a3c2baa/scratchpad/b/t1.mp4"
+  ],
+  [
+   "PUIG DES MOLINS",
+   "A hillside necropolis in Ibiza Town with over 5,000 graves",
+   "IBIZA TOWN",
+   "/tmp/claude-0/-home-claude-social/c5751330-1652-59c4-bc78-7ea09a3c2baa/scratchpad/b/t2.mp4"
+  ],
+  [
+   "DALT VILA",
+   "The old town is over 2,500 years old. The walls went up in the 1500s",
+   "OLD TOWN",
+   "/tmp/claude-0/-home-claude-social/c5751330-1652-59c4-bc78-7ea09a3c2baa/scratchpad/b/t3.mp4"
+  ],
+  [
+   "SES PAÏSSES",
+   "Punic and Roman farmstead ruins near Cala d'Hort",
+   "SANT JOSEP",
+   "/tmp/claude-0/-home-claude-social/c5751330-1652-59c4-bc78-7ea09a3c2baa/scratchpad/b/t4.mp4"
+  ],
+  [
+   "THE BADGE",
+   "All part of Ibiza's UNESCO World Heritage site since 1999",
+   "UNESCO",
+   "/tmp/claude-0/-home-claude-social/c5751330-1652-59c4-bc78-7ea09a3c2baa/scratchpad/b/t5.mp4"
+  ]
+ ],
+ "end_big": "WHICH ONE FIRST?",
+ "end_mid": "Ibiza Spain beyond the clubs. Follow for more",
+ "end_chip": "IBIZA SPAIN · FOLLOW FOR MORE",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/c5751330-1652-59c4-bc78-7ea09a3c2baa/scratchpad/b/h0.mp4",
+ "end_photo": "/tmp/claude-0/-home-claude-social/c5751330-1652-59c4-bc78-7ea09a3c2baa/scratchpad/b/t6.mp4"
+}

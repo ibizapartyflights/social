@@ -1,0 +1,48 @@
+{
+ "name": "reel_ukflights3",
+ "layout": "top",
+ "chip": "UK AIRPORT → IBIZA · PART 3/3",
+ "hook_big": [
+  "HOW LONG IS THE",
+  "FLIGHT TO IBIZA",
+  "FROM YOUR AIRPORT?"
+ ],
+ "hook_mid": "Birmingham, Bristol, Glasgow: your turn",
+ "tips": [
+  [
+   "BIRMINGHAM",
+   "Around 2h 35m non-stop",
+   "BHX → IBZ",
+   "/tmp/claude-0/-home-claude-social/c5751330-1652-59c4-bc78-7ea09a3c2baa/scratchpad/a/h1.mp4"
+  ],
+  [
+   "BRISTOL",
+   "Around 2h 30m non-stop",
+   "BRS → IBZ",
+   "/tmp/claude-0/-home-claude-social/c5751330-1652-59c4-bc78-7ea09a3c2baa/scratchpad/a/h2.mp4"
+  ],
+  [
+   "GLASGOW",
+   "Around 3h 10m non-stop",
+   "GLA → IBZ",
+   "/tmp/claude-0/-home-claude-social/c5751330-1652-59c4-bc78-7ea09a3c2baa/scratchpad/a/h3.mp4"
+  ],
+  [
+   "THE SEASON",
+   "Brum's 2027 flights are listed from March, Glasgow's from April",
+   "CHECK DATES",
+   "/tmp/claude-0/-home-claude-social/c5751330-1652-59c4-bc78-7ea09a3c2baa/scratchpad/a/h4.mp4"
+  ],
+  [
+   "THE TIP",
+   "Agree your dates, then set flight alerts from your nearest airport",
+   "ALERTS ON",
+   "/tmp/claude-0/-home-claude-social/c5751330-1652-59c4-bc78-7ea09a3c2baa/scratchpad/a/h5.mp4"
+  ]
+ ],
+ "end_big": "WHICH AIRPORT ARE YOU?",
+ "end_mid": "Times vary by airline. Follow for more Ibiza 2027 tips",
+ "end_chip": "IBIZA 2027 · FOLLOW FOR MORE",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/c5751330-1652-59c4-bc78-7ea09a3c2baa/scratchpad/a/h0.mp4",
+ "end_photo": "/tmp/claude-0/-home-claude-social/c5751330-1652-59c4-bc78-7ea09a3c2baa/scratchpad/a/h6.mp4"
+}

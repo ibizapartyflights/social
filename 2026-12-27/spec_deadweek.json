@@ -1,0 +1,129 @@
+{
+ "name": "reel_deadweek",
+ "chip": "IBIZA 2027 · GIRLS HOLIDAY",
+ "group": "GIRLS IBIZA 2027 🌴",
+ "hook": [
+  "POV: 27 DEC",
+  "<span class=\"l\">GIRLS CHAT</span>"
+ ],
+ "lock_time": "10:17",
+ "lock_date": "Sunday 27 December",
+ "hook_bg": "/tmp/claude-0/-home-claude-social/d2e077c7-06cc-59a0-b964-f4e5c78decef/scratchpad/c/s0.mp4",
+ "hook_dur": 2.2,
+ "notifs": [
+  [
+   "Lauren",
+   "what day is it even"
+  ],
+  [
+   "Zara",
+   "no idea. Sunday?"
+  ],
+  [
+   "Bethany",
+   "…shall we just plan Ibiza"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/d2e077c7-06cc-59a0-b964-f4e5c78decef/scratchpad/c/s1.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">MOOD</span>",
+   "msgs": [
+    [
+     "Kayla",
+     "still in my Christmas pyjamas"
+    ],
+    [
+     "Lauren",
+     "day 3 of leftovers"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/d2e077c7-06cc-59a0-b964-f4e5c78decef/scratchpad/c/s2.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">PLAN</span>",
+   "msgs": [
+    [
+     "Bethany",
+     "new year, new plan: Ibiza"
+    ],
+    [
+     "Zara",
+     "girls holiday 2027 🙌"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/d2e077c7-06cc-59a0-b964-f4e5c78decef/scratchpad/c/s3.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">MONTH</span>",
+   "msgs": [
+    [
+     "Kayla",
+     "May or September?"
+    ],
+    [
+     "Lauren",
+     "vote on the group poll"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/d2e077c7-06cc-59a0-b964-f4e5c78decef/scratchpad/c/s4.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">NIGHTS</span>",
+   "msgs": [
+    [
+     "Zara",
+     "Defected is Saturdays from May"
+    ],
+    [
+     "Bethany",
+     "Amnesia 2027 dates? not out yet"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/d2e077c7-06cc-59a0-b964-f4e5c78decef/scratchpad/c/s5.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">RULE</span>",
+   "msgs": [
+    [
+     "Lauren",
+     "rides home pre-booked 🚐"
+    ],
+    [
+     "Kayla",
+     "we all leave together"
+    ]
+   ],
+   "stamp": "SORTED"
+  }
+ ],
+ "recap": {
+  "bg": "/tmp/claude-0/-home-claude-social/d2e077c7-06cc-59a0-b964-f4e5c78decef/scratchpad/c/s6.mp4",
+  "dur": 2.4,
+  "title": "GIRLS <span class=\"l\">SORTED</span>",
+  "items": [
+   "Month: poll is open",
+   "Flight alerts on",
+   "Defected: Saturdays",
+   "Amnesia dates: not out yet",
+   "Rides home pre-booked"
+  ],
+  "sys": "Zara renamed the group PYJAMAS TO PALM TREES 🌴"
+ },
+ "end": {
+  "bg": "/tmp/claude-0/-home-claude-social/d2e077c7-06cc-59a0-b964-f4e5c78decef/scratchpad/c/s7.mp4",
+  "dur": 2.4,
+  "big": "MAY OR SEPT?",
+  "mid": "👇 Tag your girls. Follow for Ibiza 2027",
+  "chip": "GIRLS HOLIDAY · FOLLOW FOR MORE"
+ }
+}

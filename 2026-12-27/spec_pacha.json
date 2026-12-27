@@ -1,0 +1,48 @@
+{
+ "name": "reel_pacha",
+ "layout": "top",
+ "chip": "IBIZA CLUBS · PACHA IBIZA",
+ "hook_big": [
+  "5 THINGS BRITS",
+  "NEVER KNOW ABOUT",
+  "PACHA IBIZA"
+ ],
+ "hook_mid": "Ibiza clubs, the history edition",
+ "tips": [
+  [
+   "SINCE 1973",
+   "Pacha has been on the island since 1973",
+   "1973",
+   "/tmp/claude-0/-home-claude-social/d2e077c7-06cc-59a0-b964-f4e5c78decef/scratchpad/a/t1.mp4"
+  ],
+  [
+   "SITGES FIRST",
+   "The very first Pacha opened in Sitges, near Barcelona, in 1967",
+   "1967",
+   "/tmp/claude-0/-home-claude-social/d2e077c7-06cc-59a0-b964-f4e5c78decef/scratchpad/a/t2.mp4"
+  ],
+  [
+   "FLOWER POWER",
+   "A 60s and 70s nostalgia night, still part of Pacha today",
+   "RETRO",
+   "/tmp/claude-0/-home-claude-social/d2e077c7-06cc-59a0-b964-f4e5c78decef/scratchpad/a/t3.mp4"
+  ],
+  [
+   "3,000 PEOPLE",
+   "That's the capacity of the club",
+   "CAPACITY",
+   "/tmp/claude-0/-home-claude-social/d2e077c7-06cc-59a0-b964-f4e5c78decef/scratchpad/a/t4.mp4"
+  ],
+  [
+   "WALK THERE",
+   "On the edge of Ibiza Town, on the road to Talamanca",
+   "IBIZA TOWN",
+   "/tmp/claude-0/-home-claude-social/d2e077c7-06cc-59a0-b964-f4e5c78decef/scratchpad/a/t5.mp4"
+  ]
+ ],
+ "end_big": "BEEN OR NOT YET?",
+ "end_mid": "Ibiza opening 2027 dates aren't out yet. Follow for them",
+ "end_chip": "IBIZA CLUBS · FOLLOW FOR MORE",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/d2e077c7-06cc-59a0-b964-f4e5c78decef/scratchpad/a/h0.mp4",
+ "end_photo": "/tmp/claude-0/-home-claude-social/d2e077c7-06cc-59a0-b964-f4e5c78decef/scratchpad/a/t6.mp4"
+}

@@ -1,0 +1,47 @@
+{
+ "name": "reel_nye",
+ "layout": "top",
+ "chip": "IBIZA SPAIN · NEW YEAR'S EVE",
+ "hook_big": [
+  "NEW YEAR'S EVE",
+  "IN IBIZA?"
+ ],
+ "hook_mid": "5 things Brits never know about Nochevieja in Ibiza",
+ "tips": [
+  [
+   "12 GRAPES",
+   "Spain eats one grape on each chime of midnight",
+   "GRAPES",
+   "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/a/t1.mp4"
+  ],
+  [
+   "VARA DE REY",
+   "Ibiza Town's free street party, 31 Dec, 22:30 to 03:00",
+   "FREE ENTRY",
+   "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/a/t2.mp4"
+  ],
+  [
+   "23:50",
+   "The countdown chimes go live on stage. Grapes provided",
+   "CHIMES",
+   "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/a/t3.mp4"
+  ],
+  [
+   "CLUB NIGHT",
+   "Prefer a club? Pacha has a New Year's Eve party too",
+   "PACHA",
+   "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/a/t4.mp4"
+  ],
+  [
+   "3AM",
+   "Taxis get busy. Pre-book your ride and get home safe",
+   "RIDE HOME",
+   "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/a/t5.mp4"
+  ]
+ ],
+ "end_big": "GRAPES OR CLUB?",
+ "end_mid": "Follow for more Ibiza Spain tips",
+ "end_chip": "IBIZA SPAIN · FOLLOW FOR MORE",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/a/h0.mp4",
+ "end_photo": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/a/t6.mp4"
+}

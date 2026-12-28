@@ -1,0 +1,129 @@
+{
+ "name": "reel_inocentes",
+ "chip": "IBIZA 2027 · LADS HOLIDAY",
+ "group": "LADS IBIZA 2027 🌴",
+ "hook": [
+  "POV: 28 DEC",
+  "<span class=\"l\">LADS CHAT</span>"
+ ],
+ "lock_time": "09:41",
+ "lock_date": "Monday 28 December",
+ "hook_bg": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/c/s0.mp4",
+ "hook_dur": 2.2,
+ "notifs": [
+  [
+   "Jack",
+   "AMNESIA 2027 DATES ARE OUT 🚨"
+  ],
+  [
+   "Harry",
+   "WHAT?? send the link"
+  ],
+  [
+   "Jack",
+   "…inocente 😂"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/c/s1.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">PRANK</span>",
+   "msgs": [
+    [
+     "Jack",
+     "28 Dec is April Fools in Spain"
+    ],
+    [
+     "Harry",
+     "I'd already opened the flight app"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/c/s2.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">TRUTH</span>",
+   "msgs": [
+    [
+     "Sam",
+     "Amnesia 2027 dates? not out yet"
+    ],
+    [
+     "Leo",
+     "so we follow and wait"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/c/s3.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">PAYBACK</span>",
+   "msgs": [
+    [
+     "Harry",
+     "paper man on your back in Ibiza"
+    ],
+    [
+     "Jack",
+     "fair. that's the tradition"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/c/s4.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"c\">PLAN</span>",
+   "msgs": [
+    [
+     "Sam",
+     "flight alerts on"
+    ],
+    [
+     "Leo",
+     "May or September?"
+    ]
+   ],
+   "stamp": ""
+  },
+  {
+   "bg": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/c/s5.mp4",
+   "dur": 1.8,
+   "label": "THE <span class=\"l\">RULE</span>",
+   "msgs": [
+    [
+     "Harry",
+     "rides home pre-booked 🚐"
+    ],
+    [
+     "Jack",
+     "nobody gets left behind"
+    ]
+   ],
+   "stamp": "SORTED"
+  }
+ ],
+ "recap": {
+  "bg": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/c/s6.mp4",
+  "dur": 2.4,
+  "title": "LADS <span class=\"l\">SORTED</span>",
+  "items": [
+   "28 Dec = Spain's April Fools",
+   "Amnesia dates: not out yet",
+   "Flight alerts on",
+   "Month: poll is open",
+   "Rides home pre-booked"
+  ],
+  "sys": "Harry renamed the group NICE TRY JACK 🃏"
+ },
+ "end": {
+  "bg": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/c/s7.mp4",
+  "dur": 2.4,
+  "big": "EVER BEEN PRANKED?",
+  "mid": "👇 Tag the lad who'd fall for it. Follow for Ibiza 2027",
+  "chip": "LADS HOLIDAY · FOLLOW FOR MORE"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "name": "reel_months2",
+ "layout": "top",
+ "chip": "IBIZA BY MONTH · PART 2/3",
+ "hook_big": [
+  "IBIZA 2027:",
+  "JUNE, JULY",
+  "OR AUGUST?"
+ ],
+ "hook_mid": "Ibiza by month, part 2/3: the summer",
+ "tips": [
+  [
+   "JUNE",
+   "The longest days. Sunset comes after 9pm",
+   "LONG DAYS",
+   "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/b/t1.mp4"
+  ],
+  [
+   "23 JUNE",
+   "Sant Joan: the village of Sant Joan lights up with fires",
+   "FIESTA",
+   "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/b/t2.mp4"
+  ],
+  [
+   "16 JULY",
+   "Virgen del Carmen: a procession out on the water",
+   "BOATS",
+   "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/b/t3.mp4"
+  ],
+  [
+   "JULY & AUGUST",
+   "Peak season: the hottest, busiest weeks. Set flight alerts early",
+   "PEAK",
+   "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/b/t4.mp4"
+  ],
+  [
+   "5 AUGUST",
+   "Virgen de las Nieves, patron of Ibiza and Formentera",
+   "THE ISLAND'S DAY",
+   "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/b/t5.mp4"
+  ]
+ ],
+ "end_big": "WHICH MONTH?",
+ "end_mid": "Part 3: September & October, the closings. Follow for more",
+ "end_chip": "IBIZA BY MONTH · FOLLOW FOR PART 3",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/b/h0.mp4",
+ "end_photo": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/b/t6.mp4"
+}

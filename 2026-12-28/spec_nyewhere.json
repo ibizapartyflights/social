@@ -1,0 +1,54 @@
+{
+ "name": "reel_nyewhere",
+ "layout": "top",
+ "chip": "IBIZA SPAIN · NEW YEAR'S EVE 2026",
+ "hook_big": [
+  "NEW YEAR'S EVE",
+  "IN IBIZA:",
+  "WHERE TO GO"
+ ],
+ "hook_mid": "6 places to see in 2027, free and ticketed",
+ "tips": [
+  [
+   "VARA DE REY",
+   "Ibiza Town. Free street party 22:30 to 03:00, live chimes at 23:50, grapes for everyone",
+   "FREE · IBIZA TOWN",
+   "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/d/t1.mp4"
+  ],
+  [
+   "TEATRE ESPANYA",
+   "Santa Eulària. Free party after the chimes, 00:30 to 04:30",
+   "FREE · SANTA EULÀRIA",
+   "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/d/t2.mp4"
+  ],
+  [
+   "TOKYO MIDNIGHT",
+   "The Christmas market counts down to Japan's midnight at 4pm",
+   "SANT ANTONI",
+   "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/d/t3.mp4"
+  ],
+  [
+   "PACHA",
+   "Music On New Year's Eve with Marco Carola, 23:00 to 06:00",
+   "TICKETS · IBIZA TOWN",
+   "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/d/t4.mp4"
+  ],
+  [
+   "ES PARADIS",
+   "Under the glass pyramid, doors open at 23:45",
+   "TICKETS · SAN ANTONIO",
+   "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/d/t5.mp4"
+  ],
+  [
+   "LÍO",
+   "Marina Botafoch, doors open just before midnight",
+   "TICKETS · MARINA BOTAFOCH",
+   "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/d/t6.mp4"
+  ]
+ ],
+ "end_big": "WHERE ARE YOU GOING?",
+ "end_mid": "Pre-book your ride home. Follow for more Ibiza Spain tips",
+ "end_chip": "IBIZA SPAIN · FOLLOW FOR MORE",
+ "hook_photo": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/d/h0.mp4",
+ "end_photo": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/d/t7.mp4"
+}

@@ -1,0 +1,64 @@
+{
+ "name": "reel_nyeflyers",
+ "chip": "NEW YEAR'S EVE IBIZA · PART 2",
+ "hook_big": [
+  "NYE IBIZA 2026:",
+  "THE BIG PARTIES"
+ ],
+ "hook_mid": "6 New Year's Eve parties and who's playing",
+ "hook_bg": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/g/h0.mp4",
+ "scenes": [
+  {
+   "title": "PACHA",
+   "tag": "IBIZA TOWN",
+   "sub": "Music On, tech house, 23:00 to 06:00",
+   "bg": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/g/s1.mp4",
+   "dur": 2.4,
+   "flyer": "assets/flyers/2026-12-28/pacha_musicon_nye.jpg"
+  },
+  {
+   "title": "LÍO",
+   "tag": "MARINA BOTAFOCH",
+   "sub": "Vintage NYE, cabaret club, dress smart",
+   "bg": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/g/s2.mp4",
+   "dur": 2.4,
+   "flyer": "assets/flyers/2026-12-28/lio_vintage_nye.jpg"
+  },
+  {
+   "title": "ES PARADIS",
+   "tag": "SAN ANTONIO",
+   "sub": "Under the glass pyramid, doors 23:45",
+   "bg": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/g/s3.mp4",
+   "dur": 2.4,
+   "flyer": "assets/flyers/2026-12-28/esparadis_utopia_nye.jpg"
+  },
+  {
+   "title": "AKASHA",
+   "tag": "LAS DALIAS",
+   "sub": "San Carlos, doors 00:30",
+   "bg": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/g/s4.mp4",
+   "dur": 2.4,
+   "flyer": "assets/flyers/2026-12-28/akasha_nye.jpg"
+  },
+  {
+   "title": "VARA DE REY",
+   "tag": "FREE · IBIZA TOWN",
+   "sub": "Free street party, chimes at 23:50",
+   "bg": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/g/s5.mp4",
+   "dur": 2.4,
+   "flyer": "assets/flyers/2026-12-28/varaderey_capdany_2027.jpg"
+  },
+  {
+   "title": "TEATRE ESPANYA",
+   "tag": "FREE · SANTA EULÀRIA",
+   "sub": "Free party after the chimes, 00:30 to 04:30",
+   "bg": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/g/s6.mp4",
+   "dur": 2.4,
+   "flyer": "assets/flyers/2026-12-28/teatre_espanya_card.png"
+  }
+ ],
+ "end_big": "WHICH ONE?",
+ "end_mid": "Line-ups can change, so check before you go. Pre-book your ride home",
+ "end_chip": "NYE IBIZA · FOLLOW FOR MORE",
+ "end_bg": "/tmp/claude-0/-home-claude-social/c27e6747-8a27-541d-811f-792cbbd63ada/scratchpad/g/s7.mp4"
+}
